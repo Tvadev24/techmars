@@ -74,7 +74,7 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
               </h2>
 
               <p className="text-lead text-slate-600 leading-relaxed font-normal mt-3 mb-6">
-                NXTorbit operates under strict international quality guidelines. Our products undergo rigorous functional testing, stress auditing, and regular third-party security audits to ensure compliance with enterprise parameters globally.
+                Techmars operates under strict international quality guidelines. Our products undergo rigorous functional testing, stress auditing, and regular third-party security audits to ensure compliance with enterprise parameters globally.
               </p>
 
               {/* ISO Certification Badge Card */}

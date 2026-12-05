@@ -48,7 +48,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const data = INSIGHTS_DATA[slug];
-  if (!data) return { title: "Insight Not Found | NXT Orbit" };
+  if (!data) return { title: "Insight Not Found | Techmars" };
   return {
     title: data.title,
     description: data.metaDescription,

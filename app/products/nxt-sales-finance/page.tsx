@@ -341,7 +341,7 @@ export default function NextOrbitSalesFinancePage() {
                 items={[
                   { label: "Home", href: "/" },
                   { label: "Products", href: "/products/nxt-sales-finance" },
-                  { label: "NXT Sales & Finance" },
+                  { label: "Techmars Sales & Finance" },
                 ]}
               />
 
@@ -379,7 +379,7 @@ export default function NextOrbitSalesFinancePage() {
               <Reveal from="up" scale={0.97} className="relative w-full max-w-[540px]">
                 <ServiceHeroImage
                   src="/assets/cta1.jpg"
-                  alt="From Lead to Ledger: Financial Engine Built for Global Logistics - NXT Sales & Finance"
+                  alt="From Lead to Ledger: Financial Engine Built for Global Logistics - Techmars Sales & Finance"
                 />
               </Reveal>
             </div>
@@ -433,7 +433,7 @@ export default function NextOrbitSalesFinancePage() {
               The Enterprise Advantage: Why Purpose-Built Logistics Accounting?
             </h2>
             <p className="text-lead text-slate-600 mt-3 max-w-2xl mx-auto leading-relaxed">
-              Generic accounting tools like QuickBooks or off-the-shelf software were never built to handle job-costing, carrier debit notes, or multi-branch freight reconciliation. NXT bridges the gap between sales activity and financial accounting.
+              Generic accounting tools like QuickBooks or off-the-shelf software were never built to handle job-costing, carrier debit notes, or multi-branch freight reconciliation. Techmars bridges the gap between sales activity and financial accounting.
             </p>
           </div>
 
@@ -494,7 +494,7 @@ export default function NextOrbitSalesFinancePage() {
               </div>
             </div>
 
-            {/* Right Card: NXT Sales & Pure Accounting */}
+            {/* Right Card: Techmars Sales & Pure Accounting */}
             <div className="relative overflow-hidden rounded-2xl border border-teal-500/30 bg-[#041720] p-6 sm:p-8 text-white flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-teal-400/50 group">
               {/* Subtle Ambient Background Gradient */}
               <div className="absolute top-0 right-0 -mt-12 -mr-12 size-64 rounded-full bg-teal-500/10 blur-3xl pointer-events-none" />
@@ -508,7 +508,7 @@ export default function NextOrbitSalesFinancePage() {
                       NEXT-GEN OS
                     </span>
                     <h3 className="text-base sm:text-lg font-bold text-white mt-0.5">
-                      NXT Autonomous Financial OS
+                      Techmars Autonomous Financial OS
                     </h3>
                   </div>
                   <span className="inline-flex items-center gap-1.5 bg-teal-500/20 text-teal-300 border border-teal-500/40 px-3 py-1 rounded-full text-xs font-semibold">
@@ -1020,7 +1020,7 @@ export default function NextOrbitSalesFinancePage() {
                 <div className="bg-slate-950 text-white px-5 py-4 flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <span className="flex size-2 rounded-full bg-emerald-500" />
-                    <span className="text-xs font-bold font-mono tracking-wider">NXT Fin AI Copilot</span>
+                    <span className="text-xs font-bold font-mono tracking-wider">Techmars Fin AI Copilot</span>
                   </div>
                   <Terminal className="size-4 text-teal-400" />
                 </div>
@@ -1067,7 +1067,7 @@ export default function NextOrbitSalesFinancePage() {
         eyebrow="ENTERPRISE INTEGRATIONS"
         title="Built for Industry Standards."
         highlightTitle="Tailored to Your Enterprise."
-        description="The NXT Sales & Accounting module operates seamlessly as a standalone financial powerhouse or as a fully integrated layer within your existing ERP ecosystem."
+        description="The Techmars Sales & Accounting module operates seamlessly as a standalone financial powerhouse or as a fully integrated layer within your existing ERP ecosystem."
         pills={INTEGRATIONS.map((integ) => integ.name)}
         features={[
           {
@@ -1093,7 +1093,7 @@ export default function NextOrbitSalesFinancePage() {
           },
         ]}
         visualImage="/assets/laptop_integration_visual.png"
-        visualAlt="NXT Sales & Finance Enterprise Integrations"
+        visualAlt="Techmars Sales & Finance Enterprise Integrations"
       />
 
       {/* ── 8. Enterprise Security & Infrastructure (Referred from WMS/Freight) ── */}
@@ -1151,7 +1151,7 @@ export default function NextOrbitSalesFinancePage() {
       <CallToAction
         eyebrow="REVENUE PROTECTION"
         title="Ready to Lock in Profitability on Every Shipment?"
-        description="Speak with an enterprise finance architect to see how NXT Sales & Accounting eliminates manual data entry, prevents revenue leakage, and accelerates cash flow."
+        description="Speak with an enterprise finance architect to see how Techmars Sales & Accounting eliminates manual data entry, prevents revenue leakage, and accelerates cash flow."
         primary={{ label: "Schedule a Financial Demo", href: "/contact" }}
         secondary={{ label: "Talk to a Specialist", href: "/contact" }}
       />

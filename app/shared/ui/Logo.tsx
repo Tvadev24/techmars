@@ -1,8 +1,5 @@
 import { cn } from "@/app/core/lib/cn";
 
-// Exact aspect ratio of the tightly cropped transparent logo: 409 / 163 = 2.509
-const LOGO_ASPECT_RATIO = 2.509;
-
 export function Logo({
   height = 44,
   priority = false,
@@ -15,25 +12,26 @@ export function Logo({
   className?: string;
   light?: boolean;
 }) {
-  const width = Math.round(height * LOGO_ASPECT_RATIO);
-  const src = light ? "/nxtorbit-logo-light.png" : "/nxtorbit-logo-dark.png";
-
   return (
     <span
-      className={cn("relative inline-block shrink-0 select-none bg-transparent", className)}
-      style={{ width, height }}
+      className={cn(
+        "inline-flex items-center shrink-0 select-none",
+        light
+          ? "relative rounded-xl bg-white px-3.5 py-2 shadow-md border border-white/20"
+          : "bg-transparent mix-blend-multiply",
+        className,
+      )}
+      style={{ height: light ? height + 16 : height }}
     >
       <img
-        src={src}
-        alt="NXTorbit"
-        width={width}
-        height={height}
+        src="/logo.jpeg"
+        alt="Techmars"
         loading={priority ? "eager" : "lazy"}
         decoding="async"
-        className="h-full w-full object-contain bg-transparent"
-        style={{
-          backgroundColor: "transparent",
-        }}
+        className={cn(
+          "h-full w-auto object-contain",
+          !light && "brightness-[1.03] contrast-[1.04]",
+        )}
       />
     </span>
   );

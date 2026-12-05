@@ -321,10 +321,10 @@ export function ConsultationModal() {
                   >
                     <option value="" disabled className="text-slate-400">Select an enquiry type</option>
                     <optgroup label="SaaS Platforms & Products" className="text-slate-900 font-semibold">
-                      <option value="courier-express" className="text-slate-900">Courier Express</option>
-                      <option value="nxt-wms" className="text-slate-900">NXT WMS (Warehouse OS)</option>
-                      <option value="nxt-orbit-freight" className="text-slate-900">NXT Orbit Freight OS</option>
-                      <option value="nxt-sales-finance" className="text-slate-900">NXT Sales & Finance</option>
+                      <option value="courier-express" className="text-slate-900">Techmars Courier Express</option>
+                      <option value="nxt-wms" className="text-slate-900">Techmars WMS (Warehouse OS)</option>
+                      <option value="nxt-orbit-freight" className="text-slate-900">Techmars Freight OS</option>
+                      <option value="nxt-sales-finance" className="text-slate-900">Techmars Sales & Finance</option>
                     </optgroup>
                     <optgroup label="Engineering & Cloud Services" className="text-slate-900 font-semibold">
                       <option value="mobile" className="text-slate-900">Mobile App Development</option>

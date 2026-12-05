@@ -83,9 +83,9 @@ export function Header() {
         onMouseLeave={scheduleClose}
       >
         <div className="mx-auto flex h-18 w-full max-w-7xl items-center justify-between gap-6 px-6 sm:px-8 lg:px-10">
-          <Link href="/" className="group relative z-10 flex shrink-0 items-center -ml-1" aria-label="NXTorbit — home">
+          <Link href="/" className="group flex shrink-0 items-center -ml-1" aria-label="Techmars — home">
             <Logo
-              height={53}
+              height={48}
               priority
               className="transition-transform duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
             />

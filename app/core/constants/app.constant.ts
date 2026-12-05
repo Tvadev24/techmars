@@ -113,21 +113,21 @@ export const TESTIMONIALS = [
     company: "Lifology",
     role: "CEO & Founder",
     avatarBg: "bg-slate-200",
-    quote: "NXTorbit transformed our digital workflow entirely. Their compliance pipelines and secure data architectures enabled us to deploy a reliable, cross-platform experience that handles peak user traffic without absolute lag.",
+    quote: "Techmars transformed our digital workflow entirely. Their compliance pipelines and secure data architectures enabled us to deploy a reliable, cross-platform experience that handles peak user traffic without absolute lag.",
   },
   {
     name: "Gavin Lund",
     company: "Strekla",
     role: "Chief Technology Officer",
     avatarBg: "bg-blue-100",
-    quote: "The engineering team at NXTorbit stands out for their structural transparency. They designed and optimized our backend pipeline using robust APIs that scaled smoothly when transaction volumes increased.",
+    quote: "The engineering team at Techmars stands out for their structural transparency. They designed and optimized our backend pipeline using robust APIs that scaled smoothly when transaction volumes increased.",
   },
   {
     name: "Xenia Ghali",
     company: "Mynt",
     role: "Founder",
     avatarBg: "bg-purple-100",
-    quote: "Working with NXTorbit on our fintech application solved our primary regulatory challenges. Their compliance audit structure gave our stakeholders confidence and enabled us to secure key regional approvals.",
+    quote: "Working with Techmars on our fintech application solved our primary regulatory challenges. Their compliance audit structure gave our stakeholders confidence and enabled us to secure key regional approvals.",
   },
 ];
 

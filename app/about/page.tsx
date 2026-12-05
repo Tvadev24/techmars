@@ -42,8 +42,8 @@ import { cn } from "@/app/core/lib/cn";
 export const metadata: Metadata = {
   title: "About Us — Enterprise Engineering, Built Around Your Business",
   description:
-    "NXT Orbit designs, modernizes, and maintains scalable enterprise software — guided by our Keep It Simple philosophy and a business-first approach.",
-  metadataBase: new URL("https://nxt-orbit.com"),
+    "Techmars designs, modernizes, and maintains scalable enterprise software — guided by our Keep It Simple philosophy and a business-first approach.",
+  metadataBase: new URL("https://techmars.com"),
 };
 
 const PHILOSOPHY_PRINCIPLES = [
@@ -210,7 +210,7 @@ const LEADERSHIP_TEAM = [
     role: "Leadership & Strategic Growth",
     description:
       "Focuses on enterprise client partnerships, digital strategy, and aligning software delivery with business goals.",
-    email: "jaydeep@nxt-orbit.com",
+    email: "jaydeep@techmars.com",
     avatar: "/assets/consulting-team.png",
   },
   {
@@ -218,7 +218,7 @@ const LEADERSHIP_TEAM = [
     role: "Leadership & Technology Operations",
     description:
       "Oversees software architecture, technical execution, and engineering delivery across complex multi-system environments.",
-    email: "yogesh.phanase@nxt-orbit.com",
+    email: "yogesh.phanase@techmars.com",
     avatar: "/assets/consulting-team.png",
   },
   {
@@ -226,7 +226,7 @@ const LEADERSHIP_TEAM = [
     role: "Leadership & Strategic Growth",
     description:
       "Focuses on enterprise client partnerships, digital strategy, and aligning software delivery with business goals.",
-    email: "jaydeep@nxt-orbit.com",
+    email: "jaydeep@techmars.com",
     avatar: "/assets/consulting-team.png",
   },
 ];
@@ -241,7 +241,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 -z-20">
           <img
             src="/assets/consulting-team.png"
-            alt="NXT Orbit Enterprise Advisory"
+            alt="Techmars Enterprise Advisory"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -278,7 +278,7 @@ export default function AboutPage() {
 
             <Reveal from="up" delay={0.12}>
               <p className="max-w-2xl text-lead text-slate-700 leading-relaxed font-normal">
-                NXT Orbit partners with manufacturing and service businesses to design, develop, and modernize enterprise technology that supports operational excellence, digital transformation, and sustainable growth.
+                Techmars partners with manufacturing and service businesses to design, develop, and modernize enterprise technology that supports operational excellence, digital transformation, and sustainable growth.
               </p>
             </Reveal>
 
@@ -361,7 +361,7 @@ export default function AboutPage() {
 
           <div className="mt-12 text-center max-w-2xl mx-auto">
             <p className="text-sm font-semibold text-slate-500 leading-relaxed">
-              Simple does not mean basic. Simple means clear, efficient, maintainable, and purposeful. That is what Keep It Simple means at NXT Orbit.
+              Simple does not mean basic. Simple means clear, efficient, maintainable, and purposeful. That is what Keep It Simple means at Techmars.
             </p>
           </div>
         </Container>
@@ -386,7 +386,7 @@ export default function AboutPage() {
         <div className="pointer-events-none absolute top-0 right-0 bottom-0 w-full lg:w-7/12 overflow-hidden select-none -z-10 flex justify-end">
           <img
             src="/assets/our-story-tech.jpg"
-            alt="NXT Orbit Digital Innovation"
+            alt="Techmars Digital Innovation"
             className="w-full h-full object-cover object-right opacity-90 lg:opacity-100"
           />
           {/* Edge gradient masks so text on left remains 100% readable while the globe & laptop visual on right is crisp and clear */}
@@ -415,7 +415,7 @@ export default function AboutPage() {
                   Technology projects often struggle not because of technical limitations, but because business processes, operational challenges, and long-term objectives are not fully understood before development begins.
                 </p>
                 <p>
-                  That understanding shaped NXT Orbit from the beginning. As organizations embraced digital transformation, we recognized that successful projects required more than technical expertise — they required a deep understanding of business operations, collaboration with stakeholders, and solutions designed around real-world workflows.
+                  That understanding shaped Techmars from the beginning. As organizations embraced digital transformation, we recognized that successful projects required more than technical expertise — they required a deep understanding of business operations, collaboration with stakeholders, and solutions designed around real-world workflows.
                 </p>
                 <p>
                   Today, our capabilities span enterprise applications, digital platforms, cloud technologies, intelligent automation, and technology consulting. While technology continues to evolve, our focus remains unchanged: delivering solutions that create measurable business value.
@@ -786,7 +786,7 @@ export default function AboutPage() {
               </div>
 
               <h2 className="text-display-md sm:text-display-lg font-extrabold text-slate-900">
-                The People Driving NXT Orbit Forward.
+                The People Driving Techmars Forward.
               </h2>
               <p className="mt-3.5 text-lead text-slate-600 leading-relaxed font-normal">
                 Behind every engagement is a team of leaders committed to building technology that creates lasting business value.

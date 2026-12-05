@@ -13,7 +13,7 @@ import { TrustAndFaqSection } from "@/app/shared/sections/TrustAndFaqSection";
 
 export const metadata: Metadata = {
   title: "Selected Work & Case Studies",
-  description: "Products NXTorbit has designed, engineered, and shipped.",
+  description: "Products Techmars has designed, engineered, and shipped.",
 };
 
 const REACH = [
@@ -37,7 +37,7 @@ export default function PortfolioPage() {
         <div className="absolute inset-0 w-full h-full select-none pointer-events-none">
           <img
             src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1600&auto=format&fit=crop"
-            alt="NXTorbit Digital Products & Portfolio Showcase"
+            alt="Techmars Digital Products & Portfolio Showcase"
             className="w-full h-full object-cover object-center lg:object-right opacity-85"
             suppressHydrationWarning
           />

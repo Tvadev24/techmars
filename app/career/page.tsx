@@ -24,7 +24,7 @@ import { HiringProcessSection } from "@/app/shared/sections/HiringProcessSection
 
 export const metadata: Metadata = {
   title: "Careers",
-  description: "Open engineering, design, and operations roles at NXTorbit in Navi Mumbai.",
+  description: "Open engineering, design, and operations roles at Techmars in Navi Mumbai.",
 };
 
 const PERK_ICONS: Record<string, LucideIcon> = {
@@ -61,7 +61,7 @@ export default function CareerPage() {
         <div className="absolute inset-0 w-full h-full select-none pointer-events-none">
           <img
             src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1600&auto=format&fit=crop"
-            alt="NXTorbit Engineering Team & Workplace Culture"
+            alt="Techmars Engineering Team & Workplace Culture"
             className="w-full h-full object-cover object-center lg:object-right opacity-85"
             suppressHydrationWarning
           />
@@ -101,7 +101,7 @@ export default function CareerPage() {
                 See open roles
               </Button>
               <Button
-                href="mailto:info@nxt-orbit.com?subject=Speculative application"
+                href="mailto:info@techmars.com?subject=Speculative application"
                 size="lg"
                 variant="outline"
                 withArrow
@@ -175,7 +175,7 @@ export default function CareerPage() {
         description="We keep speculative applications on file and genuinely go back to them when something opens up."
         primary={{
           label: "Email your CV",
-          href: "mailto:info@nxt-orbit.com?subject=Speculative application",
+          href: "mailto:info@techmars.com?subject=Speculative application",
         }}
         secondary={{ label: "See open roles", href: "#openings" }}
       />

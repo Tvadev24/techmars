@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowUpRight, Clock, Mail, MapPin, Phone } from "lucide-react";
 import {
   COMPANY_LINKS,
@@ -63,7 +62,7 @@ export function Footer() {
           <div className="flex flex-col gap-6">
             <Link
               href="/"
-              aria-label="NXTorbit — home"
+              aria-label="Techmars — home"
               className="w-fit p-0 bg-transparent inline-block"
             >
               <Logo height={42} light />
@@ -71,7 +70,7 @@ export function Footer() {
 
             <div className="flex flex-col gap-1.5">
               <span className="text-base font-bold text-white tracking-wide">
-                NXT Orbit IT Solutions Pvt. Ltd.
+                Techmars IT Solutions Pvt. Ltd.
               </span>
               <span className="text-xs font-mono tracking-widest text-teal-400 font-bold uppercase">
                 Keep It Simple.
@@ -105,24 +104,6 @@ export function Footer() {
                 {CONTACT_DETAILS.hours}
               </ContactRow>
             </dl>
-
-            {/* Sister Company */}
-            <div className="pt-5 border-t border-white/10 flex flex-col items-start gap-2.5">
-              <span className="text-2xs font-mono tracking-widest text-teal-300 font-bold uppercase">
-                Sister Company
-              </span>
-              <div className="group relative inline-flex items-center rounded-none bg-white px-4 py-2.5 sm:px-5 sm:py-3 shadow-md border border-white/20 transition-all duration-300 hover:shadow-lg hover:scale-[1.02]">
-                <Image
-                  src="/assets/IT_Next_Solutions_Logo.png"
-                  alt="ITNext Solutions — Sister Company"
-                  width={240}
-                  height={100}
-                  quality={100}
-                  priority
-                  className="h-11 sm:h-12 w-auto object-contain"
-                />
-              </div>
-            </div>
           </div>
 
           {/* Link columns */}
@@ -156,7 +137,7 @@ export function Footer() {
         {/* Subfooter with extra right-padding to guarantee Twitter/X is never obscured by floating action buttons */}
         <div className="mt-10 flex flex-col gap-4 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between sm:pr-24 lg:pr-28">
           <p className="text-xs text-slate-400 font-medium">
-            © 2026 NXT Orbit IT Solutions Pvt. Ltd. All rights reserved.
+            © 2026 Techmars IT Solutions Pvt. Ltd. All rights reserved.
           </p>
 
           <div className="flex items-center gap-6">

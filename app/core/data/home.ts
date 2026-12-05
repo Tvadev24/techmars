@@ -5,7 +5,7 @@ export const HERO = {
   headline: "Turning Complex Business Operations into Connected Enterprise Systems.",
   /** Word index from which the headline switches to the brand gradient. */
   gradientFrom: 4,
-  lead: "NXT Orbit helps manufacturing and service businesses simplify complex operations through customized enterprise technology. From ERP and CRM to AI, cloud, and digital platforms, we build solutions that integrate seamlessly with your business, improve operational visibility, and support long-term growth.",
+  lead: "Techmars helps manufacturing and service businesses simplify complex operations through customized enterprise technology. From ERP and CRM to AI, cloud, and digital platforms, we build solutions that integrate seamlessly with your business, improve operational visibility, and support long-term growth.",
   primaryCta: { label: "Book a Consultation", href: "/contact" },
   secondaryCta: { label: "Explore Our Solutions", href: "/services" },
 } as const;

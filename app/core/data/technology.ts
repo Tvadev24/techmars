@@ -22,7 +22,7 @@ export const TECHNOLOGY_DATA: Record<string, TechPage> = {
     title: "React Native Development",
     tagline: "One Codebase. Two Platforms. Zero Compromise.",
     description:
-      "React Native lets you build truly native iOS and Android apps from a single JavaScript codebase. At NXTorbit, we've shipped 600+ React Native apps — from scrappy startups to apps with tens of millions of users.",
+      "React Native lets you build truly native iOS and Android apps from a single JavaScript codebase. At Techmars, we've shipped 600+ React Native apps — from scrappy startups to apps with tens of millions of users.",
     heroStats: [
       { value: "600+", label: "React Native Apps" },
       { value: "60fps", label: "Smooth Animations" },
@@ -71,9 +71,9 @@ export const TECHNOLOGY_DATA: Record<string, TechPage> = {
     ],
     techStack: ["React Native", "Expo", "TypeScript", "Redux Toolkit", "React Query", "Reanimated", "Fastlane", "Jest"],
     ctaText: "Build Your React Native App",
-    metaTitle: "React Native Development Company | NXTorbit",
+    metaTitle: "React Native Development Company | Techmars",
     metaDescription:
-      "NXTorbit builds high-performance React Native apps for iOS and Android. 600+ apps delivered with native performance and 95% code reuse.",
+      "Techmars builds high-performance React Native apps for iOS and Android. 600+ apps delivered with native performance and 95% code reuse.",
   },
 
   flutter: {
@@ -131,9 +131,9 @@ export const TECHNOLOGY_DATA: Record<string, TechPage> = {
     ],
     techStack: ["Flutter", "Dart", "Riverpod", "BLoC", "Firebase", "Codemagic", "FlutterFire", "Dio"],
     ctaText: "Start Your Flutter Project",
-    metaTitle: "Flutter App Development Company | NXTorbit",
+    metaTitle: "Flutter App Development Company | Techmars",
     metaDescription:
-      "NXTorbit builds beautiful Flutter apps for iOS, Android, and web from a single codebase. Expert Dart developers with 200+ apps shipped.",
+      "Techmars builds beautiful Flutter apps for iOS, Android, and web from a single codebase. Expert Dart developers with 200+ apps shipped.",
   },
 
   ios: {
@@ -191,9 +191,9 @@ export const TECHNOLOGY_DATA: Record<string, TechPage> = {
     ],
     techStack: ["Swift", "SwiftUI", "UIKit", "Core Data", "CloudKit", "ARKit", "Core ML", "Combine"],
     ctaText: "Build Your iOS App",
-    metaTitle: "iOS App Development Company | NXTorbit",
+    metaTitle: "iOS App Development Company | Techmars",
     metaDescription:
-      "NXTorbit builds premium native iOS apps with Swift and SwiftUI. 400+ App Store apps, 4.8★ avg rating, full Apple ecosystem expertise.",
+      "Techmars builds premium native iOS apps with Swift and SwiftUI. 400+ App Store apps, 4.8★ avg rating, full Apple ecosystem expertise.",
   },
 
   android: {
@@ -251,9 +251,9 @@ export const TECHNOLOGY_DATA: Record<string, TechPage> = {
     ],
     techStack: ["Kotlin", "Jetpack Compose", "Coroutines", "Room", "Hilt", "Retrofit", "Firebase", "Gradle"],
     ctaText: "Build Your Android App",
-    metaTitle: "Android App Development Company | NXTorbit",
+    metaTitle: "Android App Development Company | Techmars",
     metaDescription:
-      "NXTorbit builds native Kotlin and Jetpack Compose Android apps. 450+ apps shipped, tested on 500+ devices, 4.7★ Play Store rating.",
+      "Techmars builds native Kotlin and Jetpack Compose Android apps. 450+ apps shipped, tested on 500+ devices, 4.7★ Play Store rating.",
   },
 
   nodejs: {
@@ -311,9 +311,9 @@ export const TECHNOLOGY_DATA: Record<string, TechPage> = {
     ],
     techStack: ["Node.js", "TypeScript", "Express", "Fastify", "PostgreSQL", "Redis", "Kafka", "Docker"],
     ctaText: "Build Your Node.js Backend",
-    metaTitle: "Node.js Development Company | NXTorbit",
+    metaTitle: "Node.js Development Company | Techmars",
     metaDescription:
-      "NXTorbit builds high-performance Node.js backends, REST & GraphQL APIs, and real-time systems. 300+ projects, 1M+ req/sec sustained.",
+      "Techmars builds high-performance Node.js backends, REST & GraphQL APIs, and real-time systems. 300+ projects, 1M+ req/sec sustained.",
   },
 
   nextjs: {
@@ -371,8 +371,8 @@ export const TECHNOLOGY_DATA: Record<string, TechPage> = {
     ],
     techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Prisma", "Vercel", "PostgreSQL", "Playwright"],
     ctaText: "Build with Next.js",
-    metaTitle: "Next.js Development Company | NXTorbit",
+    metaTitle: "Next.js Development Company | Techmars",
     metaDescription:
-      "NXTorbit builds fast, SEO-optimized Next.js web applications. 250+ projects with 98+ Lighthouse scores and perfect Core Web Vitals.",
+      "Techmars builds fast, SEO-optimized Next.js web applications. 250+ projects with 98+ Lighthouse scores and perfect Core Web Vitals.",
   },
 };

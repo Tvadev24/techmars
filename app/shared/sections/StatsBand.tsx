@@ -34,7 +34,7 @@ const isNumeric = (value: string) => /^\D*[\d.,]+/.test(value);
 export function StatsBand({
   items,
   image = DEFAULT_IMAGE,
-  imageAlt = "NXT Orbit team collaborating around laptops",
+  imageAlt = "Techmars team collaborating around laptops",
   className,
 }: StatsBandProps) {
   const stats = items.filter((item) => isNumeric(item.value));

@@ -25,12 +25,12 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "NXT Orbit | Enterprise Technology Solutions",
-    template: "NXT Orbit | %s",
+    default: "Techmars | Enterprise Technology Solutions",
+    template: "Techmars | %s",
   },
   description:
-    "NXT Orbit builds custom ERP, CRM, and enterprise platforms for manufacturing and service businesses — integrated with your existing systems, not replacing them.",
-  metadataBase: new URL("https://nxt-orbit.com"),
+    "Techmars builds custom ERP, CRM, and enterprise platforms for manufacturing and service businesses — integrated with your existing systems, not replacing them.",
+  metadataBase: new URL("https://techmars.com"),
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

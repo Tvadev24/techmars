@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 /* ==========================================================================
-   NXTORBIT DESIGN SYSTEM
+   TECHMARS DESIGN SYSTEM
    Tokens are the single source of truth. Never hardcode a hex in a component.
    ========================================================================== */
 
 @theme {
   /* ── Brand ─────────────────────────────────────────────────────────────
-     Derived from the NXTorbit mark: deep navy → ocean → teal → aqua.      */
+     Derived from the Techmars mark: deep navy → ocean → teal → aqua.      */
   --color-brand-950: #041624;
   --color-brand-900: #072439;
   --color-brand-800: #0a2e4d;

@@ -253,7 +253,7 @@ export default function NextOrbitFreightPage() {
                 items={[
                   { label: "Home", href: "/" },
                   { label: "Products", href: "/products/nxt-orbit-freight" },
-                  { label: "NXT Orbit Freight" },
+                  { label: "Techmars Freight" },
                 ]}
               />
 
@@ -307,7 +307,7 @@ export default function NextOrbitFreightPage() {
               <Reveal from="up" scale={0.97} className="relative w-full max-w-[540px]">
                 <ServiceHeroImage
                   src="/assets/hero_slider_1.webp"
-                  alt="Stop Managing Logistics. Start Orchestrating Growth - NXT Orbit Freight OS"
+                  alt="Stop Managing Logistics. Start Orchestrating Growth - Techmars Freight OS"
                 />
               </Reveal>
             </div>
@@ -366,7 +366,7 @@ export default function NextOrbitFreightPage() {
                   One Platform. <span className="bg-linear-to-r from-teal-300 to-emerald-300 bg-clip-text text-transparent">Infinite Possibilities.</span>
                 </h4>
                 <p className="text-sm text-slate-300 leading-relaxed mt-0.5 max-w-xl">
-                  NXT Orbit connects your systems, applications, and data—so you can focus on what matters most.
+                  Techmars connects your systems, applications, and data—so you can focus on what matters most.
                 </p>
               </div>
             </div>
@@ -594,7 +594,7 @@ export default function NextOrbitFreightPage() {
                 <div className="bg-slate-950 text-white px-5 py-4 flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <span className="flex size-2 rounded-full bg-emerald-500" />
-                    <span className="text-xs font-bold font-mono tracking-wider">NXTorbit AI Copilot</span>
+                    <span className="text-xs font-bold font-mono tracking-wider">Techmars AI Copilot</span>
                   </div>
                   <Terminal className="size-4 text-teal-400" />
                 </div>
@@ -648,7 +648,7 @@ export default function NextOrbitFreightPage() {
                 </span>
               </div>
               <h2 className="text-display-md sm:text-display-lg font-extrabold text-slate-900">
-                NXT Orbit Freight
+                Techmars Freight
               </h2>
               <p className="text-lead text-slate-600 leading-relaxed max-w-xl">
                 An intelligent, scalable freight management solution that connects shipper, carrier and customer — delivering real-time visibility, operational efficiency and seamless logistics.
@@ -678,7 +678,7 @@ export default function NextOrbitFreightPage() {
                   Smarter Freight. Stronger Supply Chains.
                 </div>
                 <p className="text-sm text-slate-600 leading-relaxed font-normal">
-                  From booking to delivery, NXT Orbit Freight simplifies logistics with technology, automation and real-time insights.
+                  From booking to delivery, Techmars Freight simplifies logistics with technology, automation and real-time insights.
                 </p>
               </div>
             </div>
@@ -787,7 +787,7 @@ export default function NextOrbitFreightPage() {
         eyebrow="ENTERPRISE INTEGRATIONS"
         title="Built for Industry Standards."
         highlightTitle="Connected to Your Tech Stack."
-        description="NXT Orbit Freight bridges sea, air, rail, and customs platforms into a unified single pane of glass, synchronizing seamlessly with your existing enterprise systems."
+        description="Techmars Freight bridges sea, air, rail, and customs platforms into a unified single pane of glass, synchronizing seamlessly with your existing enterprise systems."
         pills={[
           "SAP S/4HANA",
           "Oracle NetSuite",
@@ -820,7 +820,7 @@ export default function NextOrbitFreightPage() {
           },
         ]}
         visualImage="/assets/laptop_integration_visual.png"
-        visualAlt="NXT Orbit Freight Enterprise Integrations"
+        visualAlt="Techmars Freight Enterprise Integrations"
       />
 
       {/* ── 7. Enterprise Security & Infrastructure ── */}

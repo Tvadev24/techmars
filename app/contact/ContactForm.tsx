@@ -22,10 +22,10 @@ const BUDGETS = [
 
 const SERVICES = [
   { value: "", label: "What do you need?" },
-  { value: "courier-express", label: "Courier Express (Shipping & RTO)" },
-  { value: "nxt-wms", label: "NXT WMS (Warehouse OS)" },
-  { value: "nxt-orbit-freight", label: "NXT Orbit Freight OS" },
-  { value: "nxt-sales-finance", label: "NXT Sales & Finance" },
+  { value: "courier-express", label: "Techmars Courier Express (Shipping & RTO)" },
+  { value: "nxt-wms", label: "Techmars WMS (Warehouse OS)" },
+  { value: "nxt-orbit-freight", label: "Techmars Freight OS" },
+  { value: "nxt-sales-finance", label: "Techmars Sales & Finance" },
   { value: "mobile", label: "Mobile App Development" },
   { value: "web", label: "Web Platform Development" },
   { value: "ai", label: "AI & Machine Learning" },

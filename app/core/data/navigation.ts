@@ -24,25 +24,25 @@ export type NavGroup = {
 
 export const PRODUCT_LINKS: NavLink[] = [
   {
-    label: "NXT Orbit Freight",
+    label: "Techmars Freight",
     href: "/products/nxt-orbit-freight",
     description: "AI-native Freight Operating System.",
     icon: "ship",
   },
   {
-    label: "NXT WMS",
+    label: "Techmars WMS",
     href: "/products/nxt-wms",
     description: "Autonomous warehouse management system.",
     icon: "layers",
   },
   {
-    label: "Courier Express",
+    label: "Techmars Courier Express",
     href: "/products/courier-express",
     description: "Multicarrier shipping and RTO defense.",
     icon: "truck",
   },
   {
-    label: "NXT Sales & Finance",
+    label: "Techmars Sales & Finance",
     href: "/products/nxt-sales-finance",
     description: "CRM, billing, and accounting suite.",
     icon: "landmark",
@@ -119,7 +119,7 @@ export const NAV_GROUPS: NavGroup[] = [
     layout: "mega",
     links: PRODUCT_LINKS,
     feature: {
-      title: "NXT Enterprise Suite",
+      title: "Techmars Enterprise Suite",
       description:
         "AI-native Operating Systems for Freight, Warehouse, Courier & Financial operations.",
       href: "/products/nxt-orbit-freight",
@@ -167,8 +167,8 @@ export const NAV_GROUPS: NavGroup[] = [
 export const CONTACT_DETAILS = {
   phone: "+91 9763804442",
   phoneHref: "tel:+919763804442",
-  email: "info@nxt-orbit.com",
-  emailHref: "mailto:info@nxt-orbit.com",
+  email: "info@techmars.com",
+  emailHref: "mailto:info@techmars.com",
   address:
     "Office No. 903, Kamdhenu 23 West, TTC Industrial Area, MIDC, Pawne, Navi Mumbai 400705",
   hours: "Mon–Fri, 10:30 AM – 7:30 PM IST",

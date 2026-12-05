@@ -20,9 +20,9 @@ import { Breadcrumb } from "@/app/shared/ui/Breadcrumb";
 import { CallToAction } from "@/app/shared/sections/CallToAction";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | NXT Orbit IT Solutions",
+  title: "Terms of Service | Techmars IT Solutions",
   description:
-    "Master services agreement terms, intellectual property assignment, SLAs, and commercial governance for NXT Orbit IT Solutions Pvt. Ltd.",
+    "Master services agreement terms, intellectual property assignment, SLAs, and commercial governance for Techmars IT Solutions Pvt. Ltd.",
 };
 
 const SECTIONS = [
@@ -46,7 +46,7 @@ export default function TermsOfServicePage() {
         <div className="absolute inset-0 w-full h-full select-none pointer-events-none">
           <img
             src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop"
-            alt="NXT Orbit Commercial Terms & Master Service Agreement"
+            alt="Techmars Commercial Terms & Master Service Agreement"
             className="w-full h-full object-cover object-center lg:object-right opacity-80"
             suppressHydrationWarning
           />
@@ -81,7 +81,7 @@ export default function TermsOfServicePage() {
 
             <Reveal from="up" delay={0.12}>
               <p className="max-w-2xl text-lead text-ink-600">
-                Commercial agreements, intellectual property ownership guarantees, service availability commitments, and mutual liabilities between NXT Orbit IT Solutions Pvt. Ltd. and our clients.
+                Commercial agreements, intellectual property ownership guarantees, service availability commitments, and mutual liabilities between Techmars IT Solutions Pvt. Ltd. and our clients.
               </p>
             </Reveal>
 
@@ -142,10 +142,10 @@ export default function TermsOfServicePage() {
                 <h2 className="text-2xl font-bold text-ink-900 mb-4">Acceptance &amp; Engagement Scope</h2>
                 <div className="space-y-4 text-sm leading-relaxed text-ink-700">
                   <p>
-                    These Terms of Service, together with any executed Statement of Work (&ldquo;SOW&rdquo;), Service Order, or Service Level Agreement, govern all software engineering, system architecture, advisory, and SaaS subscription deliverables provided by <strong>NXT Orbit IT Solutions Pvt. Ltd.</strong> (&ldquo;NXT Orbit&rdquo;).
+                    These Terms of Service, together with any executed Statement of Work (&ldquo;SOW&rdquo;), Service Order, or Service Level Agreement, govern all software engineering, system architecture, advisory, and SaaS subscription deliverables provided by <strong>Techmars IT Solutions Pvt. Ltd.</strong> (&ldquo;Techmars&rdquo;).
                   </p>
                   <p>
-                    By executing a SOW, accessing NXT Orbit platforms, or issuing a purchase order, the Client entity agrees to be legally bound by these terms. In the event of an explicit conflict between these Terms and a customized SOW signed by authorized officers of both parties, the SOW will prevail.
+                    By executing a SOW, accessing Techmars platforms, or issuing a purchase order, the Client entity agrees to be legally bound by these terms. In the event of an explicit conflict between these Terms and a customized SOW signed by authorized officers of both parties, the SOW will prevail.
                   </p>
                 </div>
               </div>
@@ -159,7 +159,7 @@ export default function TermsOfServicePage() {
                 <h2 className="text-2xl font-bold text-ink-900 mb-4">Service Levels, Availability &amp; Maintenance</h2>
                 <div className="space-y-4 text-sm leading-relaxed text-ink-700">
                   <p>
-                    NXT Orbit commits to high-availability engineering standards for managed platform instances and cloud deployments:
+                    Techmars commits to high-availability engineering standards for managed platform instances and cloud deployments:
                   </p>
                   <div className="grid gap-3 sm:grid-cols-2 mt-2">
                     <div className="rounded-xl border border-hairline bg-surface-muted p-4">
@@ -188,10 +188,10 @@ export default function TermsOfServicePage() {
                 <h2 className="text-2xl font-bold text-ink-900 mb-4">Intellectual Property &amp; Source Code Ownership</h2>
                 <div className="space-y-4 text-sm leading-relaxed text-ink-700">
                   <div className="rounded-xl border border-emerald-200 bg-emerald-50/50 p-4 text-ink-800 text-xs leading-relaxed">
-                    <strong>100% Client Ownership of Custom Code:</strong> Upon complete receipt of agreed milestone payments, NXT Orbit transfers and assigns all right, title, and intellectual property ownership in custom bespoke source code, architectures, database schemas, and documentation engineered specifically for the Client under the applicable SOW.
+                    <strong>100% Client Ownership of Custom Code:</strong> Upon complete receipt of agreed milestone payments, Techmars transfers and assigns all right, title, and intellectual property ownership in custom bespoke source code, architectures, database schemas, and documentation engineered specifically for the Client under the applicable SOW.
                   </div>
                   <p>
-                    <strong>Background Tools &amp; Frameworks:</strong> NXT Orbit retains ownership in pre-existing developer scaffolding, generic libraries, and proprietary software kernels (e.g. NXT WMS core libraries). The Client receives an irrevocable, perpetual, royalty-free, non-exclusive license to utilize, modify, and build upon such components as embedded within their delivered application.
+                    <strong>Background Tools &amp; Frameworks:</strong> Techmars retains ownership in pre-existing developer scaffolding, generic libraries, and proprietary software kernels (e.g. Techmars WMS core libraries). The Client receives an irrevocable, perpetual, royalty-free, non-exclusive license to utilize, modify, and build upon such components as embedded within their delivered application.
                   </p>
                 </div>
               </div>
@@ -208,7 +208,7 @@ export default function TermsOfServicePage() {
                   <ul className="list-disc pl-5 space-y-1.5 text-xs text-ink-700">
                     <li>Provide reasonable access to technical documentation, legacy APIs, and subject matter experts.</li>
                     <li>Conduct User Acceptance Testing (UAT) within designated review periods specified in the project sprint schedule.</li>
-                    <li>Not use platforms to reverse engineer, decompile, or create unauthorized derivative benchmarks of NXT Orbit core modules.</li>
+                    <li>Not use platforms to reverse engineer, decompile, or create unauthorized derivative benchmarks of Techmars core modules.</li>
                   </ul>
                 </div>
               </div>
@@ -257,10 +257,10 @@ export default function TermsOfServicePage() {
                 <h2 className="text-2xl font-bold text-ink-900 mb-4">Warranties &amp; Limitation of Liability</h2>
                 <div className="space-y-3 text-sm leading-relaxed text-ink-700">
                   <p>
-                    <strong>Warranty:</strong> NXT Orbit warrants that custom software will materially conform to the specifications documented in the SOW for a period of 90 days following final production deployment (&ldquo;Warranty Period&rdquo;). Any verified functional defects reported during this window will be rectified without additional professional fees.
+                    <strong>Warranty:</strong> Techmars warrants that custom software will materially conform to the specifications documented in the SOW for a period of 90 days following final production deployment (&ldquo;Warranty Period&rdquo;). Any verified functional defects reported during this window will be rectified without additional professional fees.
                   </p>
                   <p>
-                    <strong>Limitation of Liability:</strong> To the maximum extent permitted by applicable law, neither party shall be liable for indirect, incidental, special, or consequential damages (including loss of profits or business interruption). NXT Orbit&apos;s aggregate liability arising out of an engagement shall not exceed the total fees paid by Client to NXT Orbit under the specific SOW in the preceding twelve (12) month period.
+                    <strong>Limitation of Liability:</strong> To the maximum extent permitted by applicable law, neither party shall be liable for indirect, incidental, special, or consequential damages (including loss of profits or business interruption). Techmars&apos;s aggregate liability arising out of an engagement shall not exceed the total fees paid by Client to Techmars under the specific SOW in the preceding twelve (12) month period.
                   </p>
                 </div>
               </div>
@@ -277,7 +277,7 @@ export default function TermsOfServicePage() {
                     Either party may terminate an engagement for material breach upon thirty (30) days prior written notice if such breach remains uncured. In the event of early termination for convenience by Client, Client shall pay for all work completed and non-recoverable resource allocations through the termination effective date.
                   </p>
                   <p>
-                    Upon contract termination, NXT Orbit will execute an orderly transition, handing over all completed source repositories, build pipelines, and documentation.
+                    Upon contract termination, Techmars will execute an orderly transition, handing over all completed source repositories, build pipelines, and documentation.
                   </p>
                 </div>
               </div>
@@ -311,8 +311,8 @@ export default function TermsOfServicePage() {
                     Formal legal notices, commercial communications, and escalation correspondence must be delivered to:
                   </p>
                   <div className="space-y-2 text-xs font-medium text-ink-800">
-                    <div><strong>Legal Entity:</strong> NXT Orbit IT Solutions Pvt. Ltd.</div>
-                    <div><strong>Corporate Counsel:</strong> <a href="mailto:info@nxt-orbit.com" className="text-brand-600 underline">info@nxt-orbit.com</a></div>
+                    <div><strong>Legal Entity:</strong> Techmars IT Solutions Pvt. Ltd.</div>
+                    <div><strong>Corporate Counsel:</strong> <a href="mailto:info@techmars.com" className="text-brand-600 underline">info@techmars.com</a></div>
                     <div><strong>Headquarters:</strong> Office No. 903, Kamdhenu 23 West, TTC Industrial Area, MIDC, Pawne, Navi Mumbai 400705, India.</div>
                   </div>
                 </div>

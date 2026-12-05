@@ -51,7 +51,7 @@ interface ProcessArcLayoutProps {
 }
 
 /**
- * Clean Process Layout aligned 100% with NXTorbit Brand Teal & Slate Color System.
+ * Clean Process Layout aligned 100% with Techmars Brand Teal & Slate Color System.
  * Features full-section background image support, curved arc dotted line on desktop (lg+),
  * and clean vertical timeline on mobile/tablet (<lg).
  */
@@ -125,11 +125,11 @@ export function ProcessArcLayout({
       <Container>
         <div className="grid gap-12 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-10 xl:gap-14 items-center">
 
-          {/* ── Left Column: Circular Branding Hub (NXTorbit Brand Colors) ── */}
+          {/* ── Left Column: Circular Branding Hub (Techmars Brand Colors) ── */}
           <Reveal from="left" className="relative flex flex-col items-center gap-6 w-full">
             <div className={cn("relative flex flex-col items-center justify-center rounded-full bg-white p-6 sm:p-8 md:p-10 text-center border border-slate-200/90 aspect-square w-full max-w-[290px] sm:max-w-[350px] lg:max-w-[390px] xl:max-w-[430px] mx-auto shrink-0", hubClassName)}>
 
-              {/* Outer NXTorbit Brand Arc */}
+              {/* Outer Techmars Brand Arc */}
               <svg
                 aria-hidden
                 className="absolute inset-0 size-full pointer-events-none"
@@ -137,7 +137,7 @@ export function ProcessArcLayout({
                 fill="none"
               >
                 <defs>
-                  <linearGradient id="nxtorbit-brand-arc-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <linearGradient id="techmars-brand-arc-grad" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop offset="0%" stopColor="#00BBA9" />
                     <stop offset="60%" stopColor="#009990" />
                     <stop offset="100%" stopColor="#0284c7" />
@@ -146,7 +146,7 @@ export function ProcessArcLayout({
 
                 <path
                   d="M 220 20 A 200 200 0 1 0 220 420"
-                  stroke="url(#nxtorbit-brand-arc-grad)"
+                  stroke="url(#techmars-brand-arc-grad)"
                   strokeWidth="14"
                   strokeLinecap="round"
                   className="opacity-95"

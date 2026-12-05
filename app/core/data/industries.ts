@@ -80,9 +80,9 @@ export const INDUSTRIES_DATA: Record<string, IndustryPage> = {
       "Pharmacy & Prescription Apps",
     ],
     ctaText: "Build Your Health Tech Solution",
-    metaTitle: "Healthcare App Development | NXTorbit",
+    metaTitle: "Healthcare App Development | Techmars",
     metaDescription:
-      "NXTorbit builds HIPAA-compliant telemedicine, EHR, and AI healthcare applications. 80+ health apps delivered, 10M+ patients served.",
+      "Techmars builds HIPAA-compliant telemedicine, EHR, and AI healthcare applications. 80+ health apps delivered, 10M+ patients served.",
   },
 
   fintech: {
@@ -149,9 +149,9 @@ export const INDUSTRIES_DATA: Record<string, IndustryPage> = {
       "Open Banking APIs",
     ],
     ctaText: "Build Your Fintech Product",
-    metaTitle: "Fintech App Development | NXTorbit",
+    metaTitle: "Fintech App Development | Techmars",
     metaDescription:
-      "NXTorbit builds PCI-DSS compliant payment, lending, and digital banking applications. 60+ fintech apps, $5B+ in transactions processed.",
+      "Techmars builds PCI-DSS compliant payment, lending, and digital banking applications. 60+ fintech apps, $5B+ in transactions processed.",
   },
 
   education: {
@@ -218,9 +218,9 @@ export const INDUSTRIES_DATA: Record<string, IndustryPage> = {
       "Coding Bootcamp Platforms",
     ],
     ctaText: "Build Your Edtech Platform",
-    metaTitle: "EdTech App Development | NXTorbit",
+    metaTitle: "EdTech App Development | Techmars",
     metaDescription:
-      "NXTorbit builds e-learning platforms, LMS, and edtech apps that reach millions of learners. SCORM compliant, AI-powered, mobile-first.",
+      "Techmars builds e-learning platforms, LMS, and edtech apps that reach millions of learners. SCORM compliant, AI-powered, mobile-first.",
   },
 
   ecommerce: {
@@ -287,9 +287,9 @@ export const INDUSTRIES_DATA: Record<string, IndustryPage> = {
       "Luxury & Fashion Commerce",
     ],
     ctaText: "Build Your Commerce Platform",
-    metaTitle: "E-Commerce App Development | NXTorbit",
+    metaTitle: "E-Commerce App Development | Techmars",
     metaDescription:
-      "NXTorbit builds high-converting e-commerce platforms, marketplaces, and headless commerce solutions. $500M+ GMV processed across 100+ projects.",
+      "Techmars builds high-converting e-commerce platforms, marketplaces, and headless commerce solutions. $500M+ GMV processed across 100+ projects.",
   },
 
   logistics: {
@@ -356,9 +356,9 @@ export const INDUSTRIES_DATA: Record<string, IndustryPage> = {
       "Supply Chain Analytics",
     ],
     ctaText: "Build Your Logistics Platform",
-    metaTitle: "Logistics App Development | NXTorbit",
+    metaTitle: "Logistics App Development | Techmars",
     metaDescription:
-      "NXTorbit builds fleet management, last-mile delivery, and supply chain visibility platforms. 5M+ daily deliveries tracked across 50+ logistics apps.",
+      "Techmars builds fleet management, last-mile delivery, and supply chain visibility platforms. 5M+ daily deliveries tracked across 50+ logistics apps.",
   },
 
   entertainment: {
@@ -425,9 +425,9 @@ export const INDUSTRIES_DATA: Record<string, IndustryPage> = {
       "Sports & Live Score Apps",
     ],
     ctaText: "Build Your Entertainment Platform",
-    metaTitle: "Entertainment App Development | NXTorbit",
+    metaTitle: "Entertainment App Development | Techmars",
     metaDescription:
-      "NXTorbit builds OTT streaming, creator platforms, and entertainment apps. 50M+ DAU served across 40+ entertainment products.",
+      "Techmars builds OTT streaming, creator platforms, and entertainment apps. 50M+ DAU served across 40+ entertainment products.",
   },
   manufacturing: {
     slug: "manufacturing",
@@ -491,9 +491,9 @@ export const INDUSTRIES_DATA: Record<string, IndustryPage> = {
       "Metal & Heavy Fabrication",
     ],
     ctaText: "Consult a Manufacturing Architect",
-    metaTitle: "Manufacturing & Industrial IoT Solutions | NXT Orbit",
+    metaTitle: "Manufacturing & Industrial IoT Solutions | Techmars",
     metaDescription:
-      "Mission-critical MES, Industrial IoT telemetry, plant automation, and SAP-integrated manufacturing software engineered by NXT Orbit.",
+      "Mission-critical MES, Industrial IoT telemetry, plant automation, and SAP-integrated manufacturing software engineered by Techmars.",
   },
   "professional-services": {
     slug: "professional-services",
@@ -557,7 +557,7 @@ export const INDUSTRIES_DATA: Record<string, IndustryPage> = {
       "Recruitment & Executive Search",
     ],
     ctaText: "Build Your Practice Platform",
-    metaTitle: "Professional Services Technology Solutions | NXT Orbit",
+    metaTitle: "Professional Services Technology Solutions | Techmars",
     metaDescription:
       "Custom practice management systems, client portals, automated billing, and resource planning software for professional services firms.",
   },

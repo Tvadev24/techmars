@@ -44,7 +44,7 @@ export function HeroVisual() {
           <motion.img
             key={currentIndex}
             src={SLIDER_IMAGES[currentIndex]}
-            alt={`NXTorbit Consultancy Slide ${currentIndex + 1}`}
+            alt={`Techmars Consultancy Slide ${currentIndex + 1}`}
             initial={{ opacity: 0, scale: 1.02 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.98 }}

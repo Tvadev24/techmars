@@ -136,7 +136,7 @@ export function Faq() {
             <div className="mt-4 hidden overflow-hidden rounded-2xl border border-slate-200 sm:block">
               <img
                 src={FAQ_IMAGE}
-                alt="NXTorbit engineers working at their desks"
+                alt="Techmars engineers working at their desks"
                 className="aspect-[16/10] w-full object-cover"
                 loading="lazy"
               />
@@ -174,7 +174,7 @@ export function Faq() {
             </div>
 
             <p className="border-t border-white/10 pt-6 text-sm sm:text-base leading-relaxed text-slate-300 lg:col-span-6 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
-              NXTorbit operates under strict international quality guidelines. Our products undergo rigorous functional testing, stress auditing, and regular third-party security audits to ensure enterprise compliance globally.
+              Techmars operates under strict international quality guidelines. Our products undergo rigorous functional testing, stress auditing, and regular third-party security audits to ensure enterprise compliance globally.
             </p>
           </div>
         </Reveal>

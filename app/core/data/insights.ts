@@ -53,7 +53,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     },
     image: "/assets/insight_erp_3d.jpg",
     themeColor: "#008c83",
-    metaTitle: "ERP Implementation Without Operational Downtime | NXT Orbit Insights",
+    metaTitle: "ERP Implementation Without Operational Downtime | Techmars Insights",
     metaDescription: "Proven strategies for integrating modern ERP platforms without disrupting live manufacturing floor operations and legacy dependencies.",
     executiveSummary: "Enterprise ERP transformations often fail not from flawed software, but from live operational friction. When new systems disrupt shop-floor workflows or cause inventory reporting latency, the business suffers immediate financial damage. Our phased, shadow-execution methodology decouples cutover risk, ensuring continuous operations throughout migration.",
     keyChallenges: [
@@ -121,7 +121,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     ],
     quote: {
       text: "A successful ERP implementation is invisible to your customers until they notice faster deliveries and flawless billing.",
-      attribution: "NXT Orbit Enterprise Delivery Manifesto",
+      attribution: "Techmars Enterprise Delivery Manifesto",
     },
     faqs: [
       {
@@ -147,7 +147,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     },
     image: "/assets/insight_cloud_3d.jpg",
     themeColor: "#0284c7",
-    metaTitle: "Decoupling Monolithic Legacy Architectures | NXT Orbit Insights",
+    metaTitle: "Decoupling Monolithic Legacy Architectures | Techmars Insights",
     metaDescription: "Strategies for breaking legacy monoliths into scalable microservices using API gateways, strangler fig patterns, and secure database contracts.",
     executiveSummary: "Total rewrites fail up to 70% of the time. The pragmatic approach to enterprise modernization is incremental decoupling via the Strangler Fig pattern — wrapping existing legacy databases in secure API contracts while migrating high-traffic operational paths to autonomous microservices.",
     keyChallenges: [
@@ -215,7 +215,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     ],
     quote: {
       text: "Modernization isn't about throwing away working code; it's about emancipating your business velocity from legacy architectural constraints.",
-      attribution: "NXT Orbit Infrastructure Whitepaper",
+      attribution: "Techmars Infrastructure Whitepaper",
     },
     faqs: [
       {
@@ -241,7 +241,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     },
     image: "/assets/insight_ai_3d.jpg",
     themeColor: "#7c3aed",
-    metaTitle: "Deploying Pragmatic Enterprise AI Workflows | NXT Orbit Insights",
+    metaTitle: "Deploying Pragmatic Enterprise AI Workflows | Techmars Insights",
     metaDescription: "Moving beyond superficial AI chatbots to deterministic, secure, and production-ready workflow automation with private data governance.",
     executiveSummary: "Enterprise AI delivers real value only when tied to deterministic operational goals: automated invoice parsing, predictive dispatch scheduling, and instantaneous internal knowledge retrieval with strict zero-data-retention compliance.",
     keyChallenges: [
@@ -309,7 +309,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     ],
     quote: {
       text: "The best enterprise AI doesn't feel like a futuristic novelty — it feels like quiet, infallible efficiency embedded into daily tools.",
-      attribution: "NXT Orbit AI Architecture Review",
+      attribution: "Techmars AI Architecture Review",
     },
     faqs: [
       {
@@ -335,7 +335,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     },
     image: "/assets/insight_devops_3d.jpg",
     themeColor: "#0891b2",
-    metaTitle: "Enterprise Cloud & DevOps Resiliency | NXT Orbit Insights",
+    metaTitle: "Enterprise Cloud & DevOps Resiliency | Techmars Insights",
     metaDescription: "Building zero-downtime CI/CD pipelines, high-availability multi-region architectures, and automated infrastructure as code.",
     executiveSummary: "True enterprise reliability requires automated infrastructure as code, declarative GitOps workflows, and multi-zone failovers that guarantee your business keeps operating even during major cloud provider outages.",
     keyChallenges: [
@@ -403,7 +403,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     ],
     quote: {
       text: "DevOps is not a team or a title — it is the engineering discipline that makes reliable software delivery completely boring and predictable.",
-      attribution: "NXT Orbit Cloud Infrastructure Principles",
+      attribution: "Techmars Cloud Infrastructure Principles",
     },
     faqs: [
       {
@@ -429,7 +429,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     },
     image: "/assets/warehouse_wms_3d.jpg",
     themeColor: "#d97706",
-    metaTitle: "Sub-Second Warehouse Digital Transformation | NXT Orbit Insights",
+    metaTitle: "Sub-Second Warehouse Digital Transformation | Techmars Insights",
     metaDescription: "Accelerating picking accuracy, bin allocation, and real-time inventory synchronization with enterprise ERP backbones.",
     executiveSummary: "Modern warehouses cannot afford batch sync delays. Every bin transfer, barcode scan, and dispatch manifest must update across inventory ledgers in sub-second intervals to eliminate stockouts, ghost inventory, and shipping penalties.",
     keyChallenges: [
@@ -497,7 +497,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     ],
     quote: {
       text: "A high-performance warehouse isn't measured by square footage — it's measured by the speed and accuracy of stock velocity through the facility.",
-      attribution: "NXT Orbit Supply Chain Manifesto",
+      attribution: "Techmars Supply Chain Manifesto",
     },
     faqs: [
       {
@@ -523,7 +523,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     },
     image: "/assets/insight_workflow_3d.jpg",
     themeColor: "#059669",
-    metaTitle: "Automating Complex Enterprise Business Processes | NXT Orbit Insights",
+    metaTitle: "Automating Complex Enterprise Business Processes | Techmars Insights",
     metaDescription: "Eliminating manual spreadsheet dependency, bridging departmental silos, and accelerating cross-functional approval cycles.",
     executiveSummary: "Growth stalls when operations rely on human copy-pasting between spreadsheets, emails, and disconnected SaaS apps. Enterprise automation connects disparate systems with deterministic approval pipelines, intelligent document parsing, and audit-ready governance.",
     keyChallenges: [
@@ -591,7 +591,7 @@ export const INSIGHTS_DATA: Record<string, InsightDetail> = {
     ],
     quote: {
       text: "When you eliminate manual copy-pasting between systems, you give your smartest teams their days back to actually grow the business.",
-      attribution: "NXT Orbit Operations Practice",
+      attribution: "Techmars Operations Practice",
     },
     faqs: [
       {

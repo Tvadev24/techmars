@@ -14,7 +14,7 @@ import {
   Check,
 } from "lucide-react";
 
-const STORAGE_KEY = "nxorbit_cookie_consent_v1";
+const STORAGE_KEY = "techmars_cookie_consent_v1";
 
 interface CookiePreferences {
   necessary: boolean;

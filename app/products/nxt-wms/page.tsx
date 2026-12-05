@@ -93,7 +93,7 @@ const WMS_ROLE_TABS = [
     icon: BarChart3,
     intro: "Maintain absolute control over how your operational software and floor teams perform.",
     points: [
-      { title: "System Utilization Reports", desc: "Pure analytics on how the NXT WMS application is being utilized across branches, modules, and shift hours." },
+      { title: "System Utilization Reports", desc: "Pure analytics on how the Techmars WMS application is being utilized across branches, modules, and shift hours." },
       { title: "Personalized User & Staff Audits", desc: "Track individual operator activity, task completion rates, picking errors, and system interactions to optimize labor allocation." },
       { title: "What's Going Wrong Radar", desc: "AI scans system operations in the background to flag operational bottlenecks, unauthorized overrides, or stagnant inventory incurring holding costs." },
       { title: "Hardware & Scanner Latency Logs", desc: "Monitor wireless RF gun connectivity, barcode scan response times, and automated conveyor sensor health." }
@@ -275,7 +275,7 @@ export default function NextOrbitWmsPage() {
                 items={[
                   { label: "Home", href: "/" },
                   { label: "Products", href: "/products/nxt-wms" },
-                  { label: "NXT WMS" },
+                  { label: "Techmars WMS" },
                 ]}
               />
 
@@ -313,7 +313,7 @@ export default function NextOrbitWmsPage() {
               <Reveal from="up" scale={0.97} className="relative w-full max-w-[540px]">
                 <ServiceHeroImage
                   src="/assets/hero_slider_2.webp"
-                  alt="Total Warehouse Intelligence & Capacity Yield - NXT WMS"
+                  alt="Total Warehouse Intelligence & Capacity Yield - Techmars WMS"
                 />
               </Reveal>
             </div>
@@ -612,7 +612,7 @@ export default function NextOrbitWmsPage() {
                 <div className="bg-slate-950 text-white px-5 py-4 flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <span className="flex size-2 rounded-full bg-emerald-500" />
-                    <span className="text-xs font-bold font-mono tracking-wider">NXT WMS AI Copilot</span>
+                    <span className="text-xs font-bold font-mono tracking-wider">Techmars WMS AI Copilot</span>
                   </div>
                   <Terminal className="size-4 text-teal-400" />
                 </div>
@@ -659,7 +659,7 @@ export default function NextOrbitWmsPage() {
         eyebrow="GLOBAL OPERATIONAL STANDARDS"
         title="Built for Industry Standards."
         highlightTitle="100% Tailored to Your Process."
-        description="NXT WMS combines standardized industry best practices with deep workflow customization, seamlessly connecting via open APIs to SAP, Zoho, Oracle, and automated warehouse machinery."
+        description="Techmars WMS combines standardized industry best practices with deep workflow customization, seamlessly connecting via open APIs to SAP, Zoho, Oracle, and automated warehouse machinery."
         pills={[
           "SAP Warehouse",
           "Oracle NetSuite",
@@ -692,7 +692,7 @@ export default function NextOrbitWmsPage() {
           },
         ]}
         visualImage="/assets/laptop_integration_visual.png"
-        visualAlt="NXT WMS Global Operational Standards"
+        visualAlt="Techmars WMS Global Operational Standards"
       />
 
       {/* ── 5.5. Trust Certifications & FAQ ── */}
@@ -702,7 +702,7 @@ export default function NextOrbitWmsPage() {
       <CallToAction
         eyebrow="HIGH-YIELD REVENUE ASSETS"
         title="Transform Your Warehouse into a High-Yield Revenue Asset."
-        description="Book a personalized walkthrough with our supply chain architects to see how NXT WMS optimizes space, staff, and system utilization."
+        description="Book a personalized walkthrough with our supply chain architects to see how Techmars WMS optimizes space, staff, and system utilization."
         primary={{ label: "Schedule Enterprise Demo", href: "/contact" }}
         secondary={{ label: "Call +91 9763804442", href: "tel:+919763804442" }}
       />

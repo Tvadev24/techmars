@@ -42,7 +42,7 @@ export default function ContactPage() {
         <div className="absolute inset-0 w-full h-full select-none pointer-events-none">
           <img
             src="https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?q=80&w=1600&auto=format&fit=crop"
-            alt="NXTorbit Engineering Consultation & Client Workspace"
+            alt="Techmars Engineering Consultation & Client Workspace"
             className="w-full h-full object-cover object-right opacity-100"
             suppressHydrationWarning
           />
@@ -190,7 +190,7 @@ export default function ContactPage() {
           {/* Interactive Embedded Google Map Container */}
           <div className="mt-12 relative h-[360px] sm:h-[440px] rounded-2xl border border-slate-200/90 bg-white p-2 overflow-hidden">
             <iframe
-              title="NXTorbit Navi Mumbai Studio Map"
+              title="Techmars Navi Mumbai Studio Map"
               src="https://maps.google.com/maps?q=Kamdhenu%2023%20West%2C%20TTC%20Industrial%20Area%2C%20MIDC%2C%20Pawne%2C%20Navi%20Mumbai%20400705&t=&z=15&ie=UTF8&iwloc=&output=embed"
               className="w-full h-full rounded-2xl border-0"
               loading="lazy"

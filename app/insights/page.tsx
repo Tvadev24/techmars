@@ -86,7 +86,7 @@ const STRATEGIC_FAQS = [
       "Complete rewrites fail over 70% of the time due to lost edge-case institutional logic. We champion the Strangler Fig pattern: decoupling high-friction modules (like billing, checkout, or dispatch) into high-performance micro-services while preserving stable core ledgers.",
   },
   {
-    question: "How does NXT Orbit evaluate where AI delivers legitimate enterprise ROI?",
+    question: "How does Techmars evaluate where AI delivers legitimate enterprise ROI?",
     answer:
       "We focus on operational bottlenecks: unstructured document intake (OCR + LLM validation for logistics bills of lading), anomaly detection in high-volume warehouse fulfillment, and predictive equipment maintenance — never generic chatbots.",
   },
@@ -109,7 +109,7 @@ export default function InsightsIndexPage() {
         <div className="absolute inset-0 w-full h-full select-none pointer-events-none">
           <img
             src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1600&auto=format&fit=crop"
-            alt="NXTorbit Enterprise Technology Insights & Perspectives"
+            alt="Techmars Enterprise Technology Insights & Perspectives"
             className="w-full h-full object-cover object-center lg:object-right opacity-85"
             suppressHydrationWarning
           />
@@ -276,7 +276,7 @@ export default function InsightsIndexPage() {
         </Container>
       </Section>
 
-      {/* ── Section: The NXT Orbit Engineering Doctrine ── */}
+      {/* ── Section: The Techmars Engineering Doctrine ── */}
       <Section tone="muted" spacing="lg" id="doctrine">
         <Container>
           <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-10">
@@ -285,7 +285,7 @@ export default function InsightsIndexPage() {
                 OUR ARCHITECTURAL STANDARDS
               </span>
               <h2 className="mt-3 text-display-md sm:text-display-lg font-extrabold text-slate-900">
-                The NXT Orbit Engineering Doctrine
+                The Techmars Engineering Doctrine
               </h2>
               <p className="mt-4 text-lead text-slate-600 leading-relaxed font-normal">
                 Every enterprise module and advisory report we ship adheres to four foundational technical criteria designed to eliminate downtime and protect enterprise balance sheets.
@@ -330,7 +330,7 @@ export default function InsightsIndexPage() {
       <StatsBand
         items={INSIGHTS_STATS}
         image="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=900&auto=format&fit=crop"
-        imageAlt="NXT Orbit enterprise architecture team"
+        imageAlt="Techmars enterprise architecture team"
       />
 
       {/* ── Strategic Decision FAQs ── */}

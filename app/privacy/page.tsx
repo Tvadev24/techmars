@@ -19,9 +19,9 @@ import { Breadcrumb } from "@/app/shared/ui/Breadcrumb";
 import { CallToAction } from "@/app/shared/sections/CallToAction";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | NXT Orbit IT Solutions",
+  title: "Privacy Policy | Techmars IT Solutions",
   description:
-    "Enterprise data protection policies, governance principles, and compliance commitments of NXT Orbit IT Solutions Pvt. Ltd.",
+    "Enterprise data protection policies, governance principles, and compliance commitments of Techmars IT Solutions Pvt. Ltd.",
 };
 
 const SECTIONS = [
@@ -44,7 +44,7 @@ export default function PrivacyPolicyPage() {
         <div className="absolute inset-0 w-full h-full select-none pointer-events-none">
           <img
             src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1600&auto=format&fit=crop"
-            alt="NXT Orbit Data Governance & Security"
+            alt="Techmars Data Governance & Security"
             className="w-full h-full object-cover object-center lg:object-right opacity-80"
             suppressHydrationWarning
           />
@@ -79,7 +79,7 @@ export default function PrivacyPolicyPage() {
 
             <Reveal from="up" delay={0.12}>
               <p className="max-w-2xl text-lead text-ink-600">
-                We believe enterprise privacy is a fundamental engineering requirement. This document outlines how NXT Orbit IT Solutions Pvt. Ltd. collects, protects, isolates, and processes customer information.
+                We believe enterprise privacy is a fundamental engineering requirement. This document outlines how Techmars IT Solutions Pvt. Ltd. collects, protects, isolates, and processes customer information.
               </p>
             </Reveal>
 
@@ -140,7 +140,7 @@ export default function PrivacyPolicyPage() {
                 <h2 className="text-2xl font-bold text-ink-900 mb-4">Overview & Scope</h2>
                 <div className="space-y-4 text-sm leading-relaxed text-ink-700">
                   <p>
-                    This Privacy Policy applies to all digital platforms, cloud services, software development engagements, and websites operated by <strong>NXT Orbit IT Solutions Pvt. Ltd.</strong> (&ldquo;NXT Orbit&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;), registered at Office No. 903, Kamdhenu 23 West, TTC Industrial Area, MIDC, Pawne, Navi Mumbai 400705, India.
+                    This Privacy Policy applies to all digital platforms, cloud services, software development engagements, and websites operated by <strong>Techmars IT Solutions Pvt. Ltd.</strong> (&ldquo;Techmars&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;), registered at Office No. 903, Kamdhenu 23 West, TTC Industrial Area, MIDC, Pawne, Navi Mumbai 400705, India.
                   </p>
                   <p>
                     We operate primarily as a business-to-business enterprise technology engineering partner. Our services are tailored to enterprise clients, startups, and institutions. We never sell, monetize, broker, or trade client data or end-user records to third-party advertising networks.
@@ -178,7 +178,7 @@ export default function PrivacyPolicyPage() {
                     </div>
                   </div>
                   <p className="text-xs text-ink-500 italic mt-2">
-                    Client application data processed through custom software engineered by NXT Orbit remains the exclusive, intellectual property and confidential material of the respective client.
+                    Client application data processed through custom software engineered by Techmars remains the exclusive, intellectual property and confidential material of the respective client.
                   </p>
                 </div>
               </div>
@@ -281,7 +281,7 @@ export default function PrivacyPolicyPage() {
                     Under applicable data protection laws including the European Union General Data Protection Regulation (GDPR) and the Digital Personal Data Protection (DPDP) Act of India, you possess the right to:
                   </p>
                   <ul className="list-disc pl-5 space-y-1.5 text-xs text-ink-700">
-                    <li>Request confirmation and access to personal data processed by NXT Orbit.</li>
+                    <li>Request confirmation and access to personal data processed by Techmars.</li>
                     <li>Obtain rectification of inaccurate or incomplete records.</li>
                     <li>Demand erasure (&ldquo;Right to be Forgotten&rdquo;) where statutory retention is not required.</li>
                     <li>Export data in a structured, machine-readable format (&ldquo;Data Portability&rdquo;).</li>
@@ -315,7 +315,7 @@ export default function PrivacyPolicyPage() {
                   </p>
                   <div className="space-y-2 text-xs font-medium text-ink-800">
                     <div><strong>Attention:</strong> Data Protection &amp; Compliance Office</div>
-                    <div><strong>Email:</strong> <a href="mailto:info@nxt-orbit.com" className="text-brand-600 underline">info@nxt-orbit.com</a></div>
+                    <div><strong>Email:</strong> <a href="mailto:info@techmars.com" className="text-brand-600 underline">info@techmars.com</a></div>
                     <div><strong>Telephone:</strong> +91 9763804442</div>
                     <div><strong>Address:</strong> Office No. 903, Kamdhenu 23 West, TTC Industrial Area, MIDC, Pawne, Navi Mumbai 400705, India.</div>
                   </div>

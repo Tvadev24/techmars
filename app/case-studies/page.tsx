@@ -14,7 +14,7 @@ import { TrustAndFaqSection } from "@/app/shared/sections/TrustAndFaqSection";
 
 export const metadata: Metadata = {
   title: "Case Studies",
-  description: "How NXTorbit built and scaled products across social, fintech, media, and logistics.",
+  description: "How Techmars built and scaled products across social, fintech, media, and logistics.",
 };
 
 /**
@@ -33,7 +33,7 @@ export default function CaseStudiesPage() {
         <div className="absolute inset-0 w-full h-full select-none pointer-events-none">
           <img
             src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=1600&auto=format&fit=crop"
-            alt="NXTorbit Case Studies & UI/UX Product Architecture"
+            alt="Techmars Case Studies & UI/UX Product Architecture"
             className="w-full h-full object-cover object-center lg:object-right opacity-85"
             suppressHydrationWarning
           />
