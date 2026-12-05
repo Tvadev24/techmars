@@ -13,7 +13,7 @@ const VARIANTS: Record<Variant, string> = {
   primary:
     "bg-brand-950 text-white hover:bg-brand-900 shadow-xs hover:shadow-md transition-all",
   accent:
-    "bg-brand-300 text-white hover:bg-brand-400 shadow-xs hover:shadow-md font-semibold transition-all",
+    "bg-brand-500 text-white hover:bg-brand-600 shadow-xs hover:shadow-md font-semibold transition-all",
   outline:
     "border border-slate-300 bg-white text-slate-900 hover:border-brand-500 hover:text-brand-600 hover:bg-brand-50/80 shadow-xs hover:shadow-md transition-all",
   ghost: "text-brand-600 hover:bg-brand-50 hover:text-brand-700 transition-colors",
@@ -22,7 +22,7 @@ const VARIANTS: Record<Variant, string> = {
   "outline-light":
     "border border-white/45 text-white hover:border-white/80 hover:bg-white/15 backdrop-blur-xs shadow-xs hover:shadow-md transition-all",
   orange:
-    "bg-orange-500 text-white hover:bg-orange-600 shadow-xs hover:shadow-md font-semibold transition-all",
+    "bg-[#eb5b28] text-white hover:bg-[#d64a19] shadow-xs hover:shadow-md font-semibold transition-all",
 };
 
 const SIZES: Record<Size, string> = {

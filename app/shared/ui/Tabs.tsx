@@ -71,7 +71,7 @@ export function Tabs({
                 "relative z-10 shrink-0 rounded-full px-4 sm:px-5 py-2 text-xs sm:text-sm font-bold whitespace-nowrap transition-all duration-300",
                 selected
                   ? light
-                    ? "text-[#01141b]"
+                    ? "text-white"
                     : "text-white"
                   : light
                     ? "text-slate-300 hover:text-white"
@@ -84,8 +84,8 @@ export function Tabs({
                   className={cn(
                     "absolute inset-0 -z-10 rounded-full",
                     light
-                      ? "bg-linear-to-r from-teal-300 to-teal-400"
-                      : "bg-[#01242e] border border-[#00d2c4]/20",
+                      ? "bg-linear-to-r from-[#0c6db5] to-[#eb5b28]"
+                      : "bg-brand-950 border border-brand-500/30",
                   )}
                   transition={{ type: "spring", stiffness: 420, damping: 32 }}
                 />

@@ -31,25 +31,25 @@ export function CallToAction({
       {/* Ambient background glows */}
       <div
         aria-hidden
-        className="pointer-events-none absolute -top-40 -left-40 size-[36rem] rounded-full bg-[#00d2c4]/5 blur-[130px]"
+        className="pointer-events-none absolute -top-40 -left-40 size-[36rem] rounded-full bg-sky-400/8 blur-[130px]"
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute -bottom-40 right-0 size-[42rem] rounded-full bg-[#00a896]/10 blur-[150px]"
+        className="pointer-events-none absolute -bottom-40 right-0 size-[42rem] rounded-full bg-[#eb5b28]/10 blur-[150px]"
       />
 
       <Container className="relative z-10">
         <div 
-          className="relative overflow-hidden rounded-3xl sm:rounded-[2.5rem] border-2 border-white/12 bg-[#070D1B] py-6 px-4.5 sm:py-8 sm:px-10 lg:py-10 lg:px-12"
+          className="relative overflow-hidden rounded-xl sm:rounded-2xl border-2 border-white/12 bg-brand-950 py-6 px-4.5 sm:py-8 sm:px-10 lg:py-10 lg:px-12"
         >
           {/* Subtle background glow effect */}
           <div
             aria-hidden
-            className="pointer-events-none absolute -top-40 -left-40 size-96 rounded-full bg-teal-500/10 blur-[120px]"
+            className="pointer-events-none absolute -top-40 -left-40 size-96 rounded-full bg-brand-500/15 blur-[120px]"
           />
           <div
             aria-hidden
-            className="pointer-events-none absolute -bottom-40 -right-40 size-96 rounded-full bg-brand-500/10 blur-[120px]"
+            className="pointer-events-none absolute -bottom-40 -right-40 size-96 rounded-full bg-[#eb5b28]/12 blur-[120px]"
           />
 
 
@@ -62,22 +62,22 @@ export function CallToAction({
                 {title.includes("Business Problem") ? (
                   <>
                     Let's Start with the{" "}
-                    <span className="text-[#00d2c4]">Business Problem,</span> Not the Code.
+                    <span className="text-sky-400">Business Problem,</span> Not the Code.
                   </>
                 ) : title.includes("moves your business forward") ? (
                   <>
                     Let's build technology that{" "}
-                    <span className="text-[#00d2c4]">moves your business forward.</span>
+                    <span className="text-sky-400">moves your business forward.</span>
                   </>
                 ) : title.includes("Exceptional Together") ? (
                   <>
                     Let's Build Something{" "}
-                    <span className="text-[#00d2c4]">Exceptional Together</span>
+                    <span className="text-sky-400">Exceptional Together</span>
                   </>
                 ) : title.includes("actually love?") ? (
                   <>
                     Ready to build an app your users will{" "}
-                    <span className="text-[#00d2c4]">actually love?</span>
+                    <span className="text-sky-400">actually love?</span>
                   </>
                 ) : (
                   title

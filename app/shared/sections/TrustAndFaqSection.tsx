@@ -58,13 +58,13 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
         <div className="grid gap-8 lg:grid-cols-12 lg:gap-12 items-start">
 
           {/* ── Left Column: Trust Certifications (Distinct Highlighted Visual Card) ── */}
-          <div className="lg:col-span-5 relative overflow-hidden rounded-3xl border border-teal-200/90 bg-linear-to-br from-[#f0fbf8] via-white to-[#edf9f6] p-6 sm:p-8 lg:p-8">
-            {/* Top Teal Gradient Accent Line */}
-            <div className="absolute top-0 left-0 right-0 h-1 bg-linear-to-r from-teal-500 via-emerald-400 to-teal-600" />
+          <div className="lg:col-span-5 relative overflow-hidden rounded-3xl border border-brand-200/90 bg-linear-to-br from-[#eff8ff] via-white to-[#fff7ed]/60 p-6 sm:p-8 lg:p-8">
+            {/* Top Techmars Gradient Accent Line */}
+            <div className="absolute top-0 left-0 right-0 h-1 bg-linear-to-r from-[#0c6db5] via-[#0ea5e9] to-[#eb5b28]" />
             
             {/* Ambient Background Glows */}
-            <div className="pointer-events-none absolute -top-16 -right-16 size-48 rounded-full bg-teal-400/10 blur-2xl" />
-            <div className="pointer-events-none absolute -bottom-16 -left-16 size-48 rounded-full bg-emerald-400/10 blur-2xl" />
+            <div className="pointer-events-none absolute -top-16 -right-16 size-48 rounded-full bg-sky-400/12 blur-2xl" />
+            <div className="pointer-events-none absolute -bottom-16 -left-16 size-48 rounded-full bg-orange-400/10 blur-2xl" />
 
             <div className="relative z-10 flex flex-col items-start">
               <Eyebrow tone="brand">TRUST CERTIFICATIONS</Eyebrow>
@@ -78,15 +78,15 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
               </p>
 
               {/* ISO Certification Badge Card */}
-              <div className="w-full group relative overflow-hidden rounded-2xl border border-teal-200/90 bg-white p-4.5 sm:p-5 transition-all duration-300 hover:border-teal-400">
+              <div className="w-full group relative overflow-hidden rounded-2xl border border-brand-200/90 bg-white p-4.5 sm:p-5 transition-all duration-300 hover:border-brand-400">
                 <div className="relative flex items-center gap-4">
-                  <div className="flex size-12 sm:size-13 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-600 border border-teal-200/80 transition-transform duration-300 group-hover:scale-105">
+                  <div className="flex size-12 sm:size-13 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-500 border border-brand-200/80 transition-transform duration-300 group-hover:scale-105">
                     <ShieldCheck className="size-6 sm:size-7" />
                   </div>
                   <div className="flex flex-col min-w-0">
                     <div className="flex items-center gap-2 flex-wrap">
                       <span className="text-sm font-extrabold text-slate-900 tracking-wide">ISO 9001:2015</span>
-                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-2xs font-bold text-emerald-700 border border-emerald-200">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-orange-50 px-2 py-0.5 text-2xs font-bold text-[#eb5b28] border border-orange-200">
                         <Award className="size-3" /> Certified
                       </span>
                     </div>
@@ -98,21 +98,21 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
               </div>
 
               {/* Compliance Highlights Checklist */}
-              <div className="w-full mt-6 space-y-2.5 pt-5 border-t border-teal-100/90">
+              <div className="w-full mt-6 space-y-2.5 pt-5 border-t border-brand-100/90">
                 <div className="flex items-center gap-2.5 text-xs text-slate-700 font-medium">
-                  <div className="flex size-4.5 shrink-0 items-center justify-center rounded-full bg-teal-100 text-teal-700">
+                  <div className="flex size-4.5 shrink-0 items-center justify-center rounded-full bg-brand-100 text-brand-600">
                     <Check className="size-3 stroke-[2.5]" />
                   </div>
                   <span>Rigorous functional & stress-tested software</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-xs text-slate-700 font-medium">
-                  <div className="flex size-4.5 shrink-0 items-center justify-center rounded-full bg-teal-100 text-teal-700">
+                  <div className="flex size-4.5 shrink-0 items-center justify-center rounded-full bg-brand-100 text-brand-600">
                     <Check className="size-3 stroke-[2.5]" />
                   </div>
                   <span>Bank-grade encryption & logical isolation</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-xs text-slate-700 font-medium">
-                  <div className="flex size-4.5 shrink-0 items-center justify-center rounded-full bg-teal-100 text-teal-700">
+                  <div className="flex size-4.5 shrink-0 items-center justify-center rounded-full bg-brand-100 text-brand-600">
                     <Check className="size-3 stroke-[2.5]" />
                   </div>
                   <span>Regular third-party vulnerability audits</span>
@@ -142,7 +142,7 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
                     key={index}
                     className={`rounded-2xl border transition-all duration-300 overflow-hidden ${
                       isOpen
-                        ? "bg-white border-teal-500 ring-1 ring-teal-500/20"
+                        ? "bg-white border-brand-500 ring-1 ring-brand-500/20"
                         : "bg-white border-slate-300/80 hover:border-slate-400"
                     }`}
                   >
@@ -154,7 +154,7 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
                       <span className="flex items-center gap-3 pr-2">
                         <HelpCircle
                           className={`size-4 shrink-0 transition-colors duration-200 ${
-                            isOpen ? "text-teal-600" : "text-slate-400"
+                            isOpen ? "text-brand-500" : "text-slate-400"
                           }`}
                         />
                         <h4 className="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
@@ -163,7 +163,7 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
                       </span>
                       <span
                         className={`flex size-7 shrink-0 items-center justify-center rounded-lg transition-all duration-200 ${
-                          isOpen ? "bg-teal-50 text-teal-600 border border-teal-200" : "bg-slate-100 text-slate-400"
+                          isOpen ? "bg-brand-50 text-brand-500 border border-brand-200" : "bg-slate-100 text-slate-400"
                         }`}
                       >
                         <ChevronDown

@@ -88,8 +88,8 @@ export function Eyebrow({
     <span
       className={cn(
         "inline-flex items-center text-xs font-bold uppercase tracking-widest",
-        tone === "brand" && "text-[#008c83]",
-        tone === "light" && "text-teal-400",
+        tone === "brand" && "text-brand-500",
+        tone === "light" && "text-sky-400",
         tone === "muted" && "text-slate-500",
         className,
       )}

@@ -138,9 +138,9 @@ export function ProcessArcLayout({
               >
                 <defs>
                   <linearGradient id="techmars-brand-arc-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#00BBA9" />
-                    <stop offset="60%" stopColor="#009990" />
-                    <stop offset="100%" stopColor="#0284c7" />
+                    <stop offset="0%" stopColor="#0c6db5" />
+                    <stop offset="55%" stopColor="#0ea5e9" />
+                    <stop offset="100%" stopColor="#eb5b28" />
                   </linearGradient>
                 </defs>
 
@@ -201,7 +201,7 @@ export function ProcessArcLayout({
               {/* Only Center Dotted/Dashed Guide Line */}
               <path
                 d={svgArcPath}
-                stroke="#00BBA9"
+                stroke="#0c6db5"
                 strokeWidth="2"
                 strokeDasharray="6 4"
                 opacity="0.5"

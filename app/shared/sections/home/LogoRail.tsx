@@ -75,7 +75,7 @@ const ROW_B = REAL_LOGOS.slice(6);
 function LogoTile({ client }: { client: (typeof REAL_LOGOS)[number] }) {
   return (
     <div
-      className="group flex h-16 w-40 sm:w-44 shrink-0 items-center justify-center rounded-xl border border-slate-200/90 bg-white px-5 transition-colors duration-300 hover:border-teal-400"
+      className="group flex h-16 w-40 sm:w-44 shrink-0 items-center justify-center rounded-xl border border-slate-200/90 bg-white px-5 transition-colors duration-300 hover:border-brand-400"
       title={client.name}
     >
       <img
@@ -111,12 +111,12 @@ export function LogoRail() {
             </h2>
 
             {/* Real confirmed client outcome */}
-            <div className="flex items-start gap-4 rounded-2xl border border-teal-200/80 bg-white p-4 sm:p-5">
-              <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-teal-600 text-white">
+            <div className="flex items-start gap-4 rounded-2xl border border-brand-200/80 bg-white p-4 sm:p-5">
+              <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-brand-500 text-white">
                 <Timer className="size-5" />
               </div>
               <div className="flex min-w-0 flex-col gap-1">
-                <span className="text-2xs font-bold uppercase tracking-widest text-teal-700">
+                <span className="text-2xs font-bold uppercase tracking-widest text-brand-600">
                   Client spotlight
                 </span>
                 <h3 className="text-base sm:text-lg font-bold text-slate-900">Alisped</h3>

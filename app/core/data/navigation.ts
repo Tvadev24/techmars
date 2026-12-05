@@ -25,7 +25,7 @@ export type NavGroup = {
 export const PRODUCT_LINKS: NavLink[] = [
   {
     label: "Techmars Freight",
-    href: "/products/nxt-orbit-freight",
+    href: "/products/techmars-freight",
     description: "AI-native Freight Operating System.",
     icon: "ship",
   },
@@ -122,7 +122,7 @@ export const NAV_GROUPS: NavGroup[] = [
       title: "Techmars Enterprise Suite",
       description:
         "AI-native Operating Systems for Freight, Warehouse, Courier & Financial operations.",
-      href: "/products/nxt-orbit-freight",
+      href: "/products/techmars-freight",
       cta: "Explore Suite",
     },
   },

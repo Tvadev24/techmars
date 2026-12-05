@@ -21,8 +21,8 @@ export function Industries() {
       <div className="grid gap-6 rounded-2xl border border-slate-200/80 bg-white p-5 sm:p-7 lg:p-8 lg:grid-cols-[1.25fr_1fr] lg:gap-10 items-center">
         {/* Left: Sector Details */}
         <div className="flex flex-col gap-3.5 sm:gap-4">
-          <div className="inline-flex items-center gap-2 rounded-full border border-teal-500/20 bg-teal-50/80 px-3 py-0.5 w-fit">
-            <span className="text-2xs sm:text-xs font-bold uppercase tracking-wider text-[#008c83]">
+          <div className="inline-flex items-center gap-2 rounded-full border border-brand-500/20 bg-brand-50 px-3 py-0.5 w-fit">
+            <span className="text-2xs sm:text-xs font-bold uppercase tracking-wider text-brand-600">
               {industry.label} Sector
             </span>
           </div>
@@ -37,7 +37,7 @@ export function Industries() {
           <ul className="mt-0.5 flex flex-col gap-2">
             {industry.points.map((point) => (
               <li key={point} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700 font-medium">
-                <span className="mt-0.5 inline-flex size-4.5 shrink-0 items-center justify-center rounded-full bg-teal-100/70 text-[#008c83]">
+                <span className="mt-0.5 inline-flex size-4.5 shrink-0 items-center justify-center rounded-full bg-brand-100/80 text-brand-600">
                   <Check aria-hidden className="size-3" strokeWidth={3} />
                 </span>
                 {point}
@@ -67,7 +67,7 @@ export function Industries() {
 
           {industry.stat && (
             <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 z-10 flex items-center gap-2.5 rounded-xl bg-slate-950/85 backdrop-blur-md px-3.5 py-2 border border-white/10 text-white">
-              <span className="font-mono text-base sm:text-lg font-black text-[#00d2c4] leading-none">
+              <span className="font-mono text-base sm:text-lg font-black text-[#eb5b28] leading-none">
                 {industry.stat.value}
               </span>
               <span className="text-2xs text-slate-300 font-medium leading-tight max-w-[120px]">

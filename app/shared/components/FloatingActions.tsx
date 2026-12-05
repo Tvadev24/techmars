@@ -67,7 +67,7 @@ export function FloatingActions() {
             transition={{ duration: 0.25 }}
             onClick={scrollToTop}
             aria-label="Scroll to top of the page"
-            className="flex size-9 sm:size-12 items-center justify-center rounded-full bg-[#0a2432] border border-white/10 text-white shadow-2xl hover:bg-teal-500 hover:text-slate-950 active:scale-95 transition-all duration-300"
+            className="flex size-9 sm:size-12 items-center justify-center rounded-full bg-brand-950 border border-white/15 text-white shadow-2xl hover:bg-[#eb5b28] hover:text-white active:scale-95 transition-all duration-300"
           >
             <ArrowUp className="size-4 sm:size-5" />
           </motion.button>

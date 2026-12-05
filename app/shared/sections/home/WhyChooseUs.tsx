@@ -26,17 +26,17 @@ const FEATURES: FeatureCard[] = [
     title: "Business Discovery",
     desc: "Every engagement begins with understanding your business processes, operational challenges, and goals to build solutions that solve the right problems.",
     icon: Search,
-    iconColor: "text-[#008c83]",
-    bgClass: "bg-[#e6f7f5]",
-    shadowClass: "shadow-[0_8px_20px_-4px_rgba(0,140,131,0.22)]",
+    iconColor: "text-[#0c6db5]",
+    bgClass: "bg-[#eff8ff]",
+    shadowClass: "shadow-[0_8px_20px_-4px_rgba(12,109,181,0.22)]",
   },
   {
     title: "Business Process Automation",
     desc: "We streamline workflows, automate repetitive operations, and reduce manual dependencies to improve efficiency and productivity.",
     icon: Cog,
-    iconColor: "text-[#0284c7]",
+    iconColor: "text-[#0ea5e9]",
     bgClass: "bg-[#e0f2fe]",
-    shadowClass: "shadow-[0_8px_20px_-4px_rgba(2,132,199,0.22)]",
+    shadowClass: "shadow-[0_8px_20px_-4px_rgba(14,165,233,0.22)]",
   },
   {
     title: "Customized Enterprise Solutions",
@@ -58,17 +58,17 @@ const FEATURES: FeatureCard[] = [
     title: "AI Enablement",
     desc: "Apply AI where it delivers measurable business value — from intelligent search and workflow automation to document processing, predictive insights, and decision support.",
     icon: Brain,
-    iconColor: "text-[#0891b2]",
-    bgClass: "bg-[#cffafe]",
-    shadowClass: "shadow-[0_8px_20px_-4px_rgba(8,145,178,0.22)]",
+    iconColor: "text-[#eb5b28]",
+    bgClass: "bg-[#fff7ed]",
+    shadowClass: "shadow-[0_8px_20px_-4px_rgba(235,91,40,0.22)]",
   },
   {
     title: "Industry-Focused Solutions",
     desc: "Every industry operates differently. Our solutions are designed to address the unique workflows, compliance requirements, and operational challenges of manufacturing, logistics, healthcare, retail, finance, and service businesses.",
     icon: Target,
-    iconColor: "text-[#0d9488]",
-    bgClass: "bg-[#ccfbf1]",
-    shadowClass: "shadow-[0_8px_20px_-4px_rgba(13,148,136,0.22)]",
+    iconColor: "text-[#0c6db5]",
+    bgClass: "bg-[#eff8ff]",
+    shadowClass: "shadow-[0_8px_20px_-4px_rgba(12,109,181,0.22)]",
   },
 ];
 
@@ -85,11 +85,11 @@ export function WhyChooseUs() {
       {/* Ambient lighting */}
       <div
         aria-hidden
-        className="pointer-events-none absolute -top-32 left-1/3 size-[36rem] rounded-full bg-cyan-300/10 blur-[140px]"
+        className="pointer-events-none absolute -top-32 left-1/3 size-[36rem] rounded-full bg-sky-300/12 blur-[140px]"
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute bottom-0 left-0 size-[30rem] rounded-full bg-teal-300/10 blur-[140px]"
+        className="pointer-events-none absolute bottom-0 left-0 size-[30rem] rounded-full bg-orange-300/10 blur-[140px]"
       />
 
       {/* ───────── Top hero ───────── */}
@@ -99,7 +99,7 @@ export function WhyChooseUs() {
             <Reveal className="flex flex-col items-start lg:pr-8">
               <div className="mb-3 flex items-center gap-3">
                 <Eyebrow tone="brand">OUR BUSINESS APPROACH</Eyebrow>
-                <span className="h-0.5 w-10 rounded-full bg-[#00a396]/60" />
+                <span className="h-0.5 w-10 rounded-full bg-[#eb5b28]/70" />
               </div>
 
               <h2 className="text-display-sm sm:text-display-md font-extrabold text-[#0b2545] leading-tight">
@@ -107,7 +107,7 @@ export function WhyChooseUs() {
                 <br />
                 Delivering Technology.
                 <br />
-                <span className="bg-linear-to-r from-[#008c83] via-[#00a396] to-[#0a2e4d] bg-clip-text text-transparent">
+                <span className="text-[#0c6db5]">
                   Creating Value.
                 </span>
               </h2>
@@ -148,23 +148,23 @@ export function WhyChooseUs() {
             {/* Navy diagonal shape on the right */}
             <div
               aria-hidden
-              className="pointer-events-none absolute inset-y-0 right-0 w-[34%] bg-linear-to-b from-[#0d4f73] via-[#0a3d5c] to-[#08304a] [clip-path:polygon(62%_0,100%_0,100%_100%,0_100%,0_38%)]"
+              className="pointer-events-none absolute inset-y-0 right-0 w-[34%] bg-linear-to-b from-[#0c6db5] via-[#0b1f42] to-[#07142b] [clip-path:polygon(62%_0,100%_0,100%_100%,0_100%,0_38%)]"
             />
 
-            {/* Cyan accent corner */}
+            {/* Orange/cyan accent corner */}
             <div
               aria-hidden
-              className="pointer-events-none absolute bottom-0 right-0 h-[26%] w-[22%] bg-linear-to-tr from-[#5fe0e6] via-[#38c7d6] to-[#1aa3bf] [clip-path:polygon(100%_0,100%_100%,0_100%)]"
+              className="pointer-events-none absolute bottom-0 right-0 h-[26%] w-[22%] bg-linear-to-tr from-[#eb5b28] via-[#f37444] to-[#0ea5e9] [clip-path:polygon(100%_0,100%_100%,0_100%)]"
             />
           </div>
 
           {/* Frosted glass badge — compact */}
           <div className="absolute right-4 top-4 sm:right-6 lg:right-8 lg:top-[16%] z-20 w-44 sm:w-48 rounded-2xl border border-white/25 bg-white/15 p-3.5 sm:p-4 shadow-[0_16px_40px_rgba(2,24,40,0.3)] backdrop-blur-md">
-            <BarChart3 className="size-6 text-[#7ee8ef]" strokeWidth={2} />
+            <BarChart3 className="size-6 text-sky-300" strokeWidth={2} />
             <p className="mt-2.5 text-xs sm:text-sm font-medium leading-snug text-white">
               Turning business goals into real results with technology.
             </p>
-            <div className="mt-2.5 h-0.5 w-9 rounded-full bg-[#5fe0e6]" />
+            <div className="mt-2.5 h-0.5 w-9 rounded-full bg-[#eb5b28]" />
           </div>
         </Reveal>
       </div>
@@ -207,7 +207,7 @@ export function WhyChooseUs() {
                 </div>
 
                 <div className="flex flex-col pt-0.5">
-                  <h3 className="text-sm sm:text-base font-bold leading-snug text-[#0b2545] transition-colors group-hover:text-[#008c83]">
+                  <h3 className="text-sm sm:text-base font-bold leading-snug text-[#0b2545] transition-colors group-hover:text-brand-500">
                     {feat.title}
                   </h3>
                   <p className="mt-1 text-xs sm:text-[13px] leading-relaxed text-slate-500">

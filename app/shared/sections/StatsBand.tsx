@@ -44,8 +44,8 @@ export function StatsBand({
     <section className={cn("relative bg-white py-6 sm:py-8", className)}>
       <Container>
         <Reveal from="up">
-          <div className="relative grid overflow-hidden rounded-2xl bg-linear-to-r from-[#0a2328] via-[#0c3236] to-[#0b4a47] sm:grid-cols-[14rem_1fr] lg:grid-cols-[18rem_1fr]">
-            {/* Photo — fades into the panel on its inner edge */}
+          <div className="relative grid overflow-hidden rounded-2xl bg-linear-to-r from-brand-950 via-brand-900 to-brand-700 sm:grid-cols-[14rem_1fr] lg:grid-cols-[18rem_1fr]">
+            {/* Photo */}
             <div className="relative h-36 sm:h-auto">
               <img
                 src={image}
@@ -53,16 +53,12 @@ export function StatsBand({
                 loading="lazy"
                 className="absolute inset-0 size-full object-cover"
               />
-              <div
-                aria-hidden
-                className="absolute inset-0 bg-linear-to-t from-[#0a2328] via-[#0a2328]/30 to-transparent sm:bg-linear-to-l"
-              />
             </div>
 
             {/* Ambient glow */}
             <div
               aria-hidden
-              className="pointer-events-none absolute -top-20 right-10 size-56 rounded-full bg-teal-400/20 blur-3xl"
+              className="pointer-events-none absolute -top-20 right-10 size-56 rounded-full bg-sky-400/20 blur-3xl"
             />
 
             <Stagger
@@ -86,7 +82,7 @@ export function StatsBand({
                   <dt className="text-xs sm:text-sm font-medium leading-snug text-slate-300 line-clamp-2">
                     {item.label}
                   </dt>
-                  <dd className="bg-linear-to-br from-white to-teal-200 bg-clip-text text-2xl sm:text-3xl font-extrabold leading-none tabular-nums tracking-tight text-transparent">
+                  <dd className="bg-linear-to-br from-white to-sky-200 bg-clip-text text-2xl sm:text-3xl font-extrabold leading-none tabular-nums tracking-tight text-transparent">
                     <CountUp value={item.value} />
                   </dd>
                 </StaggerItem>

@@ -7,18 +7,23 @@
 
 @theme {
   /* ── Brand ─────────────────────────────────────────────────────────────
-     Derived from the Techmars mark: deep navy → ocean → teal → aqua.      */
-  --color-brand-950: #041624;
-  --color-brand-900: #072439;
-  --color-brand-800: #0a2e4d;
-  --color-brand-700: #0d3f66;
-  --color-brand-600: #005e70;
-  --color-brand-500: #006b7d;
-  --color-brand-400: #00a396;
-  --color-brand-300: #00bba9;
-  --color-brand-200: #3ccfc7;
-  --color-brand-100: #96e7e1;
-  --color-brand-50: #e6f7f5;
+     Derived from the Techmars logo: deep navy → tech blue → sky cyan (+ Mars orange). */
+  --color-brand-950: #07142b;
+  --color-brand-900: #0b1f42;
+  --color-brand-800: #102e5e;
+  --color-brand-700: #0d4a84;
+  --color-brand-600: #0a5c9e;
+  --color-brand-500: #0c6db5;
+  --color-brand-400: #1189d4;
+  --color-brand-300: #0ea5e9;
+  --color-brand-200: #38bdf8;
+  --color-brand-100: #bae6fd;
+  --color-brand-50: #eff8ff;
+  --color-accent-600: #d64a19;
+  --color-accent-500: #eb5b28;
+  --color-accent-400: #f37444;
+  --color-accent-100: #ffedd5;
+  --color-accent-50: #fff7ed;
 
   /* ── Neutrals — cool-tinted, high-contrast dark tones for crisp readability */
   --color-ink-900: #040d17;
@@ -39,17 +44,17 @@
   --color-hairline-strong: rgb(10 46 77 / 0.14);
 
   /* Legacy aliases — kept so un-migrated pages keep compiling. */
-  --color-nyt-navy: #0a2e4d;
-  --color-nyt-ocean: #006b7d;
-  --color-nyt-teal: #00bba9;
-  --color-nyt-aqua: #3ccfc7;
-  --color-nyt-ice: #f3f7f9;
-  --color-nyt-orbit: #82c458;
-  --color-nyt-green: #00bba9;
-  --color-nyt-lime: #3ccfc7;
-  --color-nyt-dark: #0a2e4d;
-  --color-nyt-slate: #006b7d;
-  --color-nyt-charcoal: #0a2e4d;
+  --color-nyt-navy: #102e5e;
+  --color-nyt-ocean: #0c6db5;
+  --color-nyt-teal: #0ea5e9;
+  --color-nyt-aqua: #38bdf8;
+  --color-nyt-ice: #eff8ff;
+  --color-nyt-orbit: #eb5b28;
+  --color-nyt-green: #0c6db5;
+  --color-nyt-lime: #0ea5e9;
+  --color-nyt-dark: #0b1f42;
+  --color-nyt-slate: #0a5c9e;
+  --color-nyt-charcoal: #07142b;
 
   /* ── Typography ───────────────────────────────────────────────────────
      Fluid scale. Display sizes get negative tracking; body stays neutral. */
@@ -95,14 +100,14 @@
   --text-2xs: 0.6875rem;
   --text-2xs--line-height: 1rem;
 
-  /* ── Radii — 16–24px band for cards, tighter for controls ───────────── */
-  --radius-xs: 0.375rem;
-  --radius-sm: 0.5rem;
-  --radius-md: 0.75rem;
-  --radius-lg: 1rem;
-  --radius-xl: 1.25rem;
-  --radius-2xl: 1.5rem;
-  --radius-3xl: 2rem;
+  /* ── Radii — crisp 8–16px band for cards & sections, tighter for controls ─ */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.625rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 0.875rem;
+  --radius-3xl: 1rem;
 
   /* ── Elevation — layered, low-opacity, brand-tinted ─────────────────── */
   --shadow-xs: 0 1px 2px rgb(6 19 31 / 0.04);
@@ -110,7 +115,7 @@
   --shadow-md: 0 2px 4px rgb(6 19 31 / 0.03), 0 8px 20px -6px rgb(6 19 31 / 0.08);
   --shadow-lg: 0 4px 8px rgb(6 19 31 / 0.03), 0 18px 40px -12px rgb(6 19 31 / 0.12);
   --shadow-xl: 0 8px 16px rgb(6 19 31 / 0.04), 0 32px 64px -20px rgb(6 19 31 / 0.16);
-  --shadow-glow: 0 0 0 1px rgb(0 187 169 / 0.18), 0 12px 32px -12px rgb(0 187 169 / 0.32);
+  --shadow-glow: 0 0 0 1px rgb(12 109 181 / 0.18), 0 12px 32px -12px rgb(12 109 181 / 0.32);
 
   /* ── Motion — one easing vocabulary across CSS and Framer Motion ────── */
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
@@ -271,7 +276,7 @@ html.lenis body {
 /* Horizontal tabs slim scrollbar */
 .tabs-scrollbar {
   scrollbar-width: thin;
-  scrollbar-color: rgba(0, 187, 169, 0.45) transparent;
+  scrollbar-color: rgba(12, 109, 181, 0.45) transparent;
 }
 .tabs-scrollbar::-webkit-scrollbar {
   height: 3px;
@@ -280,11 +285,11 @@ html.lenis body {
   background: transparent;
 }
 .tabs-scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(0, 187, 169, 0.45);
+  background: rgba(12, 109, 181, 0.45);
   border-radius: 999px;
 }
 .tabs-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: rgba(0, 187, 169, 0.8);
+  background: rgba(12, 109, 181, 0.8);
 }
 
 /* ==========================================================================
@@ -332,9 +337,9 @@ html.lenis body {
   padding: 1px;
   background: linear-gradient(
     135deg,
-    rgb(0 187 169 / 0.5),
+    rgb(12 109 181 / 0.5),
     rgb(10 46 77 / 0.05) 48%,
-    rgb(60 207 199 / 0.38)
+    rgb(235 91 40 / 0.38)
   );
   -webkit-mask:
     linear-gradient(#000 0 0) content-box,
@@ -508,17 +513,7 @@ html.lenis body {
    ========================================================================== */
 
 .text-gradient {
-  background: linear-gradient(
-    120deg,
-    var(--color-brand-500) 0%,
-    var(--color-brand-300) 45%,
-    var(--color-brand-200) 100%
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-  color: transparent;
+  color: var(--color-brand-500);
   padding-bottom: 0.05em;
 }
 
@@ -555,7 +550,7 @@ html.lenis body {
 }
 .hover-lift:hover {
   transform: translateY(-4px);
-  border-color: rgb(0 187 169 / 0.28);
+  border-color: rgb(12 109 181 / 0.28);
 }
 
 /* Cursor-follow glow inside a card. --mx/--my are set from JS. */
@@ -568,7 +563,7 @@ html.lenis body {
   transition: opacity 0.4s var(--ease-out-expo);
   background: radial-gradient(
     340px circle at var(--mx, 50%) var(--my, 50%),
-    rgb(0 187 169 / 0.1),
+    rgb(14 165 233 / 0.1),
     transparent 65%
   );
   pointer-events: none;

@@ -44,7 +44,7 @@ const SOLUTIONS_DATA: SolutionProduct[] = [
     context: "Fragmented freight operations spanning quotes, dispatch, and transit.",
     solution: "Unified cloud platform connecting sales pipelines, operational manifests, and live shipment tracking.",
     result: "Centralized shipment execution workflows with live milestone visibility for shippers and operators.",
-    href: "/products/nxt-orbit-freight",
+    href: "/products/techmars-freight",
     image: "/assets/orbit_freight_banner.jpg",
     imageAlt: "Techmars Freight Global Container Vessel & Logistics Port",
   },
@@ -107,16 +107,16 @@ export function SolutionsInAction() {
   };
 
   return (
-    <section id="solutions-in-action" className="relative isolate overflow-hidden bg-linear-to-br from-[#072444] via-[#092c53] to-[#04162a] py-12 sm:py-16">
+    <section id="solutions-in-action" className="relative isolate overflow-hidden bg-linear-to-br from-brand-950 via-brand-900 to-[#061228] py-12 sm:py-16">
       {/* Subtle ambient lighting / mesh background accents */}
-      <div className="absolute -top-32 -right-32 size-96 rounded-full bg-[#00d2c4]/10 blur-3xl pointer-events-none" />
-      <div className="absolute -bottom-32 -left-32 size-96 rounded-full bg-blue-500/10 blur-3xl pointer-events-none" />
+      <div className="absolute -top-32 -right-32 size-96 rounded-full bg-[#eb5b28]/12 blur-3xl pointer-events-none" />
+      <div className="absolute -bottom-32 -left-32 size-96 rounded-full bg-sky-500/15 blur-3xl pointer-events-none" />
 
       <Container width="wide" className="relative z-10">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 sm:mb-10">
           <Reveal className="flex flex-col items-start gap-3 max-w-2xl">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00d2c4]/15 text-[#00d2c4] text-xs font-bold tracking-wider uppercase border border-[#00d2c4]/25">
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-400/15 text-sky-300 text-xs font-bold tracking-wider uppercase border border-sky-400/25">
               OUR SOLUTIONS IN ACTION
             </span>
             <h2 className="font-heading text-display-md sm:text-display-lg text-white font-extrabold">
@@ -132,7 +132,7 @@ export function SolutionsInAction() {
               href="/contact" 
               variant="primary" 
               withArrow 
-              className="self-start md:self-end whitespace-nowrap bg-[#00d2c4] text-[#031324] hover:bg-[#00baa9] font-bold shadow-none hover:shadow-none border-0"
+              className="self-start md:self-end whitespace-nowrap bg-[#eb5b28] text-white hover:bg-[#d64a19] font-bold shadow-none hover:shadow-none border-0"
             >
               Discuss Your Architecture
             </Button>
@@ -168,7 +168,7 @@ export function SolutionsInAction() {
                     className={cn(
                       "flex size-7 sm:size-8 items-center justify-center rounded-xl transition-colors",
                       isActive
-                        ? "bg-[#072444] text-[#00d2c4]"
+                        ? "bg-brand-900 text-[#eb5b28]"
                         : "bg-white/10 text-slate-300"
                     )}
                   >
@@ -217,7 +217,7 @@ export function SolutionsInAction() {
                       <Check className="size-3 stroke-[2.5]" />
                     </div>
                     <div className="flex flex-col gap-0.5">
-                      <span className="text-2xs font-bold uppercase tracking-wider text-teal-800">
+                      <span className="text-2xs font-bold uppercase tracking-wider text-brand-700">
                         Engineered Solution
                       </span>
                       <p className="text-sm text-slate-700 font-medium leading-relaxed">
@@ -227,12 +227,12 @@ export function SolutionsInAction() {
                   </div>
 
                   {/* Business Result */}
-                  <div className="flex items-start gap-3 rounded-xl bg-teal-50/80 border border-teal-100/90 p-3.5">
-                    <div className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[#008c83] text-white">
+                  <div className="flex items-start gap-3 rounded-xl bg-brand-50/90 border border-brand-200/80 p-3.5">
+                    <div className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[#eb5b28] text-white">
                       <CheckCircle2 className="size-3.5" />
                     </div>
                     <div className="flex flex-col gap-0.5">
-                      <span className="text-2xs font-bold uppercase tracking-wider text-[#008c83]">
+                      <span className="text-2xs font-bold uppercase tracking-wider text-brand-600">
                         Business Result
                       </span>
                       <p className="text-sm font-semibold text-slate-900 leading-relaxed">
@@ -247,7 +247,7 @@ export function SolutionsInAction() {
               <div className="pt-6 flex items-center gap-4">
                 <Link
                   href={activeProduct.href}
-                  className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-[#072444] hover:bg-[#00d2c4] hover:text-[#031324] text-white text-sm font-semibold transition-all duration-200 shadow-none group"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-brand-950 hover:bg-brand-500 text-white text-sm font-semibold transition-all duration-200 shadow-none group"
                 >
                   <span>Explore</span>
                   <ArrowRight className="size-4 group-hover:translate-x-1 transition-transform" />

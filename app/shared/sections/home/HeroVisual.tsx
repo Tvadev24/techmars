@@ -25,12 +25,12 @@ export function HeroVisual() {
       {/* ── Background Curved Wave Shape ── */}
       <div 
         aria-hidden
-        className="pointer-events-none absolute -right-[8%] top-0 lg:-top-[14%] -z-10 aspect-square w-[105%] rounded-full bg-linear-to-br from-brand-800 via-brand-600 to-teal-500 opacity-95 shadow-2xl transition-all duration-700" 
+        className="pointer-events-none absolute -right-[8%] top-0 lg:-top-[14%] -z-10 aspect-square w-[105%] rounded-full bg-brand-500 opacity-95 shadow-2xl transition-all duration-700" 
         style={{ borderRadius: "40% 60% 30% 70% / 60% 40% 60% 40%" }}
       />
       <div 
         aria-hidden
-        className="pointer-events-none absolute -right-[5%] top-0 lg:-top-[10%] -z-10 aspect-square w-[95%] rounded-full bg-teal-400/20 blur-2xl" 
+        className="pointer-events-none absolute -right-[5%] top-0 lg:-top-[10%] -z-10 aspect-square w-[95%] rounded-full bg-brand-400/20 blur-2xl" 
       />
 
       {/* ── Main Hero Image with Curved Shield Mask & White Border (Larger & Shifted Upwards) ── */}
@@ -38,7 +38,7 @@ export function HeroVisual() {
         initial={{ opacity: 0, scale: 0.94, y: 30 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         transition={{ duration: 0.85, ease: EASE.outExpo }}
-        className="relative z-10 overflow-hidden rounded-tl-[5rem] rounded-br-[5rem] rounded-tr-[2rem] rounded-bl-[2rem] sm:rounded-tl-[8rem] sm:rounded-br-[8rem] sm:rounded-tr-[2.5rem] sm:rounded-bl-[2.5rem] lg:rounded-tl-[10rem] lg:rounded-br-[10rem] lg:rounded-tr-[3rem] lg:rounded-bl-[3rem] border-[6px] sm:border-[12px] border-white bg-slate-100 shadow-[0_25px_60px_rgba(0,0,0,0.18)] w-full aspect-[4/3] lg:-translate-y-8 lg:-mt-4"
+        className="relative z-10 overflow-hidden rounded-tl-3xl rounded-br-3xl rounded-tr-xl rounded-bl-xl sm:rounded-tl-[2.5rem] sm:rounded-br-[2.5rem] sm:rounded-tr-2xl sm:rounded-bl-2xl border-[6px] sm:border-[12px] border-white bg-slate-100 shadow-[0_25px_60px_rgba(0,0,0,0.18)] w-full aspect-[4/3] lg:-translate-y-8 lg:-mt-4"
       >
         <AnimatePresence mode="wait">
           <motion.img
@@ -63,7 +63,7 @@ export function HeroVisual() {
               key={idx}
               onClick={() => setCurrentIndex(idx)}
               className={`size-2 rounded-full transition-all duration-300 cursor-pointer ${
-                idx === currentIndex ? "bg-teal-400 w-4.5" : "bg-white/60 hover:bg-white"
+                idx === currentIndex ? "bg-[#eb5b28] w-4.5" : "bg-white/60 hover:bg-white"
               }`}
               aria-label={`Go to slide ${idx + 1}`}
             />

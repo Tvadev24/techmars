@@ -18,20 +18,17 @@ export function Logo({
         "inline-flex items-center shrink-0 select-none",
         light
           ? "relative rounded-xl bg-white px-3.5 py-2 shadow-md border border-white/20"
-          : "bg-transparent mix-blend-multiply",
+          : "bg-transparent",
         className,
       )}
       style={{ height: light ? height + 16 : height }}
     >
       <img
-        src="/logo.jpeg"
+        src={light ? "/logo.jpeg" : "/api/logo"}
         alt="Techmars"
         loading={priority ? "eager" : "lazy"}
         decoding="async"
-        className={cn(
-          "h-full w-auto object-contain",
-          !light && "brightness-[1.03] contrast-[1.04]",
-        )}
+        className="h-full w-auto object-contain"
       />
     </span>
   );

@@ -72,7 +72,7 @@ export function Footer() {
               <span className="text-base font-bold text-white tracking-wide">
                 Techmars IT Solutions Pvt. Ltd.
               </span>
-              <span className="text-xs font-mono tracking-widest text-teal-400 font-bold uppercase">
+              <span className="text-xs font-mono tracking-widest text-sky-400 font-bold uppercase">
                 Keep It Simple.
               </span>
             </div>
@@ -89,12 +89,12 @@ export function Footer() {
               {/* Inline Phone and Email for optimal space efficiency */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                 <ContactRow Icon={Phone} label="Phone">
-                  <a href={CONTACT_DETAILS.phoneHref} className="hover:text-teal-300 transition-colors">
+                  <a href={CONTACT_DETAILS.phoneHref} className="hover:text-sky-300 transition-colors">
                     {CONTACT_DETAILS.phone}
                   </a>
                 </ContactRow>
                 <ContactRow Icon={Mail} label="Email">
-                  <a href={CONTACT_DETAILS.emailHref} className="hover:text-teal-300 transition-colors">
+                  <a href={CONTACT_DETAILS.emailHref} className="hover:text-sky-300 transition-colors">
                     {CONTACT_DETAILS.email}
                   </a>
                 </ContactRow>
@@ -110,7 +110,7 @@ export function Footer() {
           <div className="grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 md:grid-cols-5">
             {COLUMNS.map((column) => (
               <nav key={column.title} aria-label={column.title} className="flex flex-col gap-4">
-                <h2 className="text-eyebrow uppercase text-teal-300 font-extrabold tracking-wider">
+                <h2 className="text-eyebrow uppercase text-sky-300 font-extrabold tracking-wider">
                   {column.title}
                 </h2>
                 <ul className="flex flex-col gap-2.5">
@@ -123,7 +123,7 @@ export function Footer() {
                         <span>{link.label}</span>
                         <ArrowUpRight
                           aria-hidden
-                          className="mt-0.5 size-3 shrink-0 opacity-0 transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:opacity-100 text-teal-400"
+                          className="mt-0.5 size-3 shrink-0 opacity-0 transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:opacity-100 text-[#eb5b28]"
                         />
                       </Link>
                     </li>
@@ -155,7 +155,7 @@ export function Footer() {
                   aria-label={label}
                   target="_blank"
                   rel="noreferrer noopener"
-                  className="inline-flex size-9 items-center justify-center rounded-lg border border-white/20 text-slate-300 transition-all duration-300 hover:border-teal-400 hover:text-teal-300 hover:bg-white/5 shadow-xs"
+                  className="inline-flex size-9 items-center justify-center rounded-lg border border-white/20 text-slate-300 transition-all duration-300 hover:border-sky-400 hover:text-sky-300 hover:bg-white/5 shadow-xs"
                 >
                   <Mark />
                 </a>
@@ -179,7 +179,7 @@ function ContactRow({
 }) {
   return (
     <div className="flex gap-3">
-      <Icon aria-hidden className="mt-0.5 size-4 shrink-0 text-teal-400" strokeWidth={1.8} />
+      <Icon aria-hidden className="mt-0.5 size-4 shrink-0 text-sky-400" strokeWidth={1.8} />
       <div className="flex flex-col gap-0.5">
         <dt className="text-xs font-semibold text-slate-200">{label}</dt>
         <dd className="text-xs leading-relaxed text-slate-300">{children}</dd>

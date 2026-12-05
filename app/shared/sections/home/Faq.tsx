@@ -35,7 +35,7 @@ function FaqList() {
             <span
               aria-hidden
               className={cn(
-                "absolute left-0 top-0 h-full w-0.5 origin-top bg-[#008c83] transition-transform duration-300",
+                "absolute left-0 top-0 h-full w-0.5 origin-top bg-brand-500 transition-transform duration-300",
                 isOpen ? "scale-y-100" : "scale-y-0",
               )}
             />
@@ -54,8 +54,8 @@ function FaqList() {
                   className={cn(
                     "flex size-9 items-center justify-center rounded-xl border transition-colors duration-200 sm:size-10",
                     isOpen
-                      ? "border-teal-200 bg-teal-50 text-[#008c83]"
-                      : "border-slate-200 bg-slate-50 text-slate-500 group-hover:text-[#008c83]",
+                      ? "border-brand-200 bg-brand-50 text-brand-500"
+                      : "border-slate-200 bg-slate-50 text-slate-500 group-hover:text-brand-500",
                   )}
                 >
                   <Icon className="size-4.5 sm:size-5" />
@@ -73,7 +73,7 @@ function FaqList() {
                   className={cn(
                     "mt-0.5 inline-flex size-8 shrink-0 items-center justify-center rounded-lg border transition-all duration-300",
                     isOpen
-                      ? "rotate-45 border-[#008c83] bg-[#008c83] text-white"
+                      ? "rotate-45 border-brand-500 bg-brand-500 text-white"
                       : "border-slate-200 bg-white text-slate-500 group-hover:border-slate-300",
                   )}
                 >
@@ -150,22 +150,22 @@ export function Faq() {
 
         {/* ── Trust Certification Band ── */}
         <Reveal from="up" className="mt-10 sm:mt-12">
-          <div className="grid gap-8 overflow-hidden rounded-3xl bg-[#0a2328] p-6 sm:p-10 lg:grid-cols-12 lg:items-center lg:gap-12">
+          <div className="grid gap-8 overflow-hidden rounded-3xl bg-brand-950 p-6 sm:p-10 lg:grid-cols-12 lg:items-center lg:gap-12">
             <div className="flex items-center gap-5 sm:gap-6 lg:col-span-6">
               {/* Certification seal */}
-              <div className="relative flex size-20 shrink-0 items-center justify-center rounded-full border border-dashed border-teal-400/60 sm:size-24">
-                <div className="flex size-14 items-center justify-center rounded-full bg-teal-500 text-white sm:size-17">
+              <div className="relative flex size-20 shrink-0 items-center justify-center rounded-full border border-dashed border-sky-400/60 sm:size-24">
+                <div className="flex size-14 items-center justify-center rounded-full bg-brand-500 text-white sm:size-17">
                   <ShieldCheck className="size-7 sm:size-8" />
                 </div>
               </div>
 
               <div className="flex min-w-0 flex-col gap-1.5">
-                <span className="text-2xs font-bold uppercase tracking-widest text-teal-300">
+                <span className="text-2xs font-bold uppercase tracking-widest text-sky-300">
                   Trust Certifications
                 </span>
                 <div className="flex flex-wrap items-center gap-2.5">
                   <h3 className="text-display-sm font-bold text-white">ISO 9001:2015</h3>
-                  <span className="inline-flex items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-400/10 px-2.5 py-0.5 text-2xs font-bold text-emerald-300">
+                  <span className="inline-flex items-center gap-1 rounded-full border border-[#eb5b28]/40 bg-[#eb5b28]/15 px-2.5 py-0.5 text-2xs font-bold text-orange-200">
                     <Award className="size-3" /> Certified
                   </span>
                 </div>

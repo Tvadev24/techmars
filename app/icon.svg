@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" />
+  <!-- Row 1 dots -->
+  <circle cx="11" cy="18" r="4.2" fill="#2b2e83" />
+  <circle cx="21.5" cy="18" r="4.2" fill="#eb5b28" />
+  <circle cx="32" cy="18" r="4.2" fill="#75161b" />
+  <!-- Row 2 dots -->
+  <circle cx="21.5" cy="32" r="4.2" fill="#00a6eb" />
+  <circle cx="32" cy="32" r="4.2" fill="#eb5b28" />
+  <!-- Row 3 dots -->
+  <circle cx="21.5" cy="46" r="4.2" fill="#75161b" />
+  <circle cx="32" cy="46" r="4.2" fill="#00a6eb" />
+  <!-- Bold Techmars 'T' -->
+  <rect x="39" y="13.5" width="18.5" height="7.5" rx="1.2" fill="#0c6db5" />
+  <rect x="44.5" y="13.5" width="7.5" height="37" rx="1.2" fill="#0c6db5" />
+</svg>

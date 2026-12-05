@@ -33,7 +33,7 @@ const SYMPTOMS = [
 
 export function TheChallenge() {
   return (
-    <Section tone="ink" spacing="lg" id="business-challenge" className="overflow-hidden bg-[#07121B] py-8 sm:py-10 lg:py-10 text-white">
+    <Section tone="ink" spacing="lg" id="business-challenge" className="overflow-hidden bg-brand-950 py-8 sm:py-10 lg:py-10 text-white">
       <Container>
         <div className="grid gap-12 lg:grid-cols-[1.1fr_1.1fr] lg:gap-16 items-start">
           {/* Left Side: Headline & Narrative */}
@@ -45,7 +45,7 @@ export function TheChallenge() {
             <Reveal from="up" delay={0.06}>
               <h2 className="text-display-md sm:text-display-lg font-extrabold text-white">
                 Growth shouldn't make your business <br className="hidden sm:inline" />
-                <span className="text-teal-300">more complicated.</span>
+                <span className="text-sky-400">more complicated.</span>
               </h2>
             </Reveal>
 
@@ -70,10 +70,10 @@ export function TheChallenge() {
                   <StaggerItem
                     key={item.symptom}
                     from="up"
-                    className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-sm transition-all duration-300 hover:border-teal-400/40 hover:bg-white/[0.06]"
+                    className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-5 backdrop-blur-sm transition-all duration-300 hover:border-sky-400/40 hover:bg-white/[0.06]"
                   >
                     <div className="flex items-center gap-3 mb-3">
-                      <span className="flex size-8 items-center justify-center rounded-lg bg-teal-500/10 text-teal-300">
+                      <span className="flex size-8 items-center justify-center rounded-lg bg-[#eb5b28]/15 text-[#f37444]">
                         <Icon className="size-4" />
                       </span>
                       <h3 className="text-sm sm:text-base font-bold text-white tracking-wide">

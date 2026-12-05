@@ -71,9 +71,9 @@ export function GradientMesh({ className }: { className?: string }) {
       className={cn("mask-fade-b pointer-events-none absolute inset-0", className)}
       style={{
         backgroundImage: `
-          radial-gradient(at 8% 2%, rgb(0 187 169 / 0.07) 0px, transparent 42%),
-          radial-gradient(at 88% 0%, rgb(60 207 199 / 0.07) 0px, transparent 38%),
-          radial-gradient(at 62% 30%, rgb(150 231 225 / 0.06) 0px, transparent 40%)
+          radial-gradient(at 8% 2%, rgb(12 109 181 / 0.08) 0px, transparent 42%),
+          radial-gradient(at 88% 0%, rgb(14 165 233 / 0.08) 0px, transparent 38%),
+          radial-gradient(at 62% 30%, rgb(235 91 40 / 0.05) 0px, transparent 40%)
         `,
       }}
     />
