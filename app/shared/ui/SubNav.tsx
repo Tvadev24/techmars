@@ -127,7 +127,7 @@ export function SubNav({ links, label }: { links: NavLink[]; label: string }) {
         top: `${headerHeight}px`,
         marginTop: `${headerHeight}px`,
       }}
-      className="sticky z-40 border-y border-slate-200/90 bg-slate-50/95 backdrop-blur-xl shadow-2xs transition-[top,margin-top] duration-200"
+      className="sticky z-40 border-y border-slate-300 bg-slate-50/95 backdrop-blur-xl shadow-2xs transition-[top,margin-top] duration-200"
     >
       <Container className="relative">
         <div className="relative flex items-center w-full min-w-0">
@@ -138,7 +138,7 @@ export function SubNav({ links, label }: { links: NavLink[]; label: string }) {
                 type="button"
                 onClick={() => scrollBy(-200)}
                 aria-label="Scroll left"
-                className="pointer-events-auto flex size-6 sm:size-7 items-center justify-center rounded-full bg-white shadow-md border border-slate-200 text-slate-700 hover:text-teal-600 hover:border-teal-400 transition-all duration-200 active:scale-95 cursor-pointer"
+                className="pointer-events-auto flex size-6 sm:size-7 items-center justify-center rounded-full bg-white shadow-md border border-slate-300 text-slate-700 hover:text-teal-600 hover:border-teal-400 transition-all duration-200 active:scale-95 cursor-pointer"
               >
                 <ChevronLeft className="size-3.5" />
               </button>
@@ -175,7 +175,7 @@ export function SubNav({ links, label }: { links: NavLink[]; label: string }) {
                       "relative inline-flex shrink-0 items-center gap-1.5 rounded-full px-3.5 sm:px-4 py-1 sm:py-1.5 text-xs font-semibold whitespace-nowrap transition-all duration-200 select-none",
                       active
                         ? "bg-white text-teal-700 shadow-xs border-2 border-teal-500 font-bold"
-                        : "bg-white/80 text-slate-700 hover:bg-white hover:text-teal-700 border border-slate-200/90 shadow-2xs",
+                        : "bg-white/80 text-slate-700 hover:bg-white hover:text-teal-700 border border-slate-300 shadow-2xs",
                     )}
                   >
                     {link.icon && (
@@ -198,7 +198,7 @@ export function SubNav({ links, label }: { links: NavLink[]; label: string }) {
                 type="button"
                 onClick={() => scrollBy(200)}
                 aria-label="Scroll right"
-                className="pointer-events-auto flex size-6 sm:size-7 items-center justify-center rounded-full bg-white shadow-md border border-slate-200 text-slate-700 hover:text-teal-600 hover:border-teal-400 transition-all duration-200 active:scale-95 cursor-pointer"
+                className="pointer-events-auto flex size-6 sm:size-7 items-center justify-center rounded-full bg-white shadow-md border border-slate-300 text-slate-700 hover:text-teal-600 hover:border-teal-400 transition-all duration-200 active:scale-95 cursor-pointer"
               >
                 <ChevronRight className="size-3.5" />
               </button>

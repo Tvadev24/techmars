@@ -182,7 +182,7 @@ export function SolutionsInAction() {
         </div>
 
         {/* Active Product Showcase Banner - Clean Panoramic Split Layout */}
-        <div className="rounded-2xl sm:rounded-3xl bg-white border border-slate-100 text-slate-900 overflow-hidden relative">
+        <div className="rounded-2xl sm:rounded-3xl bg-white border border-slate-300/70 text-slate-900 overflow-hidden relative">
           <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[460px] lg:min-h-[500px]">
             {/* Left Column: Product Data & Proof Layers */}
             <div className="lg:col-span-5 xl:col-span-5 p-6 sm:p-8 lg:p-10 flex flex-col justify-between z-10 bg-white">
@@ -195,7 +195,7 @@ export function SolutionsInAction() {
                 </p>
 
                 {/* 3 Structured Layers */}
-                <div className="flex flex-col gap-4 border-t border-slate-100 pt-4">
+                <div className="flex flex-col gap-4 border-t border-slate-300/70 pt-4">
                   {/* Operational Context */}
                   <div className="flex items-start gap-3">
                     <div className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[#072444] text-white">
@@ -256,7 +256,7 @@ export function SolutionsInAction() {
             </div>
 
             {/* Right Column / Crystal-Clear Banner Image with NO blurry fog */}
-            <div className="lg:col-span-7 xl:col-span-7 min-h-[300px] lg:min-h-full relative overflow-hidden border-t lg:border-t-0 lg:border-l border-slate-100">
+            <div className="lg:col-span-7 xl:col-span-7 min-h-[300px] lg:min-h-full relative overflow-hidden border-t lg:border-t-0 lg:border-l border-slate-300/70">
               <Image
                 src={activeProduct.image}
                 alt={activeProduct.imageAlt}

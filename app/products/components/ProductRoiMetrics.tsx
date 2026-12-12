@@ -29,7 +29,7 @@ export function ProductRoiMetrics({
   metrics,
 }: ProductRoiMetricsProps) {
   return (
-    <section className="relative isolate overflow-hidden py-10 sm:py-12 bg-linear-to-b from-[#f8fafc] via-[#f1f5f9] to-[#f8fafc] border-y border-slate-200/80">
+    <section className="relative isolate overflow-hidden py-10 sm:py-12 bg-linear-to-b from-[#f8fafc] via-[#f1f5f9] to-[#f8fafc] border-y border-slate-300">
       {/* Ambient background glows */}
       <div
         aria-hidden
@@ -69,7 +69,7 @@ export function ProductRoiMetrics({
                 key={item.title}
                 from="up"
                 distance={30}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-400"
+                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-300 bg-white p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-400"
               >
                 {/* Top Accent Bar */}
                 <div className="absolute top-0 inset-x-0 h-1 bg-linear-to-r from-teal-500 via-brand-500 to-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -81,7 +81,7 @@ export function ProductRoiMetrics({
                       <Icon className="size-5.5 stroke-[1.8]" />
                     </div>
 
-                    <span className="inline-flex items-center gap-1.5 rounded-full bg-slate-100/90 px-2.5 py-1 text-2xs font-semibold text-slate-600 border border-slate-200/70">
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-slate-100/90 px-2.5 py-1 text-2xs font-semibold text-slate-600 border border-slate-300">
                       <CheckCircle2 className="size-3 text-teal-500" />
                       {item.badge}
                     </span>
@@ -105,7 +105,7 @@ export function ProductRoiMetrics({
                 </div>
 
                 {/* Telemetry Progress & Metric Comparison Footer */}
-                <div className="mt-6 pt-4 border-t border-slate-100/90 flex flex-col gap-2">
+                <div className="mt-6 pt-4 border-t border-slate-300/70 flex flex-col gap-2">
                   <div className="flex items-center justify-between text-2xs font-semibold">
                     <span className="text-slate-500">{item.progressLabel}</span>
                     <span className="text-teal-700 font-mono font-bold">{item.benchmark}</span>

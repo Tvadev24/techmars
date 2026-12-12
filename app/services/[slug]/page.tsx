@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { ArrowLeft, ArrowRight, Smartphone, Globe, Sparkles, Palette, Layers, Cloud, FolderGit2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, Smartphone, Globe, Sparkles, Palette, Layers, Cloud } from "lucide-react";
 import { cn } from "@/app/core/lib/cn";
 
 import { SERVICES_DATA } from "@/app/core/data/services";
@@ -147,14 +147,6 @@ export default async function ServicePage({
                   magnetic
                 >
                   {data.ctaText}
-                </Button>
-                <Button 
-                  href="/portfolio" 
-                  size="md" 
-                  variant="outline" 
-                  icon={<FolderGit2 className="size-4 text-brand-600" />}
-                >
-                  View our work
                 </Button>
               </Reveal>
             </div>

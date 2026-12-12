@@ -7,7 +7,7 @@ import { HERO } from "@/app/core/data/home";
 import { Aurora, Grain } from "@/app/shared/backdrop/Backdrops";
 import { Particles } from "@/app/shared/backdrop/Particles";
 import { Button } from "@/app/shared/ui/Button";
-import { Container, Eyebrow } from "@/app/shared/ui/Layout";
+import { Container } from "@/app/shared/ui/Layout";
 import { TextReveal } from "@/app/shared/motion/TextReveal";
 import { HeroVisual } from "./HeroVisual";
 
@@ -27,20 +27,25 @@ export function Hero() {
         <div className="grid items-center gap-16 sm:gap-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-20">
           {/* ── Type column ── */}
           <div className="flex flex-col items-start gap-4 sm:gap-7">
-            <motion.div
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, ease: EASE.outExpo }}
-            >
-              <Eyebrow>{HERO.eyebrow}</Eyebrow>
-            </motion.div>
+            {/* Headline + kicker read as one block, so the column gap stays
+                between that block and the lead rather than inside it. */}
+            <div className="flex flex-col gap-3 sm:gap-4">
+              <TextReveal
+                as="h1"
+                text={HERO.headline}
+                gradientFrom={HERO.gradientFrom}
+                className="text-display-lg sm:text-display-xl text-slate-900 leading-[1.18] sm:leading-[1.12] pb-1"
+              />
 
-            <TextReveal
-              as="h1"
-              text={HERO.headline}
-              gradientFrom={HERO.gradientFrom}
-              className="text-display-lg sm:text-display-xl text-slate-900 leading-[1.18] sm:leading-[1.12] pb-1"
-            />
+              <motion.p
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, ease: EASE.outExpo, delay: 0.38 }}
+                className="max-w-md text-sm sm:text-base font-medium text-ink-400"
+              >
+                {HERO.kicker}
+              </motion.p>
+            </div>
 
             <motion.p
               initial={{ opacity: 0, y: 16 }}

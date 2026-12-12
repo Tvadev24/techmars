@@ -103,7 +103,7 @@ export function EnterpriseProficiency() {
   return (
     <Section tone="none" spacing="none" id="enterprise-proficiency" className="overflow-hidden pt-2 pb-4 sm:pt-4 sm:pb-6 lg:pt-6 lg:pb-8 bg-transparent">
       <Container>
-        <div className="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-[#070D1B] p-8 sm:p-12 lg:p-16">
+        <div className="relative overflow-hidden rounded-[1.5rem] border border-white/10 bg-[#070D1B] p-8 sm:p-12 lg:p-16">
           {/* Subtle background glow effect */}
           <div
             aria-hidden

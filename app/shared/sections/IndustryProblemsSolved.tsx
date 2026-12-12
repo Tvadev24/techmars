@@ -356,7 +356,7 @@ export function IndustryProblemsSolved({
   useCases,
 }: IndustryProblemsSolvedProps) {
   return (
-    <Section tone="none" spacing="lg" className="relative overflow-hidden py-12 sm:py-16 bg-[#f8fafc] border-t border-b border-slate-200/80">
+    <Section tone="none" spacing="lg" className="relative overflow-hidden py-12 sm:py-16 bg-[#f8fafc] border-t border-b border-slate-300">
       <Container>
         <div className="grid gap-12 lg:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] lg:gap-14 items-start">
           
@@ -393,7 +393,7 @@ export function IndustryProblemsSolved({
             {(() => {
               const banner = INDUSTRY_BANNER_IMAGES[industrySlug] || INDUSTRY_BANNER_IMAGES["logistics"];
               return (
-                <div className="relative mt-4 overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-2 group">
+                <div className="relative mt-4 overflow-hidden rounded-2xl border border-slate-300 bg-white p-2 group">
                   <div className="relative h-48 w-full overflow-hidden rounded-xl bg-slate-50">
                     <img
                       src={banner.src}
@@ -423,7 +423,7 @@ export function IndustryProblemsSolved({
                     key={useCaseName}
                     from="right"
                     distance={40}
-                    className="group relative flex items-center justify-between gap-4 overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400"
+                    className="group relative flex items-center justify-between gap-4 overflow-hidden rounded-2xl border border-slate-300 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400"
                   >
                     {/* Left Column: Icon Badge, Title, Description, Arrow */}
                     <div className="flex-1 min-w-0 flex flex-col justify-between h-full pr-1">
@@ -451,7 +451,7 @@ export function IndustryProblemsSolved({
                     </div>
 
                     {/* Right Column: 3D Vector Illustration Asset */}
-                    <div className="size-28 sm:size-32 overflow-hidden rounded-2xl bg-white border border-slate-100 shrink-0 p-1 flex items-center justify-center">
+                    <div className="size-28 sm:size-32 overflow-hidden rounded-2xl bg-white border border-slate-300/70 shrink-0 p-1 flex items-center justify-center">
                       <img
                         src={meta.illustration}
                         alt={useCaseName}

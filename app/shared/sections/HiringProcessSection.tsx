@@ -51,7 +51,7 @@ export function HiringProcessSection({
   subtitle = "No take-home that eats your weekend, no algorithm trivia, and a decision you won't have to chase.",
 }: HiringProcessSectionProps) {
   return (
-    <Section tone="none" spacing="lg" className="relative overflow-hidden py-12 sm:py-16 bg-[#f8fafc] border-t border-b border-slate-200/80">
+    <Section tone="none" spacing="lg" className="relative overflow-hidden py-12 sm:py-16 bg-[#f8fafc] border-t border-b border-slate-300">
       {/* Background World Map Vector Watermark - Soft & Subtle (Halki Halki) */}
       <div className="absolute inset-0 w-full h-full select-none pointer-events-none opacity-[0.10] flex items-center justify-center">
         <img
@@ -101,7 +101,7 @@ export function HiringProcessSection({
                   className="group flex flex-col items-center text-center relative p-2"
                 >
                   {/* Dashed Outer Circle Badge */}
-                  <div className="size-20 sm:size-28 rounded-full bg-white border-2 border-dashed border-slate-200 p-1.5 sm:p-2 flex items-center justify-center transition-all duration-300 group-hover:border-teal-500 group-hover:scale-105 relative z-10">
+                  <div className="size-20 sm:size-28 rounded-full bg-white border-2 border-dashed border-slate-300 p-1.5 sm:p-2 flex items-center justify-center transition-all duration-300 group-hover:border-teal-500 group-hover:scale-105 relative z-10">
                     <div className="size-full rounded-full bg-teal-50/80 flex items-center justify-center text-teal-600 transition-colors duration-300 group-hover:bg-teal-600 group-hover:text-white">
                       <IconComponent className="size-6 sm:size-10 stroke-[1.8]" />
                     </div>

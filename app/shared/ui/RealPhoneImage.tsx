@@ -106,7 +106,7 @@ export function RealPhoneImage({ variant = "cta", className = "" }: RealPhoneIma
                   </div>
                 </div>
 
-                <div className="mt-1 flex items-center justify-around border-t border-slate-200 bg-white py-2 text-slate-400">
+                <div className="mt-1 flex items-center justify-around border-t border-slate-300 bg-white py-2 text-slate-400">
                   <Home className="size-4 text-teal-600 font-bold" />
                   <PieChart className="size-4" />
                   <User className="size-4" />
@@ -165,7 +165,7 @@ export function RealPhoneImage({ variant = "cta", className = "" }: RealPhoneIma
                   </div>
                 </div>
 
-                <div className="mt-1 flex items-center justify-around border-t border-slate-200 bg-white py-2 text-slate-400">
+                <div className="mt-1 flex items-center justify-around border-t border-slate-300 bg-white py-2 text-slate-400">
                   <Home className="size-4" />
                   <PieChart className="size-4 text-teal-600 font-bold" />
                   <User className="size-4" />

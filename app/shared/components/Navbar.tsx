@@ -186,7 +186,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       <div
-        className={`lg:hidden border-t border-slate-100 bg-white overflow-hidden transition-all duration-300 ease-in-out
+        className={`lg:hidden border-t border-slate-300/70 bg-white overflow-hidden transition-all duration-300 ease-in-out
           ${mobileOpen ? "max-h-[85vh] opacity-100" : "max-h-0 opacity-0"}`}
       >
         <div className="overflow-y-auto max-h-[85vh]">

@@ -48,7 +48,7 @@ export function ProductStandardsIntegrations({
     <section
       id={id}
       style={{ scrollMarginTop: "5rem" }}
-      className={`relative isolate overflow-hidden py-10 sm:py-12 bg-linear-to-b from-[#f8fafc] via-white to-[#f8fafc] border-t border-slate-200/80 ${className}`}
+      className={`relative isolate overflow-hidden py-10 sm:py-12 bg-linear-to-b from-[#f8fafc] via-white to-[#f8fafc] border-t border-slate-300 ${className}`}
     >
       {/* Ambient background glow */}
       <div
@@ -107,7 +107,7 @@ export function ProductStandardsIntegrations({
               const Icon = item.icon;
               return (
                 <Reveal key={idx} from="up" delay={0.08 * (idx + 1)}>
-                  <div className="group relative flex items-start gap-3.5 sm:gap-4 rounded-xl border border-slate-200/80 bg-white p-4 sm:p-4.5 transition-all duration-300 hover:border-teal-400 hover:-translate-y-0.5">
+                  <div className="group relative flex items-start gap-3.5 sm:gap-4 rounded-xl border border-slate-300 bg-white p-4 sm:p-4.5 transition-all duration-300 hover:border-teal-400 hover:-translate-y-0.5">
                     {/* Icon Badge */}
                     <div
                       className={`flex size-10 sm:size-11 shrink-0 items-center justify-center rounded-xl ${item.iconBg} transition-all duration-300 group-hover:scale-105`}

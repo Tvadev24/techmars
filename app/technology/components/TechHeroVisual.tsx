@@ -136,9 +136,9 @@ export function TechHeroVisual({ slug, title, techStack }: TechHeroVisualProps) 
   };
 
   return (
-    <div className="rounded-2xl p-6 md:p-8 bg-white border border-slate-200/90 relative overflow-hidden">
+    <div className="rounded-2xl p-6 md:p-8 bg-white border border-slate-300 relative overflow-hidden">
       {/* Live Badge Header */}
-      <div className="flex items-center justify-between border-b border-slate-100 pb-4 mb-4">
+      <div className="flex items-center justify-between border-b border-slate-300/70 pb-4 mb-4">
         <span className="text-xs font-black uppercase tracking-wider text-[#006B7D]">Technology Showcase</span>
         <span className="text-xs font-bold text-teal-700 bg-teal-50 px-3 py-1 rounded-full flex items-center gap-1.5 border border-teal-200/60">
           <span className="w-2 h-2 rounded-full bg-teal-500" />
@@ -150,11 +150,11 @@ export function TechHeroVisual({ slug, title, techStack }: TechHeroVisualProps) 
       {renderTechLogo()}
 
       {/* Tech Stack Chips */}
-      <div className="mt-4 pt-4 border-t border-slate-100">
+      <div className="mt-4 pt-4 border-t border-slate-300/70">
         <p className="text-[10px] font-extrabold uppercase tracking-widest text-slate-400 mb-2">Supported Libraries & Ecosystem</p>
         <div className="flex flex-wrap gap-1.5">
           {techStack.slice(0, 5).map((tech) => (
-            <span key={tech} className="text-xs font-bold text-[#0A2E4D] bg-[#F3F7F9] px-3 py-1 rounded-lg border border-slate-200/60">
+            <span key={tech} className="text-xs font-bold text-[#0A2E4D] bg-[#F3F7F9] px-3 py-1 rounded-lg border border-slate-300/80">
               {tech}
             </span>
           ))}

@@ -53,7 +53,7 @@ export function Capabilities3DCards({
   features,
 }: Capabilities3DCardsProps) {
   return (
-    <Section tone="none" spacing="lg" className="relative overflow-hidden py-8 sm:py-10 lg:py-10 bg-[#f1f5f9] border-t border-b border-slate-200/90 shadow-[inset_0_4px_12px_rgba(0,0,0,0.03)]">
+    <Section tone="none" spacing="lg" className="relative overflow-hidden py-8 sm:py-10 lg:py-10 bg-[#f1f5f9] border-t border-b border-slate-300 shadow-[inset_0_4px_12px_rgba(0,0,0,0.03)]">
       <Container>
         <SectionHeading
           eyebrow={eyebrow}
@@ -73,7 +73,7 @@ export function Capabilities3DCards({
               <StaggerItem
                 key={feature.title}
                 from="up"
-                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-teal-400"
+                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-300 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-teal-400"
               >
                 {/* Top Accent Bar */}
                 <div className="absolute top-0 left-0 right-0 h-1 bg-linear-to-r from-teal-500 via-brand-500 to-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -103,7 +103,7 @@ export function Capabilities3DCards({
                 </div>
 
                 {/* Footer Standard Tag & Action */}
-                <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-600">
+                <div className="mt-5 pt-3 border-t border-slate-300/70 flex items-center justify-between text-xs font-semibold text-slate-600">
                   <span className="flex items-center gap-1.5 text-slate-600 font-medium">
                     <CheckCircle2 className="size-3.5 text-teal-500" />
                     Enterprise Standard

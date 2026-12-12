@@ -102,7 +102,7 @@ export function Capabilities() {
                   />
 
                   {/* Premium Image Frame */}
-                  <div className="relative overflow-hidden rounded-[2rem] border border-slate-200 w-full max-w-[500px] aspect-[4/3] transition-all duration-500">
+                  <div className="relative overflow-hidden rounded-[1.25rem] border border-slate-300 w-full max-w-[500px] aspect-[4/3] transition-all duration-500">
                     <img
                       src={imgPath}
                       alt={item.title}

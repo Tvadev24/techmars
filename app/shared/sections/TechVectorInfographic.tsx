@@ -41,7 +41,7 @@ export function TechVectorInfographic({
   features,
 }: TechVectorInfographicProps) {
   return (
-    <Section tone="none" spacing="lg" className="relative overflow-hidden py-8 sm:py-10 lg:py-10 bg-[#f8fafc] border-t border-b border-slate-200/80">
+    <Section tone="none" spacing="lg" className="relative overflow-hidden py-8 sm:py-10 lg:py-10 bg-[#f8fafc] border-t border-b border-slate-300">
       <Container>
         <SectionHeading
           eyebrow={eyebrow}
@@ -62,7 +62,7 @@ export function TechVectorInfographic({
                 key={feature.title}
                 from={isEven ? "left" : "right"}
                 distance={40}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400"
+                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-300 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400"
               >
                 {/* Subtle Hover Top Accent Bar */}
                 <div className="absolute top-0 left-0 right-0 h-1 bg-brand-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -86,7 +86,7 @@ export function TechVectorInfographic({
                 </div>
 
                 {/* Footer Standard Badge & Action Link */}
-                <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-600">
+                <div className="mt-5 pt-3 border-t border-slate-300/70 flex items-center justify-between text-xs font-semibold text-slate-600">
                   <span className="flex items-center gap-1.5 text-slate-600 font-medium">
                     <CheckCircle2 className="size-3.5 text-teal-500" />
                     Enterprise Standard

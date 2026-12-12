@@ -332,7 +332,7 @@ export default function AboutPage() {
                   key={item.principle}
                   from="up"
                   className={cn(
-                    "group relative flex flex-col justify-between rounded-3xl border border-slate-200/90 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4] hover:shadow-none hover:-translate-y-1",
+                    "group relative flex flex-col justify-between rounded-3xl border border-slate-300 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4] hover:shadow-none hover:-translate-y-1",
                     idx < 3 ? "lg:col-span-2" : "lg:col-span-3",
                     idx === 4 ? "md:col-span-2 lg:col-span-3" : "md:col-span-1"
                   )}
@@ -508,7 +508,7 @@ export default function AboutPage() {
                 <StaggerItem
                   key={item.title}
                   from="up"
-                  className="group flex flex-col justify-between rounded-3xl border border-slate-200/90 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4] hover:-translate-y-1"
+                  className="group flex flex-col justify-between rounded-3xl border border-slate-300 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4] hover:-translate-y-1"
                 >
                   <div>
                     <div className="flex size-12 items-center justify-center rounded-2xl bg-teal-50 text-[#008c83] mb-5 group-hover:bg-[#00d2c4] group-hover:text-[#01141b] transition-colors">
@@ -559,7 +559,7 @@ export default function AboutPage() {
             {ENGINEERING_PRACTICES.map((item) => (
               <div
                 key={item.title}
-                className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6"
+                className="flex flex-col rounded-2xl border border-slate-300 bg-white p-6"
               >
                 <div className="flex items-center gap-2 mb-2">
                   <CheckCircle2 className="size-4 text-[#008c83] shrink-0" />
@@ -728,7 +728,7 @@ export default function AboutPage() {
       </section>
 
       {/* ── Section 7 — Leadership Team (Exact Reference Parity) ── */}
-      <Section tone="none" spacing="lg" id="leadership" className="relative isolate overflow-hidden py-12 sm:py-16 bg-[#f8fcfb] border-t border-b border-slate-200/70">
+      <Section tone="none" spacing="lg" id="leadership" className="relative isolate overflow-hidden py-12 sm:py-16 bg-[#f8fcfb] border-t border-b border-slate-300">
         {/* Visible Organic Background Curved Wave Structures (Reference Parity) */}
         {/* Top-Right Sweeping Organic Wave */}
         <div
@@ -799,14 +799,14 @@ export default function AboutPage() {
             {LEADERSHIP_TEAM.map((leader, index) => (
               <div
                 key={`${leader.name}-${index}`}
-                className="group relative flex flex-col justify-between rounded-3xl border border-slate-200/90 bg-white p-6 sm:p-7 transition-all duration-300 hover:border-teal-400 hover:-translate-y-1.5"
+                className="group relative flex flex-col justify-between rounded-3xl border border-slate-300 bg-white p-6 sm:p-7 transition-all duration-300 hover:border-teal-400 hover:-translate-y-1.5"
               >
                 <div>
                   {/* Top Row: Avatar with Organic Decorative Backdrop + Name & Role */}
                   <div className="flex items-center gap-4 sm:gap-5 pr-5">
                     {/* Avatar with Decorative Backdrop Shape (same for every card) */}
                     <div className="relative isolate shrink-0 flex items-center justify-center size-20 sm:size-22">
-                      <div className="absolute -inset-2 -z-10 rounded-[1.75rem] bg-[#00d2c4]/25 rotate-[-8deg] scale-105 transition-transform duration-500 group-hover:rotate-[-14deg] group-hover:scale-110" />
+                      <div className="absolute -inset-2 -z-10 rounded-[1.25rem] bg-[#00d2c4]/25 rotate-[-8deg] scale-105 transition-transform duration-500 group-hover:rotate-[-14deg] group-hover:scale-110" />
 
                       {/* Photo Image */}
                       <div className="size-full overflow-hidden rounded-2xl border border-white/90 bg-slate-100">
@@ -836,7 +836,7 @@ export default function AboutPage() {
                 </div>
 
                 {/* Footer Row: Email Link + Executive Pill Badge */}
-                <div className="pt-4 mt-6 border-t border-slate-100 flex items-center justify-between gap-2">
+                <div className="pt-4 mt-6 border-t border-slate-300/70 flex items-center justify-between gap-2">
                   <a
                     href={`mailto:${leader.email}`}
                     className="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-800 hover:text-teal-950 transition-colors truncate"

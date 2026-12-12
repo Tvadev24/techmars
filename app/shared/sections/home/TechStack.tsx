@@ -213,7 +213,7 @@ export function TechStack() {
             {activeCategory.technologies.map((tech) => (
               <div
                 key={tech.name}
-                className="group relative flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4]/50 hover:-translate-y-1"
+                className="group relative flex flex-col justify-between rounded-2xl border border-slate-300 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4]/50 hover:-translate-y-1"
               >
                 <div>
                   <div className="flex items-center justify-between gap-3 mb-4">
@@ -247,7 +247,7 @@ export function TechStack() {
 
                 <Link
                   href={tech.href}
-                  className="inline-flex items-center gap-2 text-xs font-bold text-[#008c83] group-hover:text-[#005f57] transition-colors pt-4 border-t border-slate-100"
+                  className="inline-flex items-center gap-2 text-xs font-bold text-[#008c83] group-hover:text-[#005f57] transition-colors pt-4 border-t border-slate-300/70"
                 >
                   Explore Capabilities
                   <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-1" />

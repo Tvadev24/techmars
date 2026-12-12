@@ -51,7 +51,7 @@ export function Tabs({
           "scrollbar-none flex gap-1.5 overflow-x-auto overscroll-x-contain touch-pan-x rounded-full p-1.5 scroll-smooth",
           light
             ? "bg-white/10 border border-white/15"
-            : "bg-slate-100/90 border border-slate-200/80",
+            : "bg-slate-100/90 border border-slate-300",
         )}
         style={{ WebkitOverflowScrolling: "touch" }}
       >

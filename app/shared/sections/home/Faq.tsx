@@ -22,7 +22,7 @@ function FaqList() {
   const baseId = useId();
 
   return (
-    <ol className="border-t border-slate-200">
+    <ol className="border-t border-slate-300">
       {FAQS.map((faq, index) => {
         const isOpen = open === index;
         const panelId = `${baseId}-panel-${index}`;
@@ -30,7 +30,7 @@ function FaqList() {
         const Icon = FAQ_ICONS[index % FAQ_ICONS.length];
 
         return (
-          <li key={faq.q} className="relative border-b border-slate-200">
+          <li key={faq.q} className="relative border-b border-slate-300">
             {/* Active marker */}
             <span
               aria-hidden
@@ -55,7 +55,7 @@ function FaqList() {
                     "flex size-9 items-center justify-center rounded-xl border transition-colors duration-200 sm:size-10",
                     isOpen
                       ? "border-brand-200 bg-brand-50 text-brand-500"
-                      : "border-slate-200 bg-slate-50 text-slate-500 group-hover:text-brand-500",
+                      : "border-slate-300 bg-slate-50 text-slate-500 group-hover:text-brand-500",
                   )}
                 >
                   <Icon className="size-4.5 sm:size-5" />
@@ -74,7 +74,7 @@ function FaqList() {
                     "mt-0.5 inline-flex size-8 shrink-0 items-center justify-center rounded-lg border transition-all duration-300",
                     isOpen
                       ? "rotate-45 border-brand-500 bg-brand-500 text-white"
-                      : "border-slate-200 bg-white text-slate-500 group-hover:border-slate-300",
+                      : "border-slate-300 bg-white text-slate-500 group-hover:border-slate-400/80",
                   )}
                 >
                   <Plus className="size-4" />
@@ -114,7 +114,7 @@ function FaqList() {
  */
 export function Faq() {
   return (
-    <section className="relative isolate border-t border-slate-200/90 bg-white py-12 sm:py-16" id="faq">
+    <section className="relative isolate border-t border-slate-300 bg-white py-12 sm:py-16" id="faq">
       <Container>
         {/* ── FAQ ── */}
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
@@ -133,7 +133,7 @@ export function Faq() {
               </Button>
             </div>
 
-            <div className="mt-4 hidden overflow-hidden rounded-2xl border border-slate-200 sm:block">
+            <div className="mt-4 hidden overflow-hidden rounded-2xl border border-slate-300 sm:block">
               <img
                 src={FAQ_IMAGE}
                 alt="Techmars engineers working at their desks"

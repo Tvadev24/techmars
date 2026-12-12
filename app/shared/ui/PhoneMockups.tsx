@@ -141,7 +141,7 @@ export function PhoneMockups({ variant = "hero", className = "" }: PhoneMockupsP
               </div>
 
               {/* Bottom Nav Bar */}
-              <div className="mt-1 flex items-center justify-around border-t border-slate-200 bg-white py-2 text-slate-400">
+              <div className="mt-1 flex items-center justify-around border-t border-slate-300 bg-white py-2 text-slate-400">
                 <Home className="size-4 text-teal-600 font-bold" />
                 <PieChart className="size-4" />
                 <ShoppingBag className="size-4" />
@@ -192,7 +192,7 @@ export function PhoneMockups({ variant = "hero", className = "" }: PhoneMockupsP
                 </div>
 
                 {/* Product Detail Card */}
-                <div className="mt-3 rounded-2xl bg-white p-3 shadow-md border border-slate-100">
+                <div className="mt-3 rounded-2xl bg-white p-3 shadow-md border border-slate-300/70">
                   <div className="relative flex h-28 w-full items-center justify-center rounded-xl bg-linear-to-b from-slate-100 to-slate-200/70 p-2">
                     {/* SVG Vector Headphones */}
                     <div className="flex flex-col items-center justify-center">
@@ -236,7 +236,7 @@ export function PhoneMockups({ variant = "hero", className = "" }: PhoneMockupsP
               </div>
 
               {/* Bottom Nav Bar */}
-              <div className="mt-1 flex items-center justify-around border-t border-slate-200 bg-white py-2 text-slate-400">
+              <div className="mt-1 flex items-center justify-around border-t border-slate-300 bg-white py-2 text-slate-400">
                 <Home className="size-4" />
                 <PieChart className="size-4" />
                 <ShoppingBag className="size-4 text-teal-600 font-bold" />

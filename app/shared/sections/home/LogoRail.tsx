@@ -75,7 +75,7 @@ const ROW_B = REAL_LOGOS.slice(6);
 function LogoTile({ client }: { client: (typeof REAL_LOGOS)[number] }) {
   return (
     <div
-      className="group flex h-16 w-40 sm:w-44 shrink-0 items-center justify-center rounded-xl border border-slate-200/90 bg-white px-5 transition-colors duration-300 hover:border-brand-400"
+      className="group flex h-16 w-40 sm:w-44 shrink-0 items-center justify-center rounded-xl border border-slate-300 bg-white px-5 transition-colors duration-300 hover:border-brand-400"
       title={client.name}
     >
       <img
@@ -94,7 +94,7 @@ function LogoTile({ client }: { client: (typeof REAL_LOGOS)[number] }) {
  */
 export function LogoRail() {
   return (
-    <section className="relative overflow-hidden border-y border-slate-200/90 bg-slate-50/70 pt-6 sm:pt-8 pb-10 sm:pb-12" id="trust">
+    <section className="relative overflow-hidden border-y border-slate-300 bg-slate-50/70 pt-6 sm:pt-8 pb-10 sm:pb-12" id="trust">
       {/* Subtle dot grid backdrop */}
       <div
         aria-hidden
@@ -127,7 +127,7 @@ export function LogoRail() {
 
           {/* Right: two-row logo rail */}
           <Reveal from="up" delay={0.1} className="lg:col-span-7">
-            <div className="flex flex-col gap-4 rounded-3xl border border-slate-200/90 bg-white/80 py-6 sm:py-8 backdrop-blur-sm">
+            <div className="flex flex-col gap-4 rounded-3xl border border-slate-300 bg-white/80 py-6 sm:py-8 backdrop-blur-sm">
               <Marquee duration={30} gap="1rem">
                 {ROW_A.map((client) => (
                   <LogoTile key={client.name} client={client} />

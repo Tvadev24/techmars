@@ -40,8 +40,8 @@
   --color-surface: #ffffff;
   --color-surface-muted: #f7fafb;
   --color-surface-sunken: #eef4f6;
-  --color-hairline: rgb(10 46 77 / 0.08);
-  --color-hairline-strong: rgb(10 46 77 / 0.14);
+  --color-hairline: rgb(10 46 77 / 0.22);
+  --color-hairline-strong: rgb(10 46 77 / 0.32);
 
   /* Legacy aliases — kept so un-migrated pages keep compiling. */
   --color-nyt-navy: #102e5e;
@@ -100,14 +100,14 @@
   --text-2xs: 0.6875rem;
   --text-2xs--line-height: 1rem;
 
-  /* ── Radii — crisp 8–16px band for cards & sections, tighter for controls ─ */
-  --radius-xs: 0.25rem;
-  --radius-sm: 0.375rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 0.625rem;
-  --radius-xl: 0.75rem;
-  --radius-2xl: 0.875rem;
-  --radius-3xl: 1rem;
+  /* ── Radii — tight 6–12px band for cards & sections, crisper for controls ─ */
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.1875rem;
+  --radius-md: 0.25rem;
+  --radius-lg: 0.375rem;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.625rem;
+  --radius-3xl: 0.75rem;
 
   /* ── Elevation — layered, low-opacity, brand-tinted ─────────────────── */
   --shadow-xs: 0 1px 2px rgb(6 19 31 / 0.04);
@@ -177,9 +177,11 @@ html.lenis,
 html.lenis body {
   height: auto;
 }
+
 .lenis.lenis-smooth {
   scroll-behavior: auto !important;
 }
+
 .lenis.lenis-stopped {
   overflow: hidden;
 }
@@ -244,6 +246,7 @@ html.lenis body {
   transform: translateY(-160%);
   transition: transform 0.2s var(--ease-out-expo);
 }
+
 .skip-link:focus-visible {
   transform: translateY(0);
 }
@@ -253,14 +256,17 @@ html.lenis body {
   width: 11px;
   height: 11px;
 }
+
 ::-webkit-scrollbar-track {
   background: var(--color-ink-50);
 }
+
 ::-webkit-scrollbar-thumb {
   background: var(--color-ink-300);
   border-radius: 999px;
   border: 3px solid var(--color-ink-50);
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-brand-400);
 }
@@ -269,6 +275,7 @@ html.lenis body {
   scrollbar-width: none;
   -ms-overflow-style: none;
 }
+
 .scrollbar-none::-webkit-scrollbar {
   display: none;
 }
@@ -278,16 +285,20 @@ html.lenis body {
   scrollbar-width: thin;
   scrollbar-color: rgba(12, 109, 181, 0.45) transparent;
 }
+
 .tabs-scrollbar::-webkit-scrollbar {
   height: 3px;
 }
+
 .tabs-scrollbar::-webkit-scrollbar-track {
   background: transparent;
 }
+
 .tabs-scrollbar::-webkit-scrollbar-thumb {
   background: rgba(12, 109, 181, 0.45);
   border-radius: 999px;
 }
+
 .tabs-scrollbar::-webkit-scrollbar-thumb:hover {
   background: rgba(12, 109, 181, 0.8);
 }
@@ -329,18 +340,17 @@ html.lenis body {
 .border-gradient {
   position: relative;
 }
+
 .border-gradient::after {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: inherit;
   padding: 1px;
-  background: linear-gradient(
-    135deg,
-    rgb(12 109 181 / 0.5),
-    rgb(10 46 77 / 0.05) 48%,
-    rgb(235 91 40 / 0.38)
-  );
+  background: linear-gradient(135deg,
+      rgb(12 109 181 / 0.5),
+      rgb(10 46 77 / 0.05) 48%,
+      rgb(235 91 40 / 0.38));
   -webkit-mask:
     linear-gradient(#000 0 0) content-box,
     linear-gradient(#000 0 0);
@@ -375,6 +385,7 @@ html.lenis body {
     linear-gradient(to bottom, rgb(10 46 77 / 0.045) 1px, transparent 1px);
   background-size: 64px 64px;
 }
+
 .backdrop-grid-dark {
   background-image:
     linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
@@ -393,10 +404,12 @@ html.lenis body {
   -webkit-mask-image: radial-gradient(ellipse 70% 65% at 50% 40%, #000 40%, transparent 100%);
   mask-image: radial-gradient(ellipse 70% 65% at 50% 40%, #000 40%, transparent 100%);
 }
+
 .mask-fade-b {
   -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
 }
+
 .mask-fade-x {
   -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
   mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
@@ -404,26 +417,33 @@ html.lenis body {
 
 /* Aurora — slow drifting colour fields. Only for hero / CTA bands. */
 @keyframes aurora-a {
+
   0%,
   100% {
     transform: translate3d(-8%, -4%, 0) scale(1);
   }
+
   50% {
     transform: translate3d(6%, 8%, 0) scale(1.18);
   }
 }
+
 @keyframes aurora-b {
+
   0%,
   100% {
     transform: translate3d(8%, 6%, 0) scale(1.1);
   }
+
   50% {
     transform: translate3d(-6%, -6%, 0) scale(0.92);
   }
 }
+
 .animate-aurora-a {
   animation: aurora-a 26s var(--ease-in-out-quart) infinite;
 }
+
 .animate-aurora-b {
   animation: aurora-b 32s var(--ease-in-out-quart) infinite;
 }
@@ -433,16 +453,20 @@ html.lenis body {
   from {
     transform: translate3d(0, 0, 0);
   }
+
   to {
     transform: translate3d(-50%, 0, 0);
   }
 }
+
 .animate-marquee {
   animation: marquee-x var(--marquee-duration, 40s) linear infinite;
 }
+
 .animate-marquee-reverse {
   animation: marquee-x var(--marquee-duration, 40s) linear infinite reverse;
 }
+
 .marquee-paused:hover .animate-marquee,
 .marquee-paused:hover .animate-marquee-reverse {
   animation-play-state: paused;
@@ -454,11 +478,13 @@ html.lenis body {
     transform: translateX(100%);
   }
 }
+
 .skeleton {
   position: relative;
   overflow: hidden;
   background: var(--color-ink-100);
 }
+
 .skeleton::after {
   content: "";
   position: absolute;
@@ -470,40 +496,49 @@ html.lenis body {
 
 /* Soft float for hero ornaments */
 @keyframes float-y {
+
   0%,
   100% {
     transform: translate3d(0, 0, 0);
   }
+
   50% {
     transform: translate3d(0, -14px, 0);
   }
 }
+
 .animate-float {
   animation: float-y 7s var(--ease-in-out-quart) infinite;
 }
 
 /* Vertical device-screen scroll used inside the hero mockups */
 @keyframes device-scroll {
+
   0%,
   16% {
     transform: translateY(0);
   }
+
   27%,
   43% {
     transform: translateY(-25%);
   }
+
   54%,
   70% {
     transform: translateY(-50%);
   }
+
   81%,
   95% {
     transform: translateY(-75%);
   }
+
   100% {
     transform: translateY(0);
   }
 }
+
 .animate-device-scroll {
   animation: device-scroll 16s var(--ease-in-out-quart) infinite;
 }
@@ -535,6 +570,7 @@ html.lenis body {
   background-repeat: no-repeat;
   transition: background-size 0.35s var(--ease-out-expo);
 }
+
 .link-underline:hover {
   background-size: 100% 1px;
 }
@@ -548,6 +584,7 @@ html.lenis body {
     transform 0.35s var(--ease-out-expo),
     border-color 0.35s var(--ease-out-expo);
 }
+
 .hover-lift:hover {
   transform: translateY(-4px);
   border-color: rgb(12 109 181 / 0.28);
@@ -561,13 +598,12 @@ html.lenis body {
   border-radius: inherit;
   opacity: 0;
   transition: opacity 0.4s var(--ease-out-expo);
-  background: radial-gradient(
-    340px circle at var(--mx, 50%) var(--my, 50%),
-    rgb(14 165 233 / 0.1),
-    transparent 65%
-  );
+  background: radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%),
+      rgb(14 165 233 / 0.1),
+      transparent 65%);
   pointer-events: none;
 }
+
 .spotlight:hover::before {
   opacity: 1;
 }
@@ -579,6 +615,7 @@ html.lenis body {
     opacity: 0;
   }
 }
+
 .ripple-dot {
   position: absolute;
   border-radius: 999px;
@@ -593,10 +630,12 @@ html.lenis body {
   from {
     transform: translateX(100%);
   }
+
   to {
     transform: translateX(0);
   }
 }
+
 .animate-slide-in-right {
   animation: slide-in-right 0.4s var(--ease-out-expo) forwards;
 }
@@ -619,6 +658,7 @@ html.lenis body {
   html {
     scroll-behavior: auto;
   }
+
   *,
   *::before,
   *::after {
@@ -627,6 +667,7 @@ html.lenis body {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+
   .hover-lift:hover {
     transform: none;
   }

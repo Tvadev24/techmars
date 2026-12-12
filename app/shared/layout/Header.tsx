@@ -73,7 +73,7 @@ export function Header() {
         /* Always frosted rather than transparent-until-scrolled. The supplied
            logo PNG has a solid white background, so a transparent header shows
            a white block (and a dark hamburger) over the navy heroes on
-           /technology and /case-studies. Scroll now only deepens the shadow. */
+           /technology. Scroll now only deepens the shadow. */
         className={cn(
           "fixed inset-x-0 top-0 z-50 border-b bg-white/85 backdrop-blur-xl transition-[box-shadow,border-color] duration-400 ease-[cubic-bezier(0.16,1,0.3,1)]",
           scrolled || openGroup

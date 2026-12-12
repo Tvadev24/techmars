@@ -143,7 +143,7 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
                     className={`rounded-2xl border transition-all duration-300 overflow-hidden ${
                       isOpen
                         ? "bg-white border-brand-500 ring-1 ring-brand-500/20"
-                        : "bg-white border-slate-300/80 hover:border-slate-400"
+                        : "bg-white border-slate-300 hover:border-slate-400"
                     }`}
                   >
                     <button
@@ -176,7 +176,7 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
 
                     {isOpen && (
                       <div className="px-4 pb-4.5 pt-0 sm:px-4.5 sm:pb-4.5">
-                        <div className="border-t border-slate-100 pt-3 ml-7">
+                        <div className="border-t border-slate-300/70 pt-3 ml-7">
                           <p className="text-sm text-slate-600 leading-relaxed font-normal">
                             {faq.answer}
                           </p>

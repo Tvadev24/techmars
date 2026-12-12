@@ -181,7 +181,7 @@ export function InsightsStrip() {
                     </div>
 
                     {/* Bottom Action Footer with explicit "Read perspective" label & button */}
-                    <div className="mt-3.5 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                    <div className="mt-3.5 pt-2.5 border-t border-slate-300/70 flex items-center justify-between">
                       <span className="text-2xs sm:text-xs font-bold text-slate-700 group-hover:text-[#008c83] transition-colors flex items-center gap-1">
                         Read perspective
                       </span>

@@ -26,7 +26,7 @@ export const AppInput: React.FC<AppInputProps> = ({
   prefix,
 }) => {
   const commonClasses =
-    "w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-900 transition focus:outline-none focus:border-nyt-green focus:bg-white focus:ring-1 focus:ring-nyt-green";
+    "w-full bg-slate-50 border border-slate-400 rounded-xl px-4 py-3 text-sm text-slate-900 transition focus:outline-none focus:border-nyt-green focus:bg-white focus:ring-1 focus:ring-nyt-green";
 
   return (
     <div className={`space-y-1.5 ${className}`}>
@@ -37,7 +37,7 @@ export const AppInput: React.FC<AppInputProps> = ({
       )}
       <div className="flex">
         {prefix && (
-          <span className="inline-flex items-center px-3 rounded-l-xl border border-r-0 border-slate-200 bg-slate-100 text-slate-600 text-xs font-bold shrink-0">
+          <span className="inline-flex items-center px-3 rounded-l-xl border border-r-0 border-slate-400 bg-slate-100 text-slate-600 text-xs font-bold shrink-0">
             {prefix}
           </span>
         )}

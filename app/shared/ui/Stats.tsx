@@ -57,7 +57,7 @@ export function Stats({
           className={cn(
             "flex flex-col-reverse gap-1 min-w-0",
             layout === "rail" && index > 0 && "border-l pl-2 sm:pl-5 lg:pl-8",
-            layout === "rail" && index > 0 && (light ? "border-white/15" : "border-slate-200/80"),
+            layout === "rail" && index > 0 && (light ? "border-white/15" : "border-slate-300"),
             layout === "grid" &&
               cn("rounded-xl p-3 sm:p-5", light ? "bg-white/5" : "bg-surface-muted border border-hairline"),
           )}

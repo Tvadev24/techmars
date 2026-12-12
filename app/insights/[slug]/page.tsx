@@ -73,7 +73,7 @@ export default async function InsightDetailPage({
   return (
     <div className="relative isolate overflow-hidden bg-white text-slate-900">
       {/* ── Breadcrumb & Top Navigation Bar ── */}
-      <div className="border-b border-slate-200/80 bg-slate-50/60 py-3.5">
+      <div className="border-b border-slate-300 bg-slate-50/60 py-3.5">
         <Container>
           <div className="flex flex-wrap items-center justify-between gap-4">
             <Breadcrumb
@@ -95,7 +95,7 @@ export default async function InsightDetailPage({
       </div>
 
       {/* ── Editorial Hero ── */}
-      <header className="relative pt-12 pb-16 lg:pt-16 lg:pb-20 border-b border-slate-200/70 overflow-hidden bg-linear-to-b from-slate-50/80 via-white to-white">
+      <header className="relative pt-12 pb-16 lg:pt-16 lg:pb-20 border-b border-slate-300 overflow-hidden bg-linear-to-b from-slate-50/80 via-white to-white">
         {/* Ambient background glows */}
         <div
           aria-hidden
@@ -127,7 +127,7 @@ export default async function InsightDetailPage({
 
               {/* Meta information row */}
               <Reveal from="up" delay={0.18}>
-                <div className="flex flex-wrap items-center gap-6 pt-4 border-t border-slate-200 w-full text-xs text-slate-500 font-medium">
+                <div className="flex flex-wrap items-center gap-6 pt-4 border-t border-slate-300 w-full text-xs text-slate-500 font-medium">
                   <div className="flex items-center gap-3">
                     <img
                       src={data.author.avatar}
@@ -191,7 +191,7 @@ export default async function InsightDetailPage({
       </header>
 
       {/* ── Key Operational Challenges (The Problem) ── */}
-      <section className="py-12 sm:py-12 bg-slate-50/60 border-b border-slate-200/80">
+      <section className="py-12 sm:py-12 bg-slate-50/60 border-b border-slate-300">
         <Container>
           <Reveal className="flex flex-col items-start gap-3 mb-12 max-w-2xl">
             <Eyebrow tone="brand">THE CORE CHALLENGE</Eyebrow>
@@ -208,7 +208,7 @@ export default async function InsightDetailPage({
               <StaggerItem
                 key={challenge.title}
                 from="up"
-                className="flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white border border-slate-200/90 transition-all duration-300 hover:border-red-300"
+                className="flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white border border-slate-300 transition-all duration-300 hover:border-red-300"
               >
                 <div>
                   <div className="flex size-10 items-center justify-center rounded-xl bg-red-50 text-red-600 mb-4 border border-red-200/60">
@@ -226,7 +226,7 @@ export default async function InsightDetailPage({
       </section>
 
       {/* ── Strategic Architectural Pillars (The Solution) ── */}
-      <section className="py-12 sm:py-16 bg-white border-b border-slate-200/80">
+      <section className="py-12 sm:py-16 bg-white border-b border-slate-300">
         <Container>
           <Reveal className="flex flex-col items-start gap-3 mb-10 max-w-3xl">
             <Eyebrow tone="brand">STRATEGIC ARCHITECTURE</Eyebrow>
@@ -242,7 +242,7 @@ export default async function InsightDetailPage({
             {data.architecturalPillars.map((pillar) => (
               <Reveal
                 key={pillar.title}
-                className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 p-7 sm:p-9 rounded-3xl border border-slate-200/90 bg-slate-50/50 transition-all duration-300 hover:border-teal-400 hover:bg-white"
+                className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 p-7 sm:p-9 rounded-3xl border border-slate-300 bg-slate-50/50 transition-all duration-300 hover:border-teal-400 hover:bg-white"
               >
                 <div className="lg:col-span-4 flex flex-col justify-between">
                   <div>
@@ -250,7 +250,7 @@ export default async function InsightDetailPage({
                       {pillar.title}
                     </h3>
                   </div>
-                  <div className="mt-4 pt-4 border-t border-slate-200/80">
+                  <div className="mt-4 pt-4 border-t border-slate-300">
                     <span className="text-2xs font-bold uppercase tracking-wider text-slate-500">
                       Core Implementation Method
                     </span>
@@ -262,7 +262,7 @@ export default async function InsightDetailPage({
                     {pillar.description}
                   </p>
 
-                  <div className="rounded-2xl bg-white border border-slate-200 p-5">
+                  <div className="rounded-2xl bg-white border border-slate-300 p-5">
                     <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wider mb-3">
                       Architectural Specifications:
                     </h4>
@@ -334,7 +334,7 @@ export default async function InsightDetailPage({
       </section>
 
       {/* ── Frequently Asked Questions ── */}
-      <section className="py-12 sm:py-16 bg-slate-50 border-b border-slate-200/80">
+      <section className="py-12 sm:py-16 bg-slate-50 border-b border-slate-300">
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             <Reveal className="lg:col-span-5 flex flex-col items-start gap-4 lg:sticky lg:top-32">
@@ -354,7 +354,7 @@ export default async function InsightDetailPage({
               {data.faqs.map((faq) => (
                 <Reveal
                   key={faq.question}
-                  className="rounded-2xl border border-slate-200/90 bg-white p-6 sm:p-7"
+                  className="rounded-2xl border border-slate-300 bg-white p-6 sm:p-7"
                 >
                   <div className="flex items-start gap-3">
                     <HelpCircle className="size-5 shrink-0 text-[#008c83] mt-0.5" />

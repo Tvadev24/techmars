@@ -233,7 +233,7 @@ export function ConsultationModal() {
                     }}
                     className={cn(
                       "w-full h-10 pl-10 pr-3.5 text-xs text-slate-900 placeholder:text-slate-400 bg-white border rounded-xl focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 focus:shadow-sm transition-all duration-200",
-                      errors.name ? "border-red-500 focus:border-red-500 focus:ring-red-500" : "border-slate-200 hover:border-slate-300"
+                      errors.name ? "border-red-500 focus:border-red-500 focus:ring-red-500" : "border-slate-400 hover:border-slate-500/80"
                     )}
                   />
                 </div>
@@ -259,7 +259,7 @@ export function ConsultationModal() {
                     }}
                     className={cn(
                       "w-full h-10 pl-10 pr-3.5 text-xs text-slate-900 placeholder:text-slate-400 bg-white border rounded-xl focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 focus:shadow-sm transition-all duration-200",
-                      errors.email ? "border-red-500 focus:border-red-500 focus:ring-red-500" : "border-slate-200 hover:border-slate-300"
+                      errors.email ? "border-red-500 focus:border-red-500 focus:ring-red-500" : "border-slate-400 hover:border-slate-500/80"
                     )}
                   />
                 </div>
@@ -285,7 +285,7 @@ export function ConsultationModal() {
                     }}
                     className={cn(
                       "w-full h-10 pl-10 pr-3.5 text-xs text-slate-900 placeholder:text-slate-400 bg-white border rounded-xl focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 focus:shadow-sm transition-all duration-200",
-                      errors.phone ? "border-red-500 focus:border-red-500 focus:ring-red-500" : "border-slate-200 hover:border-slate-300"
+                      errors.phone ? "border-red-500 focus:border-red-500 focus:ring-red-500" : "border-slate-400 hover:border-slate-500/80"
                     )}
                   />
                 </div>
@@ -310,7 +310,7 @@ export function ConsultationModal() {
                     className={cn(
                       "w-full h-10 pl-10 pr-10 text-xs bg-white border rounded-xl focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 focus:shadow-sm transition-all duration-200 appearance-none cursor-pointer",
                       !service ? "text-slate-400" : "text-slate-900",
-                      errors.service ? "border-red-500 focus:border-red-500 focus:ring-red-500" : "border-slate-200 hover:border-slate-300"
+                      errors.service ? "border-red-500 focus:border-red-500 focus:ring-red-500" : "border-slate-400 hover:border-slate-500/80"
                     )}
                     style={{
                       backgroundImage: `url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e")`,
@@ -358,7 +358,7 @@ export function ConsultationModal() {
                     }}
                     className={cn(
                       "w-full pl-10 pr-3.5 py-2.5 text-xs text-slate-900 placeholder:text-slate-400 bg-white border rounded-xl focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 focus:shadow-sm transition-all duration-200 resize-none",
-                      errors.message ? "border-red-500 focus:border-red-500 focus:ring-red-500" : "border-slate-200 hover:border-slate-300"
+                      errors.message ? "border-red-500 focus:border-red-500 focus:ring-red-500" : "border-slate-400 hover:border-slate-500/80"
                     )}
                   />
                 </div>
@@ -370,7 +370,7 @@ export function ConsultationModal() {
 
         {/* Sticky Footer for Submit Button */}
         {!isSubmitted && (
-          <div className="border-t border-slate-100 bg-slate-50 px-5 py-3.5 shrink-0 flex">
+          <div className="border-t border-slate-300/70 bg-slate-50 px-5 py-3.5 shrink-0 flex">
             <Button 
               type="submit" 
               form="consultation-form"

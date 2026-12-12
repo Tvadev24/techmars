@@ -80,7 +80,7 @@ export function TechStackEcosystem({
   });
 
   return (
-    <Section tone="none" spacing="lg" className="relative overflow-hidden py-8 sm:py-10 lg:py-10 bg-[#f8fafc] border-t border-b border-slate-200/80">
+    <Section tone="none" spacing="lg" className="relative overflow-hidden py-8 sm:py-10 lg:py-10 bg-[#f8fafc] border-t border-b border-slate-300">
       <Container>
         {/* Header Row: Title */}
         <div className="mb-5 sm:mb-6">
@@ -118,10 +118,10 @@ export function TechStackEcosystem({
                   key={item.name}
                   from="up"
                   distance={15}
-                  className="group relative flex items-center gap-3.5 rounded-xl bg-white p-3.5 sm:p-4 border border-slate-100 transition-all duration-300 hover:-translate-y-0.5 hover:border-teal-400"
+                  className="group relative flex items-center gap-3.5 rounded-xl bg-white p-3.5 sm:p-4 border border-slate-300/70 transition-all duration-300 hover:-translate-y-0.5 hover:border-teal-400"
                 >
                   {/* Left Circular Icon Badge */}
-                  <div className="flex size-10 sm:size-11 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-800 border border-slate-200/80 transition-colors duration-300 group-hover:bg-teal-50 group-hover:text-[#008c83] group-hover:border-teal-200">
+                  <div className="flex size-10 sm:size-11 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-800 border border-slate-300 transition-colors duration-300 group-hover:bg-teal-50 group-hover:text-[#008c83] group-hover:border-teal-200">
                     <IconComponent className="size-5 stroke-[1.8]" />
                   </div>
 

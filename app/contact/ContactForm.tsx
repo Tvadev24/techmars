@@ -135,10 +135,10 @@ export function ContactForm() {
           transition={{ delay: 0.35 }}
           className="flex flex-wrap justify-center gap-2.5 pt-1"
         >
-          <span className="flex items-center gap-1.5 text-xs text-slate-600 bg-slate-50 border border-slate-200 px-3 py-1.5 rounded-xl font-medium">
+          <span className="flex items-center gap-1.5 text-xs text-slate-600 bg-slate-50 border border-slate-300 px-3 py-1.5 rounded-xl font-medium">
             <ShieldCheck className="size-3.5 text-teal-600" /> Direct Engineer Access
           </span>
-          <span className="flex items-center gap-1.5 text-xs text-slate-600 bg-slate-50 border border-slate-200 px-3 py-1.5 rounded-xl font-medium">
+          <span className="flex items-center gap-1.5 text-xs text-slate-600 bg-slate-50 border border-slate-300 px-3 py-1.5 rounded-xl font-medium">
             <Zap className="size-3.5 text-amber-500" /> High-Priority Dispatch
           </span>
         </motion.div>
@@ -171,13 +171,13 @@ export function ContactForm() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, ease: EASE.outExpo }}
       onSubmit={handleSubmit}
-      className="relative overflow-hidden flex flex-col justify-between h-full gap-4 sm:gap-4.5 rounded-2xl border border-slate-200/90 bg-white/95 backdrop-blur-xl p-5 sm:p-7 transition-all duration-300"
+      className="relative overflow-hidden flex flex-col justify-between h-full gap-4 sm:gap-4.5 rounded-2xl border border-slate-300 bg-white/95 backdrop-blur-xl p-5 sm:p-7 transition-all duration-300"
     >
       {/* Top Ambient Highlight Gradient Bar */}
       <div className="absolute top-0 inset-x-0 h-1.5 bg-linear-to-r from-teal-500 via-cyan-400 to-emerald-500" />
 
       {/* Header Section */}
-      <div className="flex flex-col gap-1 border-b border-slate-100 pb-3 sm:pb-3.5">
+      <div className="flex flex-col gap-1 border-b border-slate-300/70 pb-3 sm:pb-3.5">
         <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">
           Tell us about the project
         </h2>
@@ -205,7 +205,7 @@ export function ContactForm() {
                 autoComplete="name"
                 onFocus={() => setActiveField("name")}
                 onBlur={() => setActiveField(null)}
-                className="w-full rounded-xl border border-slate-200/90 bg-slate-50/50 pl-9 pr-3 py-2.5 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition-all duration-200 hover:border-slate-300 focus:border-teal-500 focus:bg-white focus:outline-none"
+                className="w-full rounded-xl border border-slate-400 bg-slate-50/50 pl-9 pr-3 py-2.5 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition-all duration-200 hover:border-slate-500/80 focus:border-teal-500 focus:bg-white focus:outline-none"
               />
             </div>
           </div>
@@ -225,7 +225,7 @@ export function ContactForm() {
                 autoComplete="email"
                 onFocus={() => setActiveField("email")}
                 onBlur={() => setActiveField(null)}
-                className="w-full rounded-xl border border-slate-200/90 bg-slate-50/50 pl-9 pr-3 py-2.5 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition-all duration-200 hover:border-slate-300 focus:border-teal-500 focus:bg-white focus:outline-none"
+                className="w-full rounded-xl border border-slate-400 bg-slate-50/50 pl-9 pr-3 py-2.5 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition-all duration-200 hover:border-slate-500/80 focus:border-teal-500 focus:bg-white focus:outline-none"
               />
             </div>
           </div>
@@ -247,7 +247,7 @@ export function ContactForm() {
                 autoComplete="tel"
                 onFocus={() => setActiveField("phone")}
                 onBlur={() => setActiveField(null)}
-                className="w-full rounded-xl border border-slate-200/90 bg-slate-50/50 pl-9 pr-3 py-2.5 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition-all duration-200 hover:border-slate-300 focus:border-teal-500 focus:bg-white focus:outline-none"
+                className="w-full rounded-xl border border-slate-400 bg-slate-50/50 pl-9 pr-3 py-2.5 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition-all duration-200 hover:border-slate-500/80 focus:border-teal-500 focus:bg-white focus:outline-none"
               />
             </div>
           </div>
@@ -266,7 +266,7 @@ export function ContactForm() {
                 autoComplete="organization"
                 onFocus={() => setActiveField("company")}
                 onBlur={() => setActiveField(null)}
-                className="w-full rounded-xl border border-slate-200/90 bg-slate-50/50 pl-9 pr-3 py-2.5 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition-all duration-200 hover:border-slate-300 focus:border-teal-500 focus:bg-white focus:outline-none"
+                className="w-full rounded-xl border border-slate-400 bg-slate-50/50 pl-9 pr-3 py-2.5 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition-all duration-200 hover:border-slate-500/80 focus:border-teal-500 focus:bg-white focus:outline-none"
               />
             </div>
           </div>
@@ -284,7 +284,7 @@ export function ContactForm() {
               required
               value={selectedService}
               onChange={(e) => setSelectedService(e.target.value)}
-              className="w-full rounded-xl border border-slate-200/90 bg-slate-50/50 px-3 py-2.5 text-xs sm:text-sm text-slate-900 transition-all duration-200 hover:border-slate-300 focus:border-teal-500 focus:bg-white focus:outline-none cursor-pointer"
+              className="w-full rounded-xl border border-slate-400 bg-slate-50/50 px-3 py-2.5 text-xs sm:text-sm text-slate-900 transition-all duration-200 hover:border-slate-500/80 focus:border-teal-500 focus:bg-white focus:outline-none cursor-pointer"
             >
               {SERVICES.map((opt) => (
                 <option key={opt.value} value={opt.value}>
@@ -303,7 +303,7 @@ export function ContactForm() {
               name="budget"
               value={selectedBudget}
               onChange={(e) => setSelectedBudget(e.target.value)}
-              className="w-full rounded-xl border border-slate-200/90 bg-slate-50/50 px-3 py-2.5 text-xs sm:text-sm text-slate-900 transition-all duration-200 hover:border-slate-300 focus:border-teal-500 focus:bg-white focus:outline-none cursor-pointer"
+              className="w-full rounded-xl border border-slate-400 bg-slate-50/50 px-3 py-2.5 text-xs sm:text-sm text-slate-900 transition-all duration-200 hover:border-slate-500/80 focus:border-teal-500 focus:bg-white focus:outline-none cursor-pointer"
             >
               {BUDGETS.map((opt) => (
                 <option key={opt.value} value={opt.value}>
@@ -326,14 +326,14 @@ export function ContactForm() {
               required
               rows={3}
               placeholder="The problem, who it's for, and where you are today..."
-              className="w-full rounded-xl border border-slate-200/90 bg-slate-50/50 p-3 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition-all duration-200 hover:border-slate-300 focus:border-teal-500 focus:bg-white focus:outline-none resize-y"
+              className="w-full rounded-xl border border-slate-400 bg-slate-50/50 p-3 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition-all duration-200 hover:border-slate-500/80 focus:border-teal-500 focus:bg-white focus:outline-none resize-y"
             />
           </div>
         </div>
       </div>
 
       {/* Row 5: Proper CAPTCHA Component & Consistent Action Button */}
-      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4 border-t border-slate-100 pt-3.5 mt-auto">
+      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4 border-t border-slate-300/70 pt-3.5 mt-auto">
         {/* Interactive CAPTCHA Widget */}
         <div className="flex flex-col gap-1 w-full sm:max-w-[16rem]">
           <label className="text-2xs font-bold uppercase tracking-wider text-slate-700 flex items-center justify-between">
@@ -347,7 +347,7 @@ export function ContactForm() {
                 ? "border-emerald-400 bg-emerald-50/50"
                 : error
                 ? "border-red-400 bg-red-50/40"
-                : "border-slate-200/90 bg-slate-50/60 hover:bg-slate-100/70 hover:border-slate-300"
+                : "border-slate-400 bg-slate-50/60 hover:bg-slate-100/70 hover:border-slate-500/80"
             )}
           >
             <div className="flex items-center gap-2.5">
@@ -359,7 +359,7 @@ export function ContactForm() {
                     ? "border-emerald-600 bg-emerald-600 text-white"
                     : isVerifying
                     ? "border-teal-500 bg-white"
-                    : "border-slate-300 bg-white"
+                    : "border-slate-400 bg-white"
                 )}
               >
                 {isVerified ? (
