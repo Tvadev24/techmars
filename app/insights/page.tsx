@@ -300,7 +300,7 @@ export default function InsightsIndexPage() {
                 <StaggerItem
                   key={item.principle}
                   from="up"
-                  className="group relative flex flex-col justify-between rounded-3xl border border-slate-300 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4] hover:shadow-none hover:-translate-y-1"
+                  className="group relative flex flex-col justify-between border border-slate-400 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4] hover:shadow-none hover:-translate-y-1"
                 >
                   <div>
                     <div

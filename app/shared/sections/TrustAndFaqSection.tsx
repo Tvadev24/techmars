@@ -58,10 +58,10 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
         <div className="grid gap-8 lg:grid-cols-12 lg:gap-12 items-start">
 
           {/* ── Left Column: Trust Certifications (Distinct Highlighted Visual Card) ── */}
-          <div className="lg:col-span-5 relative overflow-hidden rounded-3xl border border-brand-200/90 bg-linear-to-br from-[#eff8ff] via-white to-[#fff7ed]/60 p-6 sm:p-8 lg:p-8">
+          <div className="lg:col-span-5 relative overflow-hidden border border-brand-300 bg-linear-to-br from-[#eff8ff] via-white to-[#fff7ed]/60 p-6 sm:p-8 lg:p-8">
             {/* Top Techmars Gradient Accent Line */}
             <div className="absolute top-0 left-0 right-0 h-1 bg-linear-to-r from-[#0c6db5] via-[#0ea5e9] to-[#eb5b28]" />
-            
+
             {/* Ambient Background Glows */}
             <div className="pointer-events-none absolute -top-16 -right-16 size-48 rounded-full bg-sky-400/12 blur-2xl" />
             <div className="pointer-events-none absolute -bottom-16 -left-16 size-48 rounded-full bg-orange-400/10 blur-2xl" />
@@ -78,7 +78,7 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
               </p>
 
               {/* ISO Certification Badge Card */}
-              <div className="w-full group relative overflow-hidden rounded-2xl border border-brand-200/90 bg-white p-4.5 sm:p-5 transition-all duration-300 hover:border-brand-400">
+              <div className="w-full group relative overflow-hidden border border-brand-300 bg-white p-4.5 sm:p-5 transition-all duration-300 hover:border-brand-500">
                 <div className="relative flex items-center gap-4">
                   <div className="flex size-12 sm:size-13 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-500 border border-brand-200/80 transition-transform duration-300 group-hover:scale-105">
                     <ShieldCheck className="size-6 sm:size-7" />
@@ -140,10 +140,10 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
                 return (
                   <div
                     key={index}
-                    className={`rounded-2xl border transition-all duration-300 overflow-hidden ${
+                    className={`border transition-all duration-300 overflow-hidden ${
                       isOpen
                         ? "bg-white border-brand-500 ring-1 ring-brand-500/20"
-                        : "bg-white border-slate-300 hover:border-slate-400"
+                        : "bg-white border-slate-400 hover:border-slate-500"
                     }`}
                   >
                     <button
@@ -153,23 +153,20 @@ export function TrustAndFaqSection({ faqs = DEFAULT_FAQS, className }: TrustAndF
                     >
                       <span className="flex items-center gap-3 pr-2">
                         <HelpCircle
-                          className={`size-4 shrink-0 transition-colors duration-200 ${
-                            isOpen ? "text-brand-500" : "text-slate-400"
-                          }`}
+                          className={`size-4 shrink-0 transition-colors duration-200 ${isOpen ? "text-brand-500" : "text-slate-400"
+                            }`}
                         />
                         <h4 className="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
                           {faq.question}
                         </h4>
                       </span>
                       <span
-                        className={`flex size-7 shrink-0 items-center justify-center rounded-lg transition-all duration-200 ${
-                          isOpen ? "bg-brand-50 text-brand-500 border border-brand-200" : "bg-slate-100 text-slate-400"
-                        }`}
+                        className={`flex size-7 shrink-0 items-center justify-center rounded-lg transition-all duration-200 ${isOpen ? "bg-brand-50 text-brand-500 border border-brand-200" : "bg-slate-100 text-slate-400"
+                          }`}
                       >
                         <ChevronDown
-                          className={`size-4 transition-transform duration-300 ${
-                            isOpen ? "rotate-180" : ""
-                          }`}
+                          className={`size-4 transition-transform duration-300 ${isOpen ? "rotate-180" : ""
+                            }`}
                         />
                       </span>
                     </button>

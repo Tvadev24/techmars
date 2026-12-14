@@ -381,7 +381,7 @@ export default function NextOrbitWmsPage() {
 
                     {/* 3 Horizontal Value Proof Badges */}
                     <div className="flex flex-wrap items-center gap-3 mt-5">
-                      <div className="flex items-center gap-3 bg-white border border-slate-300 rounded-2xl px-4 py-2.5">
+                      <div className="flex items-center gap-3 bg-white border border-slate-400 px-4 py-2.5">
                         <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-600">
                           <Box className="size-4" />
                         </div>
@@ -391,7 +391,7 @@ export default function NextOrbitWmsPage() {
                         </div>
                       </div>
 
-                      <div className="flex items-center gap-3 bg-white border border-slate-300 rounded-2xl px-4 py-2.5">
+                      <div className="flex items-center gap-3 bg-white border border-slate-400 px-4 py-2.5">
                         <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-600">
                           <Gauge className="size-4" />
                         </div>
@@ -401,7 +401,7 @@ export default function NextOrbitWmsPage() {
                         </div>
                       </div>
 
-                      <div className="flex items-center gap-3 bg-white border border-slate-300 rounded-2xl px-4 py-2.5">
+                      <div className="flex items-center gap-3 bg-white border border-slate-400 px-4 py-2.5">
                         <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-600">
                           <TrendingUp className="size-4" />
                         </div>
@@ -475,7 +475,7 @@ export default function NextOrbitWmsPage() {
                 {/* 2-Column Showcase Container (Matching Freight Reference) */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-stretch">
                   {/* Left Hero Image Card */}
-                  <div className="lg:col-span-5 relative rounded-2xl overflow-hidden min-h-[290px] sm:min-h-[320px] lg:min-h-[340px] flex flex-col justify-end p-5 sm:p-6 border border-slate-300 group">
+                  <div className="lg:col-span-5 relative overflow-hidden min-h-[290px] sm:min-h-[320px] lg:min-h-[340px] flex flex-col justify-end p-5 sm:p-6 border border-slate-400 group">
                     <img
                       src={currentTab.topImage || "/assets/warehouse_wms_3d.jpg"}
                       alt={currentTab.fullTitle}
@@ -500,7 +500,7 @@ export default function NextOrbitWmsPage() {
                     {currentTab.points.map((point, index) => (
                       <div
                         key={index}
-                        className="group relative flex flex-col justify-start rounded-xl border border-slate-300 bg-white p-4 sm:p-5 transition-all duration-300 hover:-translate-y-1 hover:border-teal-300"
+                        className="group relative flex flex-col justify-start border border-slate-400 bg-white p-4 sm:p-5 transition-all duration-300 hover:-translate-y-1 hover:border-teal-400"
                       >
                         {/* Circle Icon Badge */}
                         <div className="flex size-9 items-center justify-center rounded-xl bg-teal-50 text-teal-600 border border-teal-100/80 transition-colors duration-300 group-hover:bg-teal-600 group-hover:text-white mb-3">
@@ -607,7 +607,7 @@ export default function NextOrbitWmsPage() {
 
             {/* Right side interactive AI Chatbot Mockup */}
             <div className="relative">
-              <div className="relative overflow-hidden rounded-2xl border border-slate-300 bg-white flex flex-col h-[480px]">
+              <div className="relative overflow-hidden border border-slate-400 bg-white flex flex-col h-[480px]">
                 {/* Header */}
                 <div className="bg-slate-950 text-white px-5 py-4 flex items-center justify-between">
                   <div className="flex items-center gap-2">

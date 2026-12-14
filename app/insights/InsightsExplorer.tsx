@@ -144,7 +144,7 @@ export function InsightsExplorer({ items }: { items: InsightDetail[] }) {
 
       {/* ── Insights Cards Grid ── */}
       {filteredItems.length === 0 ? (
-        <div className="flex flex-col items-center justify-center py-16 px-4 text-center rounded-2xl border border-dashed border-hairline bg-surface-muted">
+        <div className="flex flex-col items-center justify-center py-16 px-4 text-center border border-dashed border-hairline bg-surface-muted">
           <div className="size-12 rounded-full bg-brand-50 flex items-center justify-center text-brand-600 mb-3">
             <Search className="size-5" />
           </div>
@@ -180,7 +180,7 @@ export function InsightsExplorer({ items }: { items: InsightDetail[] }) {
                 >
                   <Link
                     href={`/insights/${item.slug}`}
-                    className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-hairline bg-white transition-all duration-300 hover:border-brand-300 hover:shadow-lg hover:shadow-slate-900/5 hover:-translate-y-1 h-full"
+                    className="group relative flex flex-col justify-between overflow-hidden border border-hairline bg-white transition-all duration-300 hover:border-brand-300 hover:shadow-lg hover:shadow-slate-900/5 hover:-translate-y-1 h-full"
                   >
                     <div>
                       {/* Image Thumbnail */}
@@ -219,7 +219,7 @@ export function InsightsExplorer({ items }: { items: InsightDetail[] }) {
 
                         {/* Anchor Highlight */}
                         {item.architecturalPillars && item.architecturalPillars.length > 0 && (
-                          <div className="rounded-xl bg-surface-muted border border-hairline p-3">
+                          <div className="bg-surface-muted border border-hairline p-3">
                             <div className="text-2xs font-mono font-bold uppercase text-ink-400 mb-1 flex items-center gap-1.5">
                               <Sparkles className="size-3 text-brand-500" />
                               Architecture Focus

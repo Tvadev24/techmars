@@ -3,14 +3,14 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { 
-  Ship, 
-  Warehouse, 
-  Truck, 
-  Landmark, 
-  CheckCircle2, 
-  ArrowRight, 
-  ChevronLeft, 
+import {
+  Ship,
+  Warehouse,
+  Truck,
+  Landmark,
+  CheckCircle2,
+  ArrowRight,
+  ChevronLeft,
   ChevronRight,
   ShieldCheck,
   Check
@@ -128,10 +128,10 @@ export function SolutionsInAction() {
           </Reveal>
 
           <Reveal delay={0.1}>
-            <Button 
-              href="/contact" 
-              variant="primary" 
-              withArrow 
+            <Button
+              href="/contact"
+              variant="primary"
+              withArrow
               className="self-start md:self-end whitespace-nowrap bg-[#eb5b28] text-white hover:bg-[#d64a19] font-bold shadow-none hover:shadow-none border-0"
             >
               Discuss Your Architecture
@@ -141,7 +141,7 @@ export function SolutionsInAction() {
 
         {/* Tabbed / Segmented Navigation Bar */}
         <div className="mb-6 sm:mb-8">
-          <div 
+          <div
             data-lenis-prevent="true"
             className="flex items-center gap-2 sm:gap-3 overflow-x-auto overscroll-x-contain touch-pan-x pb-2 scrollbar-none"
             style={{ WebkitOverflowScrolling: "touch" }}
@@ -182,7 +182,7 @@ export function SolutionsInAction() {
         </div>
 
         {/* Active Product Showcase Banner - Clean Panoramic Split Layout */}
-        <div className="rounded-2xl sm:rounded-3xl bg-white border border-slate-300/70 text-slate-900 overflow-hidden relative">
+        <div className="bg-white border border-slate-400 text-slate-900 overflow-hidden relative">
           <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[460px] lg:min-h-[500px]">
             {/* Left Column: Product Data & Proof Layers */}
             <div className="lg:col-span-5 xl:col-span-5 p-6 sm:p-8 lg:p-10 flex flex-col justify-between z-10 bg-white">
@@ -227,7 +227,7 @@ export function SolutionsInAction() {
                   </div>
 
                   {/* Business Result */}
-                  <div className="flex items-start gap-3 rounded-xl bg-brand-50/90 border border-brand-200/80 p-3.5">
+                  <div className="flex items-start gap-3 bg-brand-50/90 border border-brand-300 p-3.5">
                     <div className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-[#eb5b28] text-white">
                       <CheckCircle2 className="size-3.5" />
                     </div>

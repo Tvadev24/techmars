@@ -196,7 +196,7 @@ export const SERVICES_DATA: Record<string, ServicePage> = {
     ],
     techStack: ["Python", "TensorFlow", "PyTorch", "OpenAI", "Anthropic", "HuggingFace", "LangChain", "AWS SageMaker"],
     ctaText: "Explore AI Solutions",
-    heroImage: "/assets/service-hero-ai.jpg",
+    heroImage: "/assets/service-hero-ai-pro.jpg",
     metaTitle: "AI & ML Development Services | Techmars",
     metaDescription:
       "Techmars builds AI-powered applications, LLM integrations, and custom ML solutions for enterprises. Transform your business with intelligent automation.",
@@ -389,5 +389,127 @@ export const SERVICES_DATA: Record<string, ServicePage> = {
     metaTitle: "DevOps & Cloud Engineering Services | Techmars",
     metaDescription:
       "Techmars provides DevOps consulting, CI/CD pipelines, Kubernetes, and cloud migration for engineering teams. Ship faster with confidence.",
+  },
+
+  "digital-marketing": {
+    slug: "digital-marketing",
+    category: "Services",
+    title: "Digital Marketing",
+    tagline: "Measurable Growth Built on Data & Strategy",
+    description:
+      "We help B2B and enterprise brands build predictable pipeline and organic authority. From technical SEO and paid acquisition to conversion rate optimization and attribution analytics, every campaign is tied directly to qualified revenue.",
+    heroStats: [
+      { value: "3.8x", label: "Avg Return on Ad Spend" },
+      { value: "140%", label: "Avg Organic Traffic Lift" },
+      { value: "60+", label: "Growth Campaigns Scaled" },
+      { value: "100%", label: "Attribution Transparency" },
+    ],
+    features: [
+      {
+        title: "Enterprise SEO & Content Strategy",
+        description:
+          "Technical site audits, Core Web Vitals optimization, programmatic landing pages, and high-intent search authority.",
+      },
+      {
+        title: "Performance Marketing & Paid Media",
+        description:
+          "ROI-focused search, LinkedIn B2B, and social acquisition campaigns with continuous bid optimization and creative testing.",
+      },
+      {
+        title: "Conversion Rate Optimization (CRO)",
+        description:
+          "Funnel diagnostics, heatmap analysis, A/B experiments, and high-converting landing architectures that turn clicks into pipeline.",
+      },
+      {
+        title: "B2B Demand Generation & ABM",
+        description:
+          "Account-based marketing workflows, lead scoring, and automated CRM nurture sequences engineered for longer enterprise sales cycles.",
+      },
+      {
+        title: "Marketing Analytics & Attribution",
+        description:
+          "GA4, server-side Tag Manager, and multi-touch attribution dashboards connecting ad spend directly to closed-won CRM deals.",
+      },
+      {
+        title: "Social Media & Brand Authority",
+        description:
+          "Executive thought leadership, visual brand campaigns, and consistent multi-channel storytelling across LinkedIn, X, and Instagram.",
+      },
+    ],
+    process: [
+      { step: "01", title: "Audit & Funnel Baseline", description: "Audit current traffic, ad accounts, tracking accuracy, and conversion drop-offs across every channel." },
+      { step: "02", title: "ICP & Channel Strategy", description: "Define high-value buyer personas, keyword opportunities, and channel budget allocation." },
+      { step: "03", title: "Tracking & Attribution Setup", description: "Configure server-side analytics, UTM governance, and CRM pipeline integration before launch." },
+      { step: "04", title: "Campaign & Content Launch", description: "Deploy search, paid social, and technical SEO sprints with high-converting landing pages." },
+      { step: "05", title: "A/B Testing & CRO", description: "Continuous experimentation on messaging, creatives, and landing page layouts to cut acquisition cost." },
+      { step: "06", title: "Scale & Revenue Reporting", description: "Double down on winning channels with transparent weekly CAC, ROAS, and pipeline reporting." },
+    ],
+    techStack: ["Google Ads", "Meta Business", "GA4", "HubSpot", "SEMrush", "Ahrefs", "Looker Studio", "Tag Manager"],
+    ctaText: "Accelerate Your Growth",
+    heroImage: "/assets/service-hero-digital-marketing.jpg",
+    metaTitle: "Digital Marketing & Growth Services | Techmars",
+    metaDescription:
+      "Techmars delivers data-driven digital marketing, enterprise SEO, paid acquisition, and CRO services built for measurable B2B and SaaS growth.",
+  },
+
+  "cyber-security": {
+    slug: "cyber-security",
+    category: "Services",
+    title: "Cyber Security",
+    tagline: "Zero-Trust Defense for Modern Enterprises",
+    description:
+      "We protect mission-critical applications, cloud networks, and enterprise data against evolving threats. From offensive penetration testing and 24/7 threat telemetry to SOC 2, ISO 27001, and DPDP compliance, we engineer security into every layer of your stack.",
+    heroStats: [
+      { value: "99.99%", label: "Threat Detection Uptime" },
+      { value: "<15m", label: "Incident Triage SLA" },
+      { value: "100%", label: "Audit Readiness Rate" },
+      { value: "ISO 27001", label: "& SOC 2 Aligned" },
+    ],
+    features: [
+      {
+        title: "Penetration Testing & VAPT",
+        description:
+          "Manual and automated vulnerability assessments across web apps, APIs, mobile builds, and cloud perimeters with actionable remediation.",
+      },
+      {
+        title: "Zero-Trust Cloud Security",
+        description:
+          "Network micro-segmentation, least-privilege IAM policies, and hardened AWS, Azure, and GCP workloads built to stop lateral movement.",
+      },
+      {
+        title: "24/7 SOC & Threat Telemetry",
+        description:
+          "Centralized SIEM log correlation, endpoint detection, and real-time anomaly alerting to contain incidents before impact.",
+      },
+      {
+        title: "Compliance & Risk Governance",
+        description:
+          "End-to-end technical readiness for ISO 27001, SOC 2 Type II, HIPAA, PCI-DSS, GDPR, and India DPDP Act audits.",
+      },
+      {
+        title: "Application Security & DevSecOps",
+        description:
+          "Automated SAST/DAST gates, dependency scanning, container signing, and secrets management embedded into CI/CD pipelines.",
+      },
+      {
+        title: "Identity & Access Management",
+        description:
+          "Enterprise SSO, hardware-backed MFA, RBAC enforcement, and privileged access auditing across internal and customer portals.",
+      },
+    ],
+    process: [
+      { step: "01", title: "Threat & Attack Surface Audit", description: "Map external endpoints, cloud accounts, APIs, and third-party dependencies to uncover exposure." },
+      { step: "02", title: "Penetration Testing", description: "Execute controlled offensive testing against OWASP Top 10, business logic flaws, and API auth boundaries." },
+      { step: "03", title: "Zero-Trust Architecture", description: "Design network segmentation, KMS encryption, WAF rules, and least-privilege identity controls." },
+      { step: "04", title: "DevSecOps Hardening", description: "Embed automated code scanning, secrets detection, and container security into your delivery pipeline." },
+      { step: "05", title: "SIEM & Monitoring Setup", description: "Deploy centralized audit logging, anomaly alerts, and automated incident response playbooks." },
+      { step: "06", title: "Compliance & Continuous Audits", description: "Deliver audit-ready evidence packages and ongoing posture reviews as your infrastructure scales." },
+    ],
+    techStack: ["Cloudflare", "CrowdStrike", "AWS GuardDuty", "Splunk", "Burp Suite", "HashiCorp Vault", "Snyk", "Okta"],
+    ctaText: "Secure Your Infrastructure",
+    heroImage: "/assets/service-hero-cyber-security.jpg",
+    metaTitle: "Cyber Security & VAPT Services | Techmars",
+    metaDescription:
+      "Techmars provides enterprise cyber security, penetration testing (VAPT), zero-trust cloud hardening, and ISO 27001 / SOC 2 compliance engineering.",
   },
 };

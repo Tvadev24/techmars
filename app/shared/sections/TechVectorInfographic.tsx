@@ -62,7 +62,7 @@ export function TechVectorInfographic({
                 key={feature.title}
                 from={isEven ? "left" : "right"}
                 distance={40}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-300 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400"
+                className="group relative flex flex-col justify-between overflow-hidden border border-slate-400 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500"
               >
                 {/* Subtle Hover Top Accent Bar */}
                 <div className="absolute top-0 left-0 right-0 h-1 bg-brand-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />

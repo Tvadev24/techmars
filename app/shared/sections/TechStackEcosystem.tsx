@@ -1,9 +1,9 @@
 "use client";
 
 import React from "react";
-import { 
-  Atom, Zap, Code, Layers, Workflow, Sparkles, Terminal, ShieldCheck, 
-  Globe, Server, Cpu, Database, Cloud, FileCode, Cpu as CpuIcon, 
+import {
+  Atom, Zap, Code, Layers, Workflow, Sparkles, Terminal, ShieldCheck,
+  Globe, Server, Cpu, Database, Cloud, FileCode, Cpu as CpuIcon,
   GitBranch, Box, Lock, Smartphone, RefreshCw, CheckCircle2, ChevronRight,
   Flame, HardDrive, Layers3, Activity, Command
 } from "lucide-react";
@@ -21,14 +21,14 @@ interface TechStackEcosystemProps {
 /** Meta category and icon resolver for any technology string */
 function getTechItemMeta(techName: string) {
   const name = techName.toLowerCase();
-  
+
   if (name.includes("react") || name.includes("flutter") || name.includes("swift") || name.includes("kotlin") || name.includes("next")) {
     return {
       category: "Frontend",
       icon: Atom,
     };
   }
-  
+
   if (name.includes("node") || name.includes("express") || name.includes("nest") || name.includes("dart") || name.includes("coroutines")) {
     return {
       category: "Backend",
@@ -118,7 +118,7 @@ export function TechStackEcosystem({
                   key={item.name}
                   from="up"
                   distance={15}
-                  className="group relative flex items-center gap-3.5 rounded-xl bg-white p-3.5 sm:p-4 border border-slate-300/70 transition-all duration-300 hover:-translate-y-0.5 hover:border-teal-400"
+                  className="group relative flex items-center gap-3.5 bg-white p-3.5 sm:p-4 border border-slate-400 transition-all duration-300 hover:-translate-y-0.5 hover:border-teal-500"
                 >
                   {/* Left Circular Icon Badge */}
                   <div className="flex size-10 sm:size-11 shrink-0 items-center justify-center rounded-full bg-slate-50 text-slate-800 border border-slate-300 transition-colors duration-300 group-hover:bg-teal-50 group-hover:text-[#008c83] group-hover:border-teal-200">

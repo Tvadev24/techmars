@@ -47,7 +47,7 @@ export function ProductResultBanner({
 }: ProductResultBannerProps) {
   return (
     <div
-      className={`relative isolate overflow-hidden rounded-2xl border-2 border-teal-300/80 bg-linear-to-r from-[#edf8f6] via-[#f4fbf9] to-[#edf8f6] p-5 sm:p-7 transition-colors duration-300 hover:border-teal-400 ${className}`}
+      className={`relative isolate overflow-hidden border-2 border-teal-400 bg-linear-to-r from-[#edf8f6] via-[#f4fbf9] to-[#edf8f6] p-5 sm:p-7 transition-colors duration-300 hover:border-teal-500 ${className}`}
     >
       {/* Soft background ambient gradient glow */}
       <div

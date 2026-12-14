@@ -501,7 +501,7 @@ export default function TechmarsFreightPage() {
 
             {/* Right side interactive AI Chatbot Mockup */}
             <div className="relative">
-              <div className="relative overflow-hidden rounded-2xl border border-slate-300 bg-white flex flex-col h-[480px]">
+              <div className="relative overflow-hidden border border-slate-400 bg-white flex flex-col h-[480px]">
                 {/* Header */}
                 <div className="bg-slate-950 text-white px-5 py-4 flex items-center justify-between">
                   <div className="flex items-center gap-2">
@@ -572,7 +572,7 @@ export default function TechmarsFreightPage() {
             </div>
 
             {/* Right Subtitle & World Map Card */}
-            <div className="lg:col-span-5 relative bg-white/70 backdrop-blur-md rounded-xl border border-slate-300 p-3.5 sm:p-4 overflow-hidden">
+            <div className="lg:col-span-5 relative bg-white/70 backdrop-blur-md border border-slate-400 p-3.5 sm:p-4 overflow-hidden">
               <div className="absolute inset-0 select-none pointer-events-none opacity-[0.18] flex items-center justify-center">
                 <img
                   src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=800&auto=format&fit=crop"
@@ -631,7 +631,7 @@ export default function TechmarsFreightPage() {
               <div className="space-y-4">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-stretch">
                   {/* Left Hero Image Card */}
-                  <div className="lg:col-span-5 relative rounded-2xl overflow-hidden min-h-[290px] sm:min-h-[320px] lg:min-h-[340px] flex flex-col justify-end p-5 sm:p-6 border border-slate-300 group">
+                  <div className="lg:col-span-5 relative overflow-hidden min-h-[290px] sm:min-h-[320px] lg:min-h-[340px] flex flex-col justify-end p-5 sm:p-6 border border-slate-400 group">
                     <img
                       src={currentTab.heroImage}
                       alt={currentTab.heroTitle}
@@ -660,7 +660,7 @@ export default function TechmarsFreightPage() {
                     {currentTab.points.map((point, index) => (
                       <div
                         key={index}
-                        className="group relative flex flex-col justify-start rounded-xl border border-slate-300 bg-white p-4 sm:p-5 transition-all duration-300 hover:-translate-y-1 hover:border-brand-300"
+                        className="group relative flex flex-col justify-start border border-slate-400 bg-white p-4 sm:p-5 transition-all duration-300 hover:-translate-y-1 hover:border-brand-400"
                       >
                         <div className="flex size-9 items-center justify-center rounded-xl bg-brand-50 text-brand-500 border border-brand-100/80 transition-colors duration-300 group-hover:bg-brand-500 group-hover:text-white mb-3">
                           <CheckCircle2 className="size-4.5" />
@@ -748,7 +748,7 @@ export default function TechmarsFreightPage() {
                 <div
                   key={index}
                   onClick={handleRequestDemo}
-                  className="group relative flex flex-col justify-between rounded-2xl border border-slate-300 bg-white p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-300 cursor-pointer overflow-hidden"
+                  className="group relative flex flex-col justify-between border border-slate-400 bg-white p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-400 cursor-pointer overflow-hidden"
                 >
                   <div className="absolute top-0 left-0 right-0 h-0.5 bg-linear-to-r from-[#0c6db5] to-[#eb5b28] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 

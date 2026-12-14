@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import { 
-  CheckCircle2, ArrowRight, Truck, Package, Warehouse, 
+import {
+  CheckCircle2, ArrowRight, Truck, Package, Warehouse,
   Clock, Ship, Thermometer, RefreshCw, BarChart3, Globe,
   ShieldCheck, Activity, Award, HeartPulse, Building2, Zap
 } from "lucide-react";
@@ -359,7 +359,7 @@ export function IndustryProblemsSolved({
     <Section tone="none" spacing="lg" className="relative overflow-hidden py-12 sm:py-16 bg-[#f8fafc] border-t border-b border-slate-300">
       <Container>
         <div className="grid gap-12 lg:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] lg:gap-14 items-start">
-          
+
           {/* ── Left Column: Section Heading, Callout Box & Graphics ── */}
           <Reveal from="left" className="flex flex-col gap-6 lg:sticky lg:top-36">
             <div>
@@ -375,7 +375,7 @@ export function IndustryProblemsSolved({
             </div>
 
             {/* Teal Callout Badge Box */}
-            <div className="bg-teal-500/10 border border-teal-200/80 rounded-2xl p-4 flex items-start gap-3">
+            <div className="bg-teal-500/10 border border-teal-400/80 p-4 flex items-start gap-3">
               <CheckCircle2 className="size-5 text-teal-600 shrink-0 mt-0.5" />
               <p className="text-sm text-teal-950 font-semibold leading-relaxed">
                 Enterprise-grade solutions. Real-world impact. Built, shipped & supported for leading {industrySlug} businesses.
@@ -393,8 +393,8 @@ export function IndustryProblemsSolved({
             {(() => {
               const banner = INDUSTRY_BANNER_IMAGES[industrySlug] || INDUSTRY_BANNER_IMAGES["logistics"];
               return (
-                <div className="relative mt-4 overflow-hidden rounded-2xl border border-slate-300 bg-white p-2 group">
-                  <div className="relative h-48 w-full overflow-hidden rounded-xl bg-slate-50">
+                <div className="relative mt-4 overflow-hidden border border-slate-400 bg-white p-2 group">
+                  <div className="relative h-48 w-full overflow-hidden bg-slate-50">
                     <img
                       src={banner.src}
                       alt={banner.label}
@@ -423,7 +423,7 @@ export function IndustryProblemsSolved({
                     key={useCaseName}
                     from="right"
                     distance={40}
-                    className="group relative flex items-center justify-between gap-4 overflow-hidden rounded-2xl border border-slate-300 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400"
+                    className="group relative flex items-center justify-between gap-4 overflow-hidden border border-slate-400 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500"
                   >
                     {/* Left Column: Icon Badge, Title, Description, Arrow */}
                     <div className="flex-1 min-w-0 flex flex-col justify-between h-full pr-1">
@@ -451,7 +451,7 @@ export function IndustryProblemsSolved({
                     </div>
 
                     {/* Right Column: 3D Vector Illustration Asset */}
-                    <div className="size-28 sm:size-32 overflow-hidden rounded-2xl bg-white border border-slate-300/70 shrink-0 p-1 flex items-center justify-center">
+                    <div className="size-28 sm:size-32 overflow-hidden bg-white border border-slate-400 shrink-0 p-1 flex items-center justify-center">
                       <img
                         src={meta.illustration}
                         alt={useCaseName}

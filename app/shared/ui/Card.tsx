@@ -49,7 +49,7 @@ export function Card({
   const body = (
     <div
       className={cn(
-        "relative isolate overflow-hidden rounded-xl",
+        "relative isolate overflow-hidden",
         TONES[tone],
         PADDING[padding],
         interactive && "hover-lift",

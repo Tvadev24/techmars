@@ -1,9 +1,9 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { 
-  Check, ArrowRight, Sparkles, User, Mail, Phone, Building2, 
-  MessageSquare, ShieldCheck, RefreshCw, Send, CheckCircle2, Zap 
+import {
+  Check, ArrowRight, Sparkles, User, Mail, Phone, Building2,
+  MessageSquare, ShieldCheck, RefreshCw, Send, CheckCircle2, Zap
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/app/core/lib/cn";
@@ -31,6 +31,8 @@ const SERVICES = [
   { value: "ai", label: "AI & Machine Learning" },
   { value: "design", label: "Product Design (UI/UX)" },
   { value: "devops", label: "DevOps & Cloud Infrastructure" },
+  { value: "digital-marketing", label: "Digital Marketing" },
+  { value: "cyber-security", label: "Cyber Security" },
   { value: "other", label: "Custom Enterprise Architecture" },
 ];
 
@@ -91,20 +93,20 @@ export function ContactForm() {
         exit={{ opacity: 0, scale: 0.95 }}
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         role="status"
-        className="relative overflow-hidden flex min-h-[30rem] h-full flex-col items-center justify-center gap-6 rounded-2xl border border-teal-200/80 bg-white p-6 sm:p-10 text-center"
+        className="relative overflow-hidden flex min-h-[30rem] h-full flex-col items-center justify-center gap-6 border border-teal-400 bg-white p-6 sm:p-10 text-center"
       >
         {/* Top ambient color glow */}
         <div className="absolute top-0 inset-x-0 h-1.5 bg-linear-to-r from-teal-500 via-emerald-400 to-teal-600" />
-        
+
         {/* Animated Check Ring */}
-        <motion.div 
+        <motion.div
           initial={{ scale: 0, rotate: -180 }}
           animate={{ scale: 1, rotate: 0 }}
           transition={{ type: "spring", stiffness: 200, damping: 15, delay: 0.1 }}
           className="relative flex size-18 items-center justify-center rounded-full bg-linear-to-br from-teal-500 to-teal-700 text-white shadow-lg shadow-teal-600/30"
         >
           <Check className="size-9" strokeWidth={3} />
-          <motion.span 
+          <motion.span
             animate={{ scale: [1, 1.4, 1], opacity: [0.6, 0, 0.6] }}
             transition={{ duration: 2, repeat: Infinity }}
             className="absolute inset-0 rounded-full border-2 border-teal-400 pointer-events-none"
@@ -129,7 +131,7 @@ export function ContactForm() {
         </motion.div>
 
         {/* Quick assurance badges */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.35 }}
@@ -171,7 +173,7 @@ export function ContactForm() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, ease: EASE.outExpo }}
       onSubmit={handleSubmit}
-      className="relative overflow-hidden flex flex-col justify-between h-full gap-4 sm:gap-4.5 rounded-2xl border border-slate-300 bg-white/95 backdrop-blur-xl p-5 sm:p-7 transition-all duration-300"
+      className="relative overflow-hidden flex flex-col justify-between h-full gap-4 sm:gap-4.5 border border-slate-400 bg-white/95 backdrop-blur-xl p-5 sm:p-7 transition-all duration-300"
     >
       {/* Top Ambient Highlight Gradient Bar */}
       <div className="absolute top-0 inset-x-0 h-1.5 bg-linear-to-r from-teal-500 via-cyan-400 to-emerald-500" />
@@ -346,8 +348,8 @@ export function ContactForm() {
               isVerified
                 ? "border-emerald-400 bg-emerald-50/50"
                 : error
-                ? "border-red-400 bg-red-50/40"
-                : "border-slate-400 bg-slate-50/60 hover:bg-slate-100/70 hover:border-slate-500/80"
+                  ? "border-red-400 bg-red-50/40"
+                  : "border-slate-400 bg-slate-50/60 hover:bg-slate-100/70 hover:border-slate-500/80"
             )}
           >
             <div className="flex items-center gap-2.5">
@@ -358,8 +360,8 @@ export function ContactForm() {
                   isVerified
                     ? "border-emerald-600 bg-emerald-600 text-white"
                     : isVerifying
-                    ? "border-teal-500 bg-white"
-                    : "border-slate-400 bg-white"
+                      ? "border-teal-500 bg-white"
+                      : "border-slate-400 bg-white"
                 )}
               >
                 {isVerified ? (

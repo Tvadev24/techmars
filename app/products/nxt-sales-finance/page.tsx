@@ -1,8 +1,8 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { 
-  ArrowRight, Shield, ShieldCheck, Database, Navigation, MessageSquarePlus, 
+import {
+  ArrowRight, Shield, ShieldCheck, Database, Navigation, MessageSquarePlus,
   Terminal, Sparkles, Code, Cpu, DatabaseZap, Users, FileText, CheckCircle2,
   Lock, Globe, Cloud, Key, Check, X, Layers, BarChart3, Workflow, Landmark, Scale,
   Eye, Clock, Activity, Bell, Box, Gauge, TrendingUp, DollarSign, Target,
@@ -312,7 +312,7 @@ export default function NextOrbitSalesFinancePage() {
     setDisplayedAnswer("");
     const fullText = FINANCE_CHAT_PROMPTS[chatIndex].answer;
     let currentLength = 0;
-    
+
     const interval = setInterval(() => {
       if (currentLength < fullText.length) {
         setDisplayedAnswer(fullText.slice(0, currentLength + 1));
@@ -445,7 +445,7 @@ export default function NextOrbitSalesFinancePage() {
             </div>
 
             {/* Left Card: Traditional Generic Accounting */}
-            <div className="relative rounded-2xl border border-slate-300 bg-slate-50/70 p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-slate-400/80">
+            <div className="relative border border-slate-400 bg-slate-50/70 p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-slate-500">
               <div>
                 {/* Column Header */}
                 <div className="flex items-center justify-between pb-6 mb-6 border-b border-slate-300">
@@ -467,7 +467,7 @@ export default function NextOrbitSalesFinancePage() {
                   {ADVANTAGE_ROWS.map((row, idx) => (
                     <div
                       key={idx}
-                      className="group/item bg-white rounded-xl p-4 border border-slate-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-rose-200 flex items-center justify-between gap-4"
+                      className="group/item bg-white p-4 border border-slate-400 transition-all duration-300 hover:-translate-y-0.5 hover:border-rose-300 flex items-center justify-between gap-4"
                     >
                       <div className="flex-1 min-w-0">
                         <div className="flex items-center justify-between gap-2 mb-1.5">
@@ -512,8 +512,8 @@ export default function NextOrbitSalesFinancePage() {
                     </h3>
                   </div>
                   <span className="inline-flex items-center gap-1.5 bg-teal-500/20 text-teal-300 border border-teal-500/40 px-3 py-1 rounded-full text-xs font-semibold">
-                     Real-Time Sync
-                   </span>
+                    Real-Time Sync
+                  </span>
                 </div>
 
                 {/* Feature Comparison Items */}
@@ -573,7 +573,7 @@ export default function NextOrbitSalesFinancePage() {
 
                     {/* 3 Horizontal Value Proof Badges */}
                     <div className="flex flex-wrap items-center gap-3 mt-5">
-                      <div className="flex items-center gap-3 bg-white border border-slate-300 rounded-2xl px-4 py-2.5">
+                      <div className="flex items-center gap-3 bg-white border border-slate-400 px-4 py-2.5">
                         <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-600">
                           <Box className="size-4" />
                         </div>
@@ -583,7 +583,7 @@ export default function NextOrbitSalesFinancePage() {
                         </div>
                       </div>
 
-                      <div className="flex items-center gap-3 bg-white border border-slate-300 rounded-2xl px-4 py-2.5">
+                      <div className="flex items-center gap-3 bg-white border border-slate-400 px-4 py-2.5">
                         <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-600">
                           <Gauge className="size-4" />
                         </div>
@@ -593,7 +593,7 @@ export default function NextOrbitSalesFinancePage() {
                         </div>
                       </div>
 
-                      <div className="flex items-center gap-3 bg-white border border-slate-300 rounded-2xl px-4 py-2.5">
+                      <div className="flex items-center gap-3 bg-white border border-slate-400 px-4 py-2.5">
                         <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-600">
                           <TrendingUp className="size-4" />
                         </div>
@@ -633,7 +633,7 @@ export default function NextOrbitSalesFinancePage() {
                 </div>
 
                 {/* Capabilities Tabbed Navigation Bar */}
-                <div 
+                <div
                   data-lenis-prevent="true"
                   className="flex items-center md:justify-center gap-2 overflow-x-auto overscroll-x-contain touch-pan-x scrollbar-none pb-2 mb-8 md:mb-10 px-1"
                   style={{ WebkitOverflowScrolling: "touch" }}
@@ -665,7 +665,7 @@ export default function NextOrbitSalesFinancePage() {
                 {/* Active Capability Showcase Card & Dynamic Dashboard UI Mockup */}
                 <div className="space-y-6">
                   {/* Main Showcase Container */}
-                  <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-300">
+                  <div className="bg-white p-6 sm:p-8 border border-slate-400">
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
                       {/* Left Sub-Column: Feature Info & Points */}
                       <div className="lg:col-span-5 flex flex-col justify-between gap-6">
@@ -683,7 +683,7 @@ export default function NextOrbitSalesFinancePage() {
                           {/* Feature Points List Grid */}
                           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
                             {currentTab.points.map((point, idx) => (
-                              <div key={idx} className="flex gap-3 items-start p-3.5 rounded-2xl bg-slate-50/80 border border-slate-300/70 hover:border-teal-200 hover:bg-teal-50/30 transition-all">
+                              <div key={idx} className="flex gap-3 items-start p-3.5 bg-slate-50/80 border border-slate-400 hover:border-teal-400 hover:bg-teal-50/30 transition-all">
                                 <div className="flex size-8 shrink-0 items-center justify-center rounded-xl bg-teal-100/80 text-teal-700 font-bold mt-0.5">
                                   {idx === 0 ? <Eye className="size-4" /> : idx === 1 ? <Clock className="size-4" /> : idx === 2 ? <Activity className="size-4" /> : <Bell className="size-4" />}
                                 </div>
@@ -698,7 +698,7 @@ export default function NextOrbitSalesFinancePage() {
                       </div>
 
                       {/* Right Sub-Column: Dynamic Financial Interactive Dashboard UI Mockup */}
-                      <div className="lg:col-span-7 bg-[#f8fafc] border border-slate-300 rounded-2xl p-4 sm:p-5 flex gap-4 overflow-hidden">
+                      <div className="lg:col-span-7 bg-[#f8fafc] border border-slate-400 p-4 sm:p-5 flex gap-4 overflow-hidden">
                         {/* Left Dark Teal Vertical App Menu Bar */}
                         <div className="w-12 sm:w-14 bg-[#082025] rounded-xl p-3 flex flex-col items-center justify-between text-teal-400 shrink-0">
                           <div className="flex flex-col gap-5 items-center">
@@ -717,7 +717,7 @@ export default function NextOrbitSalesFinancePage() {
                         {/* Right Main Dashboard Display Panel */}
                         <div className="flex-1 flex flex-col gap-4 overflow-hidden">
                           {/* Top Metric Header Card */}
-                          <div className="bg-white rounded-xl border border-slate-300 p-3.5">
+                          <div className="bg-white border border-slate-400 p-3.5">
                             <h5 className="text-xs font-extrabold text-slate-900 mb-3">{currentTab.dashboardTitle}</h5>
                             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                               {currentTab.metrics.map((metric, mIdx) => (
@@ -733,7 +733,7 @@ export default function NextOrbitSalesFinancePage() {
                           {/* Bottom 2 Widgets Grid */}
                           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 flex-1">
                             {/* Mini Map Widget */}
-                            <div className="bg-white rounded-xl border border-slate-300 p-3 flex flex-col justify-between">
+                            <div className="bg-white border border-slate-400 p-3 flex flex-col justify-between">
                               <h6 className="text-2xs font-extrabold text-slate-900">{currentTab.widget1Title}</h6>
                               <div className="relative h-28 my-1 flex items-center justify-center overflow-hidden rounded-lg bg-teal-50/30">
                                 <svg viewBox="0 0 300 120" className="w-full h-full object-contain">
@@ -753,7 +753,7 @@ export default function NextOrbitSalesFinancePage() {
                             </div>
 
                             {/* Mini Graph Widget */}
-                            <div className="bg-white rounded-xl border border-slate-300 p-3 flex flex-col justify-between">
+                            <div className="bg-white border border-slate-400 p-3 flex flex-col justify-between">
                               <div className="flex items-center justify-between">
                                 <h6 className="text-2xs font-extrabold text-slate-900">{currentTab.widget2Title}</h6>
                                 <span className="text-[9px] text-slate-500 font-bold flex items-center gap-0.5 border px-1.5 py-0.5 rounded">Live <ChevronDown className="size-2.5" /></span>
@@ -777,7 +777,7 @@ export default function NextOrbitSalesFinancePage() {
                   </div>
 
                   {/* Bottom Value Rail (4 Pillars Proof Cards - 2 per row on Mobile) */}
-                  <div className="bg-white rounded-2xl border border-slate-300 p-4 sm:p-6 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 items-start">
+                  <div className="bg-white border border-slate-400 p-4 sm:p-6 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 items-start">
                     <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2.5 sm:gap-3.5">
                       <div className="flex size-9 sm:size-10 shrink-0 items-center justify-center rounded-2xl bg-teal-50 text-teal-600 border border-teal-100">
                         <TrendingUp className="size-4 sm:size-5" />
@@ -841,7 +841,7 @@ export default function NextOrbitSalesFinancePage() {
           </div>
 
           {/* Deep Dive Tabs */}
-          <div 
+          <div
             data-lenis-prevent="true"
             className="flex items-center md:justify-center gap-2.5 overflow-x-auto overscroll-x-contain touch-pan-x scrollbar-none pb-2 mb-8 md:mb-10 px-1"
             style={{ WebkitOverflowScrolling: "touch" }}
@@ -879,7 +879,7 @@ export default function NextOrbitSalesFinancePage() {
                 {/* 2-Column Showcase Container (Matching Freight Reference) */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-stretch">
                   {/* Left Hero Image Card */}
-                  <div className="lg:col-span-5 relative rounded-2xl overflow-hidden min-h-[290px] sm:min-h-[320px] lg:min-h-[340px] flex flex-col justify-end p-5 sm:p-6 border border-slate-300 group">
+                  <div className="lg:col-span-5 relative overflow-hidden min-h-[290px] sm:min-h-[320px] lg:min-h-[340px] flex flex-col justify-end p-5 sm:p-6 border border-slate-400 group">
                     <img
                       src={currentTab.bgImage}
                       alt={currentTab.bannerTitle}
@@ -909,7 +909,7 @@ export default function NextOrbitSalesFinancePage() {
                     {currentTab.points.map((point, index) => (
                       <div
                         key={index}
-                        className="group relative flex flex-col justify-start rounded-xl border border-slate-300 bg-white p-4 sm:p-5 transition-all duration-300 hover:-translate-y-1 hover:border-teal-300"
+                        className="group relative flex flex-col justify-start border border-slate-400 bg-white p-4 sm:p-5 transition-all duration-300 hover:-translate-y-1 hover:border-teal-400"
                       >
                         {/* Circle Icon Badge */}
                         <div className="flex size-9 items-center justify-center rounded-xl bg-teal-50 text-teal-600 border border-teal-100/80 transition-colors duration-300 group-hover:bg-teal-600 group-hover:text-white mb-3">
@@ -973,7 +973,7 @@ export default function NextOrbitSalesFinancePage() {
               <h2 className="text-display-md sm:text-display-lg text-slate-900 font-extrabold mt-3 mb-6">
                 Cognitive Accounting: Stop Profit Leaks Instantly
               </h2>
-              
+
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
                   <span className="flex shrink-0 size-10 items-center justify-center rounded-xl bg-linear-to-br from-brand-600 to-teal-500 text-white font-mono text-sm font-extrabold">
@@ -1015,7 +1015,7 @@ export default function NextOrbitSalesFinancePage() {
 
             {/* Right side interactive AI Chatbot Mockup */}
             <div className="relative">
-              <div className="relative overflow-hidden rounded-2xl border border-slate-300 bg-white flex flex-col h-[480px]">
+              <div className="relative overflow-hidden border border-slate-400 bg-white flex flex-col h-[480px]">
                 {/* Header */}
                 <div className="bg-slate-950 text-white px-5 py-4 flex items-center justify-between">
                   <div className="flex items-center gap-2">
@@ -1045,8 +1045,8 @@ export default function NextOrbitSalesFinancePage() {
                         disabled={typing}
                         className={cn(
                           "w-full text-left px-3 py-2 rounded-lg border text-xs font-mono transition-colors duration-200 cursor-pointer disabled:opacity-50",
-                          idx === chatIndex 
-                            ? "bg-teal-500/10 border-teal-500/60 text-teal-400" 
+                          idx === chatIndex
+                            ? "bg-teal-500/10 border-teal-500/60 text-teal-400"
                             : "border-slate-800 text-slate-400 hover:border-slate-700 hover:text-slate-300 bg-slate-900/50"
                         )}
                       >
@@ -1116,7 +1116,7 @@ export default function NextOrbitSalesFinancePage() {
                 <div
                   key={index}
                   onClick={handleRequestDemo}
-                  className="group relative flex flex-col justify-between rounded-2xl border border-slate-300 bg-white p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300 cursor-pointer overflow-hidden"
+                  className="group relative flex flex-col justify-between border border-slate-400 bg-white p-6 transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-400 cursor-pointer overflow-hidden"
                 >
                   {/* Top Subtle Teal Gradient Accent Line */}
                   <div className="absolute top-0 left-0 right-0 h-0.5 bg-linear-to-r from-teal-500 to-emerald-400 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />

@@ -133,7 +133,7 @@ export function Faq() {
               </Button>
             </div>
 
-            <div className="mt-4 hidden overflow-hidden rounded-2xl border border-slate-300 sm:block">
+            <div className="mt-4 hidden overflow-hidden border border-slate-400 sm:block">
               <img
                 src={FAQ_IMAGE}
                 alt="Techmars engineers working at their desks"

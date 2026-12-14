@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { 
   Brain, Cpu, Eye, Smartphone, Code, Cloud, ShieldCheck, Layers, 
-  Sparkles, Zap, ArrowRight, CheckCircle2, Workflow
+  Sparkles, Zap, ArrowRight, CheckCircle2, Workflow, TrendingUp
 } from "lucide-react";
 import { cn } from "@/app/core/lib/cn";
 import { Container, Eyebrow, Section, SectionHeading } from "@/app/shared/ui/Layout";
@@ -23,23 +23,24 @@ interface Capabilities3DCardsProps {
 }
 
 const BADGE_GRADIENTS = [
-  "from-teal-600 via-teal-700 to-brand-900",
+  "from-brand-500 via-brand-600 to-brand-900",
   "from-brand-800 via-brand-900 to-slate-900",
-  "from-cyan-600 via-teal-600 to-brand-800",
-  "from-teal-500 via-teal-600 to-teal-700",
+  "from-sky-500 via-brand-500 to-brand-800",
+  "from-[#eb5b28] via-orange-600 to-brand-900",
   "from-slate-700 via-slate-800 to-slate-900",
-  "from-brand-700 via-teal-700 to-brand-900",
+  "from-brand-600 via-brand-700 to-brand-950",
 ];
 
 const getFeatureIcon = (title: string, index: number) => {
   const t = title.toLowerCase();
+  if (t.includes("seo") || t.includes("marketing") || t.includes("growth") || t.includes("conversion") || t.includes("demand") || t.includes("analytics") || t.includes("social")) return TrendingUp;
+  if (t.includes("cyber") || t.includes("penetration") || t.includes("vapt") || t.includes("zero-trust") || t.includes("soc") || t.includes("identity") || t.includes("compliance") || t.includes("blockchain") || t.includes("contract") || t.includes("security")) return ShieldCheck;
   if (t.includes("research") || t.includes("brain") || t.includes("llm") || t.includes("strategy")) return Brain;
   if (t.includes("ml") || t.includes("model") || t.includes("predictive") || t.includes("engine")) return Cpu;
   if (t.includes("vision") || t.includes("ocr") || t.includes("image")) return Eye;
   if (t.includes("ios") || t.includes("android") || t.includes("mobile") || t.includes("app")) return Smartphone;
   if (t.includes("react") || t.includes("flutter") || t.includes("code") || t.includes("architecture")) return Code;
   if (t.includes("cloud") || t.includes("devops") || t.includes("deploy") || t.includes("aws")) return Cloud;
-  if (t.includes("blockchain") || t.includes("contract") || t.includes("security")) return ShieldCheck;
   if (t.includes("design") || t.includes("ui") || t.includes("ux")) return Layers;
   
   const fallbacks = [Sparkles, Cpu, Layers, Workflow, Brain, Zap, ShieldCheck, Code];
@@ -73,10 +74,10 @@ export function Capabilities3DCards({
               <StaggerItem
                 key={feature.title}
                 from="up"
-                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-300 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-teal-400"
+                className="group relative flex flex-col justify-between overflow-hidden border border-slate-400 bg-white p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-brand-500"
               >
                 {/* Top Accent Bar */}
-                <div className="absolute top-0 left-0 right-0 h-1 bg-linear-to-r from-teal-500 via-brand-500 to-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <div className="absolute top-0 left-0 right-0 h-1 bg-linear-to-r from-[#0c6db5] via-sky-400 to-[#eb5b28] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
                 <div>
                   {/* Top Row: Icon Badge & Number Pill */}
@@ -93,7 +94,7 @@ export function Capabilities3DCards({
                   </div>
 
                   {/* Title & Description */}
-                  <h3 className="text-base sm:text-lg font-bold text-slate-900 group-hover:text-teal-700 transition-colors tracking-tight">
+                  <h3 className="text-base sm:text-lg font-bold text-slate-900 group-hover:text-brand-600 transition-colors tracking-tight">
                     {feature.title}
                   </h3>
 
@@ -105,13 +106,13 @@ export function Capabilities3DCards({
                 {/* Footer Standard Tag & Action */}
                 <div className="mt-5 pt-3 border-t border-slate-300/70 flex items-center justify-between text-xs font-semibold text-slate-600">
                   <span className="flex items-center gap-1.5 text-slate-600 font-medium">
-                    <CheckCircle2 className="size-3.5 text-teal-500" />
+                    <CheckCircle2 className="size-3.5 text-brand-500" />
                     Enterprise Standard
                   </span>
 
                   <Link
                     href={`/contact?service=${encodeURIComponent(feature.title)}`}
-                    className="flex items-center gap-1 text-teal-600 font-bold opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-all duration-300 group-hover:translate-x-1 hover:text-teal-700"
+                    className="flex items-center gap-1 text-brand-500 font-bold opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-all duration-300 group-hover:translate-x-1 hover:text-brand-600"
                   >
                     Explore Capability <ArrowRight className="size-4" />
                   </Link>

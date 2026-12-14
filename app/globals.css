@@ -40,8 +40,8 @@
   --color-surface: #ffffff;
   --color-surface-muted: #f7fafb;
   --color-surface-sunken: #eef4f6;
-  --color-hairline: rgb(10 46 77 / 0.22);
-  --color-hairline-strong: rgb(10 46 77 / 0.32);
+  --color-hairline: rgb(10 46 77 / 0.36);
+  --color-hairline-strong: rgb(10 46 77 / 0.5);
 
   /* Legacy aliases — kept so un-migrated pages keep compiling. */
   --color-nyt-navy: #102e5e;
@@ -310,13 +310,13 @@ html.lenis body {
 @utility surface-card {
   background: var(--color-surface);
   border: 1px solid var(--color-hairline);
-  border-radius: var(--radius-xl);
+  border-radius: 0;
 }
 
 @utility surface-inset {
   background: var(--color-surface-muted);
   border: 1px solid var(--color-hairline);
-  border-radius: var(--radius-xl);
+  border-radius: 0;
 }
 
 /* Glass — used only over gradient/photographic backdrops, never over white. */
@@ -325,7 +325,7 @@ html.lenis body {
   backdrop-filter: blur(16px) saturate(140%);
   -webkit-backdrop-filter: blur(16px) saturate(140%);
   border: 1px solid rgb(255 255 255 / 0.16);
-  border-radius: var(--radius-xl);
+  border-radius: 0;
 }
 
 @utility surface-glass-light {
@@ -333,7 +333,7 @@ html.lenis body {
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
   border: 1px solid rgb(255 255 255 / 0.6);
-  border-radius: var(--radius-xl);
+  border-radius: 0;
 }
 
 /* Gradient hairline border. Uses a mask so the fill stays transparent. */

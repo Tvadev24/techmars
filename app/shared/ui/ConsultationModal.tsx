@@ -333,6 +333,8 @@ export function ConsultationModal() {
                       <option value="design" className="text-slate-900">UI/UX Design</option>
                       <option value="blockchain" className="text-slate-900">Blockchain Development</option>
                       <option value="devops" className="text-slate-900">DevOps & Cloud</option>
+                      <option value="digital-marketing" className="text-slate-900">Digital Marketing</option>
+                      <option value="cyber-security" className="text-slate-900">Cyber Security</option>
                     </optgroup>
                   </select>
                 </div>

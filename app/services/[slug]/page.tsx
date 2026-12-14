@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { ArrowLeft, ArrowRight, Smartphone, Globe, Sparkles, Palette, Layers, Cloud } from "lucide-react";
+import { ArrowLeft, ArrowRight, Smartphone, Globe, Sparkles, Palette, Layers, Cloud, TrendingUp, ShieldCheck } from "lucide-react";
 import { cn } from "@/app/core/lib/cn";
 
 import { SERVICES_DATA } from "@/app/core/data/services";
@@ -28,6 +28,8 @@ const SERVICE_ACTION_ICONS: Record<string, React.ReactNode> = {
   design: <Palette className="size-4 text-brand-300" />,
   blockchain: <Layers className="size-4 text-brand-300" />,
   devops: <Cloud className="size-4 text-brand-300" />,
+  "digital-marketing": <TrendingUp className="size-4 text-brand-300" />,
+  "cyber-security": <ShieldCheck className="size-4 text-brand-300" />,
 };
 
 export async function generateStaticParams() {
@@ -56,12 +58,14 @@ export async function generateMetadata({
  * like arriving somewhere new.
  */
 const GLOW_COLORS: Record<string, string> = {
-  mobile: "bg-[radial-gradient(circle,rgba(0,187,169,0.22)_0%,rgba(0,107,125,0.1)_50%,transparent_75%)]",
-  web: "bg-[radial-gradient(circle,rgba(0,107,125,0.22)_0%,rgba(10,46,77,0.1)_50%,transparent_75%)]",
-  ai: "bg-[radial-gradient(circle,rgba(60,207,199,0.22)_0%,rgba(0,187,169,0.1)_50%,transparent_75%)]",
-  design: "bg-[radial-gradient(circle,rgba(0,187,169,0.2)_0%,rgba(0,107,125,0.1)_50%,transparent_75%)]",
-  blockchain: "bg-[radial-gradient(circle,rgba(0,107,125,0.2)_0%,rgba(10,46,77,0.1)_50%,transparent_75%)]",
-  devops: "bg-[radial-gradient(circle,rgba(60,207,199,0.2)_0%,rgba(0,187,169,0.1)_50%,transparent_75%)]",
+  mobile: "bg-[radial-gradient(circle,rgba(12,109,181,0.22)_0%,rgba(14,165,233,0.1)_50%,transparent_75%)]",
+  web: "bg-[radial-gradient(circle,rgba(12,109,181,0.22)_0%,rgba(7,20,43,0.1)_50%,transparent_75%)]",
+  ai: "bg-[radial-gradient(circle,rgba(14,165,233,0.22)_0%,rgba(12,109,181,0.1)_50%,transparent_75%)]",
+  design: "bg-[radial-gradient(circle,rgba(12,109,181,0.2)_0%,rgba(235,91,40,0.08)_50%,transparent_75%)]",
+  blockchain: "bg-[radial-gradient(circle,rgba(12,109,181,0.2)_0%,rgba(7,20,43,0.1)_50%,transparent_75%)]",
+  devops: "bg-[radial-gradient(circle,rgba(14,165,233,0.2)_0%,rgba(12,109,181,0.1)_50%,transparent_75%)]",
+  "digital-marketing": "bg-[radial-gradient(circle,rgba(235,91,40,0.18)_0%,rgba(12,109,181,0.1)_50%,transparent_75%)]",
+  "cyber-security": "bg-[radial-gradient(circle,rgba(12,109,181,0.24)_0%,rgba(7,20,43,0.12)_50%,transparent_75%)]",
 };
 
 const BADGE_TEXTS: Record<string, string> = {
@@ -71,12 +75,14 @@ const BADGE_TEXTS: Record<string, string> = {
   design: "Human-Centric UX",
   blockchain: "Smart Contract Audits",
   devops: "Automated CI/CD",
+  "digital-marketing": "ROI-Led Growth",
+  "cyber-security": "Zero-Trust Defense",
 };
 
 function formatTwoColorTitle(text: string) {
   const words = text.split(" ");
   if (words.length <= 2) {
-    return <span className="bg-linear-to-r from-[#006B7D] to-[#00d2c4] bg-clip-text text-transparent">{text}</span>;
+    return <span className="text-brand-500">{text}</span>;
   }
   const mid = Math.ceil(words.length / 2);
   const firstHalf = words.slice(0, mid).join(" ");
@@ -84,7 +90,7 @@ function formatTwoColorTitle(text: string) {
   return (
     <>
       <span className="text-slate-900">{firstHalf}</span> <br />
-      <span className="bg-linear-to-r from-[#006B7D] to-[#00d2c4] bg-clip-text text-transparent">
+      <span className="text-brand-500">
         {secondHalf}
       </span>
     </>
@@ -114,7 +120,7 @@ export default async function ServicePage({
         <Grain />
 
         <Container className="relative">
-          <div className="grid items-center gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-10">
+          <div className="grid items-center gap-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-10">
             <div className="flex flex-col items-start">
               <Breadcrumb
                 items={[
@@ -124,11 +130,7 @@ export default async function ServicePage({
                 ]}
               />
 
-              <Reveal from="up" className="mt-2.5 sm:mt-3">
-                <Eyebrow>{data.category}</Eyebrow>
-              </Reveal>
-
-              <Reveal from="up" delay={0.06} className="mt-1.5">
+              <Reveal from="up" delay={0.06} className="mt-3 sm:mt-4">
                 <h1 className="max-w-2xl text-display-lg sm:text-display-xl font-extrabold text-slate-900">
                   {formatTwoColorTitle(data.tagline)}
                 </h1>
@@ -153,7 +155,7 @@ export default async function ServicePage({
 
             {/* Service Hero JPG Image Visual */}
             <Parallax distance={20} className="relative flex justify-center">
-              <Reveal from="up" scale={0.96} className="relative w-full max-w-[360px] sm:max-w-[420px]">
+              <Reveal from="up" scale={0.96} className="relative w-full max-w-[460px] sm:max-w-[520px] lg:max-w-[560px]">
                 {/* Ambient Radial Backdrop Glow */}
                 <div
                   aria-hidden

@@ -86,6 +86,18 @@ export const SERVICE_LINKS: NavLink[] = [
     description: "CI/CD, observability, and cost-aware infrastructure.",
     icon: "server",
   },
+  {
+    label: "Digital Marketing",
+    href: "/services/digital-marketing",
+    description: "Performance growth, SEO, and data-led acquisition.",
+    icon: "trending-up",
+  },
+  {
+    label: "Cyber Security",
+    href: "/services/cyber-security",
+    description: "Zero-trust defense, VAPT audits, and compliance.",
+    icon: "shield-check",
+  },
 ];
 
 export const TECHNOLOGY_LINKS: NavLink[] = [

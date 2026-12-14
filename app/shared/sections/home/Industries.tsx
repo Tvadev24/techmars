@@ -18,7 +18,7 @@ export function Industries() {
     id: industry.id,
     label: industry.label,
     content: (
-      <div className="grid gap-6 rounded-2xl border border-slate-300 bg-white p-5 sm:p-7 lg:p-8 lg:grid-cols-[1.25fr_1fr] lg:gap-10 items-center">
+      <div className="grid gap-6 border border-slate-400 bg-white p-5 sm:p-7 lg:p-8 lg:grid-cols-[1.25fr_1fr] lg:gap-10 items-center">
         {/* Left: Sector Details */}
         <div className="flex flex-col gap-3.5 sm:gap-4">
           <div className="inline-flex items-center gap-2 rounded-full border border-brand-500/20 bg-brand-50 px-3 py-0.5 w-fit">
@@ -58,7 +58,7 @@ export function Industries() {
         </div>
 
         {/* Right: Clean 3D Industry Visual with Sleek Floating Stat */}
-        <div className="relative group overflow-hidden rounded-xl border border-slate-300 bg-linear-to-br from-slate-50 to-slate-100/70 aspect-[16/11] max-h-[300px] lg:max-h-[320px] flex items-center justify-center">
+        <div className="relative group overflow-hidden border border-slate-400 bg-linear-to-br from-slate-50 to-slate-100/70 aspect-[16/11] max-h-[300px] lg:max-h-[320px] flex items-center justify-center">
           <img
             src={(industry as any).image3d || "/assets/logistics_map_truck.jpg"}
             alt={industry.headline}

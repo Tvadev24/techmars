@@ -157,8 +157,8 @@ export default async function InsightDetailPage({
 
             {/* Right Column: 3D Visual Artwork Card with subtle depth */}
             <Reveal from="up" delay={0.1}>
-              <div className="relative group overflow-hidden rounded-3xl border border-slate-200/90 bg-[#06131F] p-2.5">
-                <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-slate-950 flex items-center justify-center">
+              <div className="relative group overflow-hidden border border-slate-400 bg-[#06131F] p-2.5">
+                <div className="relative aspect-square w-full overflow-hidden bg-slate-950 flex items-center justify-center">
                   <img
                     src={data.image}
                     alt={data.title}
@@ -208,7 +208,7 @@ export default async function InsightDetailPage({
               <StaggerItem
                 key={challenge.title}
                 from="up"
-                className="flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white border border-slate-300 transition-all duration-300 hover:border-red-300"
+                className="flex flex-col justify-between p-6 sm:p-7 bg-white border border-slate-400 transition-all duration-300 hover:border-red-400"
               >
                 <div>
                   <div className="flex size-10 items-center justify-center rounded-xl bg-red-50 text-red-600 mb-4 border border-red-200/60">
@@ -242,7 +242,7 @@ export default async function InsightDetailPage({
             {data.architecturalPillars.map((pillar) => (
               <Reveal
                 key={pillar.title}
-                className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 p-7 sm:p-9 rounded-3xl border border-slate-300 bg-slate-50/50 transition-all duration-300 hover:border-teal-400 hover:bg-white"
+                className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 p-7 sm:p-9 border border-slate-400 bg-slate-50/50 transition-all duration-300 hover:border-teal-500 hover:bg-white"
               >
                 <div className="lg:col-span-4 flex flex-col justify-between">
                   <div>
@@ -262,7 +262,7 @@ export default async function InsightDetailPage({
                     {pillar.description}
                   </p>
 
-                  <div className="rounded-2xl bg-white border border-slate-300 p-5">
+                  <div className="bg-white border border-slate-400 p-5">
                     <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wider mb-3">
                       Architectural Specifications:
                     </h4>
@@ -354,7 +354,7 @@ export default async function InsightDetailPage({
               {data.faqs.map((faq) => (
                 <Reveal
                   key={faq.question}
-                  className="rounded-2xl border border-slate-300 bg-white p-6 sm:p-7"
+                  className="border border-slate-400 bg-white p-6 sm:p-7"
                 >
                   <div className="flex items-start gap-3">
                     <HelpCircle className="size-5 shrink-0 text-[#008c83] mt-0.5" />

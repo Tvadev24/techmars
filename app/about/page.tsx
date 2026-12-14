@@ -247,13 +247,13 @@ export default function AboutPage() {
         </div>
 
         {/* Multi-layered overlay for high contrast and readability */}
-        <div 
+        <div
           aria-hidden
-          className="absolute inset-0 -z-10 bg-linear-to-r from-white via-white/95 to-white/40 lg:via-white/90 lg:to-transparent" 
+          className="absolute inset-0 -z-10 bg-linear-to-r from-white via-white/95 to-white/40 lg:via-white/90 lg:to-transparent"
         />
-        <div 
+        <div
           aria-hidden
-          className="absolute inset-0 -z-10 bg-linear-to-t from-white via-transparent to-white/60" 
+          className="absolute inset-0 -z-10 bg-linear-to-t from-white via-transparent to-white/60"
         />
 
         <Container className="relative z-10 w-full">
@@ -284,17 +284,17 @@ export default function AboutPage() {
 
             <Reveal from="up" delay={0.18}>
               <div className="flex flex-wrap items-center gap-4 pt-2">
-                <Button 
-                  href="/contact" 
-                  size="lg" 
-                  variant="primary" 
+                <Button
+                  href="/contact"
+                  size="lg"
+                  variant="primary"
                   icon={<Calendar className="size-4 text-brand-300" />}
                 >
                   Book a Consultation
                 </Button>
-                <Button 
-                  href="#our-story" 
-                  size="lg" 
+                <Button
+                  href="#our-story"
+                  size="lg"
                   variant="accent"
                   icon={<Compass className="size-4 text-white" />}
                 >
@@ -332,7 +332,7 @@ export default function AboutPage() {
                   key={item.principle}
                   from="up"
                   className={cn(
-                    "group relative flex flex-col justify-between rounded-3xl border border-slate-300 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4] hover:shadow-none hover:-translate-y-1",
+                    "group relative flex flex-col justify-between border border-slate-400 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4] hover:shadow-none hover:-translate-y-1",
                     idx < 3 ? "lg:col-span-2" : "lg:col-span-3",
                     idx === 4 ? "md:col-span-2 lg:col-span-3" : "md:col-span-1"
                   )}
@@ -447,7 +447,7 @@ export default function AboutPage() {
             <div className="lg:col-span-6 xl:col-span-5 flex flex-col gap-4">
               {/* Card 1: Vision */}
               <Reveal from="right" delay={0.12}>
-                <div className="group relative flex items-start gap-4 rounded-2xl border border-cyan-500/30 bg-[#07192f]/60 p-5 sm:p-6 backdrop-blur-sm transition-all duration-300 hover:border-cyan-400 hover:bg-[#07192f]/80 hover:-translate-y-0.5">
+                <div className="group relative flex items-start gap-4 border border-cyan-500/30 bg-[#07192f]/60 p-5 sm:p-6 backdrop-blur-sm transition-all duration-300 hover:border-cyan-400 hover:bg-[#07192f]/80 hover:-translate-y-0.5">
                   <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-cyan-950/90 border border-cyan-400/40 text-[#00d2c4] transition-transform duration-300 group-hover:scale-105 group-hover:border-cyan-300">
                     <Target className="size-5" />
                   </div>
@@ -464,7 +464,7 @@ export default function AboutPage() {
 
               {/* Card 2: Mission */}
               <Reveal from="right" delay={0.18}>
-                <div className="group relative flex items-start gap-4 rounded-2xl border border-cyan-500/30 bg-[#07192f]/60 p-5 sm:p-6 backdrop-blur-sm transition-all duration-300 hover:border-cyan-400 hover:bg-[#07192f]/80 hover:-translate-y-0.5">
+                <div className="group relative flex items-start gap-4 border border-cyan-500/30 bg-[#07192f]/60 p-5 sm:p-6 backdrop-blur-sm transition-all duration-300 hover:border-cyan-400 hover:bg-[#07192f]/80 hover:-translate-y-0.5">
                   <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-cyan-950/90 border border-cyan-400/40 text-[#00d2c4] transition-transform duration-300 group-hover:scale-105 group-hover:border-cyan-300">
                     <Compass className="size-5" />
                   </div>
@@ -508,7 +508,7 @@ export default function AboutPage() {
                 <StaggerItem
                   key={item.title}
                   from="up"
-                  className="group flex flex-col justify-between rounded-3xl border border-slate-300 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4] hover:-translate-y-1"
+                  className="group flex flex-col justify-between border border-slate-400 bg-white p-7 transition-all duration-300 hover:border-[#00d2c4] hover:-translate-y-1"
                 >
                   <div>
                     <div className="flex size-12 items-center justify-center rounded-2xl bg-teal-50 text-[#008c83] mb-5 group-hover:bg-[#00d2c4] group-hover:text-[#01141b] transition-colors">
@@ -522,7 +522,7 @@ export default function AboutPage() {
                     </p>
                   </div>
 
-                  <div className="rounded-xl bg-teal-50/60 border border-teal-100/80 p-3.5 mt-auto">
+                  <div className="bg-teal-50/60 border border-teal-300 p-3.5 mt-auto">
                     <span className="block text-2xs font-bold uppercase tracking-wider text-[#008c83] mb-0.5">
                       What this means for you
                     </span>
@@ -559,7 +559,7 @@ export default function AboutPage() {
             {ENGINEERING_PRACTICES.map((item) => (
               <div
                 key={item.title}
-                className="flex flex-col rounded-2xl border border-slate-300 bg-white p-6"
+                className="flex flex-col border border-slate-400 bg-white p-6"
               >
                 <div className="flex items-center gap-2 mb-2">
                   <CheckCircle2 className="size-4 text-[#008c83] shrink-0" />
@@ -573,7 +573,7 @@ export default function AboutPage() {
           </div>
 
           {/* Bottom visual checkpoint sequence strip matching reference design */}
-          <div className="rounded-3xl border border-teal-200/90 bg-linear-to-br from-white via-white to-teal-50/25 p-5 sm:p-7 lg:p-8">
+          <div className="border border-teal-300 bg-linear-to-br from-white via-white to-teal-50/25 p-5 sm:p-7 lg:p-8">
             {/* Header: Shield Icon | QUALITY CHECKPOINT SEQUENCE */}
             <div className="flex items-center gap-3 mb-8 sm:mb-10">
               <div className="flex size-8 items-center justify-center rounded-lg bg-teal-50 text-[#008c83] border border-teal-200/70">
@@ -799,7 +799,7 @@ export default function AboutPage() {
             {LEADERSHIP_TEAM.map((leader, index) => (
               <div
                 key={`${leader.name}-${index}`}
-                className="group relative flex flex-col justify-between rounded-3xl border border-slate-300 bg-white p-6 sm:p-7 transition-all duration-300 hover:border-teal-400 hover:-translate-y-1.5"
+                className="group relative flex flex-col justify-between border border-slate-400 bg-white p-6 sm:p-7 transition-all duration-300 hover:border-teal-500 hover:-translate-y-1.5"
               >
                 <div>
                   {/* Top Row: Avatar with Organic Decorative Backdrop + Name & Role */}
