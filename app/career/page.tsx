@@ -21,6 +21,7 @@ import { Container, Eyebrow, Section, SectionHeading } from "@/app/shared/ui/Lay
 import { StatsBand } from "@/app/shared/sections/StatsBand";
 import { JobBoard } from "./JobBoard";
 import { HiringProcessSection } from "@/app/shared/sections/HiringProcessSection";
+import { CONTACT_DETAILS } from "@/app/core/data/navigation";
 
 export const metadata: Metadata = {
   title: "Careers",
@@ -101,7 +102,7 @@ export default function CareerPage() {
                 See open roles
               </Button>
               <Button
-                href="mailto:info@techmars.com?subject=Speculative application"
+                href={`${CONTACT_DETAILS.emailHref}?subject=Speculative application`}
                 size="lg"
                 variant="outline"
                 withArrow
@@ -175,7 +176,7 @@ export default function CareerPage() {
         description="We keep speculative applications on file and genuinely go back to them when something opens up."
         primary={{
           label: "Email your CV",
-          href: "mailto:info@techmars.com?subject=Speculative application",
+          href: `${CONTACT_DETAILS.emailHref}?subject=Speculative application`,
         }}
         secondary={{ label: "See open roles", href: "#openings" }}
       />

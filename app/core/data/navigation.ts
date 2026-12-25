@@ -176,12 +176,51 @@ export const NAV_GROUPS: NavGroup[] = [
   },
 ];
 
+export type ContactChannel = { label: string; href: string };
+
+export type Office = {
+  city: string;
+  country: string;
+  /** Full street address. Omitted for offices where only the city is published. */
+  address?: string;
+  /** Google Maps query string. Only the office shown on the contact map needs one. */
+  mapQuery?: string;
+  /** The office whose address and map represent the company by default. */
+  primary?: boolean;
+};
+
+/** Head office address — referenced directly so CONTACT_DETAILS.address stays a string. */
+const HQ_ADDRESS = "Osman Plaza, 1st Floor, Masab Tank, Hyderabad 500028";
+
+export const CONTACT_PHONES: ContactChannel[] = [
+  { label: "+91 9030622902", href: "tel:+919030622902" },
+  { label: "+91 8977867800", href: "tel:+918977867800" },
+];
+
+export const CONTACT_EMAILS: ContactChannel[] = [
+  { label: "info@techmarsservices.com", href: "mailto:info@techmarsservices.com" },
+  { label: "support@techmarsservices.com", href: "mailto:support@techmarsservices.com" },
+];
+
+export const OFFICES: Office[] = [
+  {
+    city: "Hyderabad",
+    country: "India",
+    address: HQ_ADDRESS,
+    mapQuery: "Osman Plaza, Masab Tank, Hyderabad 500028",
+    primary: true,
+  },
+  { city: "Mumbai", country: "India" },
+  { city: "Ajman", country: "UAE", address: "Ajman Free Zone" },
+  { city: "Delaware", country: "USA" },
+];
+
+/** Single-slot contact details for the header, footer and structured data. */
 export const CONTACT_DETAILS = {
-  phone: "+91 9763804442",
-  phoneHref: "tel:+919763804442",
-  email: "info@techmars.com",
-  emailHref: "mailto:info@techmars.com",
-  address:
-    "Office No. 903, Kamdhenu 23 West, TTC Industrial Area, MIDC, Pawne, Navi Mumbai 400705",
+  phone: CONTACT_PHONES[0].label,
+  phoneHref: CONTACT_PHONES[0].href,
+  email: CONTACT_EMAILS[0].label,
+  emailHref: CONTACT_EMAILS[0].href,
+  address: HQ_ADDRESS,
   hours: "Mon–Fri, 10:30 AM – 7:30 PM IST",
 } as const;

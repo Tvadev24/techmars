@@ -18,6 +18,7 @@ import { ServiceHeroImage } from "@/app/shared/ui/ServiceHeroImage";
 import { ProductRoiMetrics } from "@/app/products/components/ProductRoiMetrics";
 import { ProductStandardsIntegrations } from "@/app/products/components/ProductStandardsIntegrations";
 import { ProductResultBanner } from "@/app/products/components/ProductResultBanner";
+import { CONTACT_DETAILS } from "@/app/core/data/navigation";
 
 /* ── AI Chat Simulator Prompts & Responses ───────────────────────────────── */
 const CHAT_PROMPTS = [
@@ -781,7 +782,7 @@ export default function TechmarsFreightPage() {
         title="Ready to Build an Intelligent Logistics Enterprise?"
         description="Schedule a private custom demo showing the platform operating on your actual sample cargo documents."
         primary={{ label: "Schedule Your Custom Demo", href: "/contact" }}
-        secondary={{ label: "Call +91 9763804442", href: "tel:+919763804442" }}
+        secondary={{ label: `Call ${CONTACT_DETAILS.phone}`, href: CONTACT_DETAILS.phoneHref }}
       />
     </>
   );

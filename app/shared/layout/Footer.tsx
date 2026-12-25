@@ -1,9 +1,12 @@
 import Link from "next/link";
-import { ArrowUpRight, Clock, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Clock, Globe2, Mail, MapPin, Phone } from "lucide-react";
 import {
   COMPANY_LINKS,
   CONTACT_DETAILS,
+  CONTACT_EMAILS,
+  CONTACT_PHONES,
   INDUSTRY_LINKS,
+  OFFICES,
   PRODUCT_LINKS,
   SERVICE_LINKS,
   TECHNOLOGY_LINKS,
@@ -82,21 +85,43 @@ export function Footer() {
             </p>
 
             <dl className="flex flex-col gap-3.5 text-sm mt-1">
-              <ContactRow Icon={MapPin} label="Navi Mumbai, India">
+              <ContactRow Icon={MapPin} label="Hyderabad, India">
                 {CONTACT_DETAILS.address}
+              </ContactRow>
+
+              <ContactRow Icon={Globe2} label="Also in">
+                {OFFICES.filter((office) => !office.primary)
+                  .map((office) => `${office.city}, ${office.country}`)
+                  .join("  ·  ")}
               </ContactRow>
 
               {/* Inline Phone and Email for optimal space efficiency */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                 <ContactRow Icon={Phone} label="Phone">
-                  <a href={CONTACT_DETAILS.phoneHref} className="hover:text-sky-300 transition-colors">
-                    {CONTACT_DETAILS.phone}
-                  </a>
+                  <span className="flex flex-col gap-0.5">
+                    {CONTACT_PHONES.map((phone) => (
+                      <a
+                        key={phone.href}
+                        href={phone.href}
+                        className="hover:text-sky-300 transition-colors"
+                      >
+                        {phone.label}
+                      </a>
+                    ))}
+                  </span>
                 </ContactRow>
                 <ContactRow Icon={Mail} label="Email">
-                  <a href={CONTACT_DETAILS.emailHref} className="hover:text-sky-300 transition-colors">
-                    {CONTACT_DETAILS.email}
-                  </a>
+                  <span className="flex flex-col gap-0.5">
+                    {CONTACT_EMAILS.map((email) => (
+                      <a
+                        key={email.href}
+                        href={email.href}
+                        className="hover:text-sky-300 transition-colors"
+                      >
+                        {email.label}
+                      </a>
+                    ))}
+                  </span>
                 </ContactRow>
               </div>
 

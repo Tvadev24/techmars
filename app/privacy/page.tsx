@@ -17,6 +17,7 @@ import { Container, Eyebrow, Section } from "@/app/shared/ui/Layout";
 import { Reveal } from "@/app/shared/motion/Reveal";
 import { Breadcrumb } from "@/app/shared/ui/Breadcrumb";
 import { CallToAction } from "@/app/shared/sections/CallToAction";
+import { CONTACT_DETAILS } from "@/app/core/data/navigation";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | Techmars IT Solutions",
@@ -315,9 +316,9 @@ export default function PrivacyPolicyPage() {
                   </p>
                   <div className="space-y-2 text-xs font-medium text-ink-800">
                     <div><strong>Attention:</strong> Data Protection &amp; Compliance Office</div>
-                    <div><strong>Email:</strong> <a href="mailto:info@techmars.com" className="text-brand-600 underline">info@techmars.com</a></div>
-                    <div><strong>Telephone:</strong> +91 9763804442</div>
-                    <div><strong>Address:</strong> Office No. 903, Kamdhenu 23 West, TTC Industrial Area, MIDC, Pawne, Navi Mumbai 400705, India.</div>
+                    <div><strong>Email:</strong> <a href={CONTACT_DETAILS.emailHref} className="text-brand-600 underline">{CONTACT_DETAILS.email}</a></div>
+                    <div><strong>Telephone:</strong> {CONTACT_DETAILS.phone}</div>
+                    <div><strong>Address:</strong> {CONTACT_DETAILS.address}, India.</div>
                   </div>
                 </div>
               </div>

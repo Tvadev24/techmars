@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Building2, Clock, Mail, MapPin, Phone } from "lucide-react";
 
-import { CONTACT_DETAILS } from "@/app/core/data/navigation";
+import { CONTACT_DETAILS, CONTACT_EMAILS, CONTACT_PHONES, OFFICES } from "@/app/core/data/navigation";
 import { Grain, GridField } from "@/app/shared/backdrop/Backdrops";
 import { Reveal, Stagger, StaggerItem } from "@/app/shared/motion/Reveal";
 import { Breadcrumb } from "@/app/shared/ui/Breadcrumb";
@@ -14,11 +14,24 @@ export const metadata: Metadata = {
 };
 
 const CHANNELS = [
-  { Icon: Mail, label: "Email", value: CONTACT_DETAILS.email, href: CONTACT_DETAILS.emailHref },
-  { Icon: Phone, label: "Phone", value: CONTACT_DETAILS.phone, href: CONTACT_DETAILS.phoneHref },
-  { Icon: Clock, label: "Hours", value: CONTACT_DETAILS.hours },
-  { Icon: MapPin, label: "Studio", value: CONTACT_DETAILS.address },
+  ...CONTACT_EMAILS.map((channel, i) => ({
+    Icon: Mail,
+    label: i === 0 ? "Email" : "Support",
+    value: channel.label,
+    href: channel.href,
+  })),
+  ...CONTACT_PHONES.map((channel, i) => ({
+    Icon: Phone,
+    label: i === 0 ? "Phone" : "Alternate",
+    value: channel.label,
+    href: channel.href,
+  })),
+  { Icon: Clock, label: "Hours", value: CONTACT_DETAILS.hours, href: undefined },
+  { Icon: MapPin, label: "Head office", value: CONTACT_DETAILS.address, href: undefined },
 ];
+
+/** The office the embedded map points at. */
+const MAP_OFFICE = OFFICES.find((office) => office.primary) ?? OFFICES[0];
 
 const PROMISES = [
   "A reply from an engineer, not a sales inbox",
@@ -153,36 +166,60 @@ export default function ContactPage() {
           <Stagger className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-center lg:gap-20">
             <StaggerItem from="up" className="flex flex-col gap-5">
               <Eyebrow>Where we are</Eyebrow>
-              <h2 className="text-display-md sm:text-display-lg font-extrabold">One studio, one time zone.</h2>
+              <h2 className="text-display-md sm:text-display-lg font-extrabold">
+                Four offices, one delivery team.
+              </h2>
               <p className="max-w-md text-lead text-ink-600">
-                Our whole team sits in Navi Mumbai. No offshore hand-off at 6pm, no work waking up
-                in a different country overnight.
+                Engineering runs out of India, with client teams in the UAE and the US. Wherever
+                the conversation starts, the people building your system are the ones you talk to.
               </p>
+              <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                {CONTACT_PHONES.map((phone) => (
+                  <a
+                    key={phone.href}
+                    href={phone.href}
+                    className="link-underline font-semibold text-brand-500"
+                  >
+                    {phone.label}
+                  </a>
+                ))}
+                {CONTACT_EMAILS.map((email) => (
+                  <a
+                    key={email.href}
+                    href={email.href}
+                    className="link-underline font-semibold text-brand-500"
+                  >
+                    {email.label}
+                  </a>
+                ))}
+              </div>
             </StaggerItem>
 
             <StaggerItem from="up">
-              <div className="flex flex-col gap-5 rounded-2xl border border-hairline bg-white p-8">
-                <span className="inline-flex size-11 items-center justify-center rounded-xl bg-brand-50 text-brand-500">
-                  <Building2 aria-hidden className="size-5" strokeWidth={1.6} />
-                </span>
-                <div className="flex flex-col gap-1.5">
-                  <h3 className="text-base sm:text-lg font-bold text-ink-900">Navi Mumbai, India</h3>
-                  <p className="text-sm leading-relaxed text-ink-600">{CONTACT_DETAILS.address}</p>
-                </div>
-                <div className="flex flex-wrap gap-x-6 gap-y-2 border-t border-hairline pt-5 text-sm">
-                  <a
-                    href={CONTACT_DETAILS.phoneHref}
-                    className="link-underline font-semibold text-brand-500"
+              <div className="grid gap-4 sm:grid-cols-2">
+                {OFFICES.map((office) => (
+                  <div
+                    key={`${office.city}-${office.country}`}
+                    className="flex flex-col gap-4 border border-hairline bg-white p-6"
                   >
-                    {CONTACT_DETAILS.phone}
-                  </a>
-                  <a
-                    href={CONTACT_DETAILS.emailHref}
-                    className="link-underline font-semibold text-brand-500"
-                  >
-                    {CONTACT_DETAILS.email}
-                  </a>
-                </div>
+                    <span className="inline-flex size-10 items-center justify-center bg-brand-50 text-brand-500">
+                      <Building2 aria-hidden className="size-5" strokeWidth={1.6} />
+                    </span>
+                    <div className="flex flex-col gap-1.5">
+                      <h3 className="text-base font-bold text-ink-900">
+                        {office.city}, {office.country}
+                      </h3>
+                      {office.address ? (
+                        <p className="text-sm leading-relaxed text-ink-600">{office.address}</p>
+                      ) : null}
+                      {office.primary ? (
+                        <span className="mt-1 w-fit bg-brand-50 px-2 py-0.5 text-2xs font-bold uppercase tracking-wider text-brand-600">
+                          Head office
+                        </span>
+                      ) : null}
+                    </div>
+                  </div>
+                ))}
               </div>
             </StaggerItem>
           </Stagger>
@@ -190,8 +227,10 @@ export default function ContactPage() {
           {/* Interactive Embedded Google Map Container */}
           <div className="mt-12 relative h-[360px] sm:h-[440px] border border-slate-400 bg-white p-2 overflow-hidden">
             <iframe
-              title="Techmars Navi Mumbai Studio Map"
-              src="https://maps.google.com/maps?q=Kamdhenu%2023%20West%2C%20TTC%20Industrial%20Area%2C%20MIDC%2C%20Pawne%2C%20Navi%20Mumbai%20400705&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              title={`Techmars ${MAP_OFFICE.city} Office Map`}
+              src={`https://maps.google.com/maps?q=${encodeURIComponent(
+                MAP_OFFICE.mapQuery ?? `${MAP_OFFICE.city}, ${MAP_OFFICE.country}`,
+              )}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
               className="w-full h-full border-0"
               loading="lazy"
               allowFullScreen
@@ -202,7 +241,9 @@ export default function ContactPage() {
               <span className="relative flex size-2.5">
                 <span className="relative inline-flex rounded-full size-2.5 bg-teal-600" />
               </span>
-              <span>Kamdhenu 23 West, Navi Mumbai</span>
+              <span>
+                {MAP_OFFICE.city}, {MAP_OFFICE.country}
+              </span>
             </div>
           </div>
         </Container>

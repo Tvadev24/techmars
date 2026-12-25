@@ -21,6 +21,7 @@ import { ServiceHeroImage } from "@/app/shared/ui/ServiceHeroImage";
 import { ProductRoiMetrics } from "@/app/products/components/ProductRoiMetrics";
 import { ProductStandardsIntegrations } from "@/app/products/components/ProductStandardsIntegrations";
 import { ProductResultBanner } from "@/app/products/components/ProductResultBanner";
+import { CONTACT_DETAILS } from "@/app/core/data/navigation";
 
 /* ── WMS AI Chat Simulator Prompts & Responses ───────────────────────────── */
 const WMS_CHAT_PROMPTS = [
@@ -704,7 +705,7 @@ export default function NextOrbitWmsPage() {
         title="Transform Your Warehouse into a High-Yield Revenue Asset."
         description="Book a personalized walkthrough with our supply chain architects to see how Techmars WMS optimizes space, staff, and system utilization."
         primary={{ label: "Schedule Enterprise Demo", href: "/contact" }}
-        secondary={{ label: "Call +91 9763804442", href: "tel:+919763804442" }}
+        secondary={{ label: `Call ${CONTACT_DETAILS.phone}`, href: CONTACT_DETAILS.phoneHref }}
       />
     </>
   );

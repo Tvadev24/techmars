@@ -7,6 +7,7 @@ import { cn } from "@/app/core/lib/cn";
 import { EASE } from "@/app/core/motion/tokens";
 import { DEPARTMENTS, JOBS } from "@/app/core/data/careers";
 import { Button } from "@/app/shared/ui/Button";
+import { CONTACT_DETAILS } from "@/app/core/data/navigation";
 
 /**
  * Filterable openings list.
@@ -139,7 +140,7 @@ export function JobBoard() {
                           {job.summary}
                         </p>
                         <Button
-                          href={`mailto:info@techmars.com?subject=Application: ${encodeURIComponent(job.title)}`}
+                          href={`${CONTACT_DETAILS.emailHref}?subject=Application: ${encodeURIComponent(job.title)}`}
                           variant="primary"
                           withArrow
                           className="shrink-0"

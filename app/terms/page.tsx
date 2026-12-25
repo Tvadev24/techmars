@@ -18,6 +18,7 @@ import { Container, Eyebrow, Section } from "@/app/shared/ui/Layout";
 import { Reveal } from "@/app/shared/motion/Reveal";
 import { Breadcrumb } from "@/app/shared/ui/Breadcrumb";
 import { CallToAction } from "@/app/shared/sections/CallToAction";
+import { CONTACT_DETAILS } from "@/app/core/data/navigation";
 
 export const metadata: Metadata = {
   title: "Terms of Service | Techmars IT Solutions",
@@ -312,8 +313,8 @@ export default function TermsOfServicePage() {
                   </p>
                   <div className="space-y-2 text-xs font-medium text-ink-800">
                     <div><strong>Legal Entity:</strong> Techmars IT Solutions Pvt. Ltd.</div>
-                    <div><strong>Corporate Counsel:</strong> <a href="mailto:info@techmars.com" className="text-brand-600 underline">info@techmars.com</a></div>
-                    <div><strong>Headquarters:</strong> Office No. 903, Kamdhenu 23 West, TTC Industrial Area, MIDC, Pawne, Navi Mumbai 400705, India.</div>
+                    <div><strong>Corporate Counsel:</strong> <a href={CONTACT_DETAILS.emailHref} className="text-brand-600 underline">{CONTACT_DETAILS.email}</a></div>
+                    <div><strong>Headquarters:</strong> {CONTACT_DETAILS.address}, India.</div>
                   </div>
                 </div>
               </div>
