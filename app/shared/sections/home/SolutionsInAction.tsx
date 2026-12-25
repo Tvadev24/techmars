@@ -142,7 +142,7 @@ export function SolutionsInAction() {
         {/* Tabbed / Segmented Navigation Bar */}
         <div className="mb-6 sm:mb-8">
           <div
-            data-lenis-prevent="true"
+            data-lenis-prevent-touch="true"
             className="flex items-center gap-2 sm:gap-3 overflow-x-auto overscroll-x-contain touch-pan-x pb-2 scrollbar-none"
             style={{ WebkitOverflowScrolling: "touch" }}
           >

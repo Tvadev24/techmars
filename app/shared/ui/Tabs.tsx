@@ -45,7 +45,7 @@ export function Tabs({
       <div
         role="tablist"
         aria-orientation="horizontal"
-        data-lenis-prevent="true"
+        data-lenis-prevent-touch="true"
         onKeyDown={onKeyDown}
         className={cn(
           "scrollbar-none flex gap-1.5 overflow-x-auto overscroll-x-contain touch-pan-x rounded-full p-1.5 scroll-smooth",

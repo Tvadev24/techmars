@@ -41,7 +41,7 @@ export function Hero() {
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, ease: EASE.outExpo, delay: 0.38 }}
-                className="max-w-md text-sm sm:text-base font-medium text-ink-400"
+                className="max-w-md text-sm sm:text-base font-medium text-slate-600"
               >
                 {HERO.kicker}
               </motion.p>
@@ -51,7 +51,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, ease: EASE.outExpo, delay: 0.45 }}
-              className="max-w-xl text-lead text-ink-600"
+              className="max-w-xl text-lead text-slate-600"
             >
               {HERO.lead}
             </motion.p>

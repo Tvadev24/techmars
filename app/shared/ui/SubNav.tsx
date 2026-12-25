@@ -122,7 +122,6 @@ export function SubNav({ links, label }: { links: NavLink[]; label: string }) {
   return (
     <nav
       aria-label={label}
-      data-lenis-prevent="true"
       style={{
         top: `${headerHeight}px`,
         marginTop: `${headerHeight}px`,
@@ -148,7 +147,7 @@ export function SubNav({ links, label }: { links: NavLink[]; label: string }) {
           {/* Scrollable Tabs List */}
           <ul
             ref={listRef}
-            data-lenis-prevent="true"
+            data-lenis-prevent-touch="true"
             onMouseDown={onMouseDown}
             onMouseMove={onMouseMove}
             onMouseUp={stopDragging}

@@ -71,14 +71,9 @@ export function Footer() {
               <Logo height={42} light />
             </Link>
 
-            <div className="flex flex-col gap-1.5">
-              <span className="text-base font-bold text-white tracking-wide">
-                Techmars IT Solutions Pvt. Ltd.
-              </span>
-              <span className="text-xs font-mono tracking-widest text-sky-400 font-bold uppercase">
-                Keep It Simple.
-              </span>
-            </div>
+            <span className="text-base font-bold text-white tracking-wide">
+              Techmars IT Solutions Pvt. Ltd.
+            </span>
 
             <p className="max-w-md text-xs sm:text-sm leading-relaxed text-slate-300 font-normal">
               Enterprise Applications · Digital Platforms · Mobile Solutions · Cloud & DevOps · AI & Automation · Technology Partnerships

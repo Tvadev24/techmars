@@ -530,7 +530,7 @@ export default function CourierExpressPage() {
 
                 {/* Capabilities Tabbed Navigation Bar */}
                 <div
-                  data-lenis-prevent="true"
+                  data-lenis-prevent-touch="true"
                   className="flex items-center md:justify-center gap-2 overflow-x-auto overscroll-x-contain touch-pan-x scrollbar-none pb-2 mb-8 md:mb-10 px-1"
                   style={{ WebkitOverflowScrolling: "touch" }}
                 >

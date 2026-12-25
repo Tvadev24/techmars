@@ -597,7 +597,7 @@ export default function TechmarsFreightPage() {
 
           {/* Role Tabs Pill Bar */}
           <div
-            data-lenis-prevent="true"
+            data-lenis-prevent-touch="true"
             className="flex items-center md:justify-center gap-2 overflow-x-auto overscroll-x-contain touch-pan-x scrollbar-none pb-1.5 mb-4 sm:mb-5 px-1"
             style={{ WebkitOverflowScrolling: "touch" }}
           >

@@ -24,8 +24,10 @@ export function Logo({
       style={{ height: light ? height + 16 : height }}
     >
       <img
-        src={light ? "/logo.jpeg" : "/api/logo"}
+        src="/techmars-logo.png"
         alt="Techmars"
+        width={917}
+        height={192}
         loading={priority ? "eager" : "lazy"}
         decoding="async"
         className="h-full w-auto object-contain"
