@@ -24,7 +24,7 @@ export function Logo({
       style={{ height: light ? height + 16 : height }}
     >
       <img
-        src="/techmars-logo.png"
+        src="/techmars-logo.png?v=2"
         alt="Techmars"
         width={917}
         height={192}
