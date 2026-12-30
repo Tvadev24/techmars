@@ -512,4 +512,65 @@ export const SERVICES_DATA: Record<string, ServicePage> = {
     metaDescription:
       "Techmars provides enterprise cyber security, penetration testing (VAPT), zero-trust cloud hardening, and ISO 27001 / SOC 2 compliance engineering.",
   },
+
+  sap: {
+    slug: "sap",
+    category: "Services",
+    title: "SAP Solutions",
+    tagline: "Enterprise SAP Implementation & Integration",
+    description:
+      "We help manufacturing and service enterprises modernize, integrate, and extend SAP landscapes without disrupting live operations. From S/4HANA migrations and custom SAP Fiori apps to bi-directional API bridges with WMS, CRM, and finance platforms, we turn SAP into a connected operational core.",
+    heroStats: [
+      { value: "99.9%", label: "Sync Reliability" },
+      { value: "40%", label: "Faster Month-End Close" },
+      { value: "50+", label: "Enterprise Integrations" },
+      { value: "Zero", label: "Unplanned Downtime" },
+    ],
+    features: [
+      {
+        title: "SAP S/4HANA Implementation & Migration",
+        description:
+          "Structured greenfield and brownfield migrations from legacy ECC to S/4HANA with clean data governance and zero operational disruption.",
+      },
+      {
+        title: "SAP Integration & API Bridges",
+        description:
+          "Real-time bi-directional OData, RFC, and REST connectors linking SAP with WMS, freight platforms, e-commerce, and banking systems.",
+      },
+      {
+        title: "Custom SAP Fiori & UI5 Apps",
+        description:
+          "Role-based mobile and web interfaces built on SAP Fiori so plant operators, warehouse teams, and executives adopt workflows naturally.",
+      },
+      {
+        title: "SAP BTP & Cloud Extensions",
+        description:
+          "Keep your core clean by building custom business logic, approval workflows, and analytics extensions on SAP Business Technology Platform.",
+      },
+      {
+        title: "SAP Finance, Supply Chain & MM/SD",
+        description:
+          "End-to-end configuration and optimization across FI/CO, MM, SD, PP, and EWM modules tailored to your manufacturing and logistics processes.",
+      },
+      {
+        title: "Managed SAP Support & AMS",
+        description:
+          "Proactive monitoring, performance tuning, security patching, and functional/ABAP enhancements with guaranteed SLA response.",
+      },
+    ],
+    process: [
+      { step: "01", title: "Landscape & Process Audit", description: "Assess your existing SAP ECC/S/4HANA setup, custom Z-code, and connected third-party systems." },
+      { step: "02", title: "Solution Architecture", description: "Design clean-core integration blueprints, data mapping, and module configuration specs." },
+      { step: "03", title: "Build & API Engineering", description: "Configure SAP modules, develop Fiori apps, and build resilient OData/REST integration pipelines." },
+      { step: "04", title: "UAT & Reconciliation", description: "Validate financial postings, inventory syncs, and end-to-end order-to-cash cycles with your team." },
+      { step: "05", title: "Zero-Downtime Cutover", description: "Execute staged production cutover with real-time telemetry and rollback safeguards." },
+      { step: "06", title: "AMS & Continuous Optimization", description: "Ongoing functional support, ABAP enhancements, and performance tuning as your business scales." },
+    ],
+    techStack: ["SAP S/4HANA", "SAP BTP", "SAP Fiori", "SAP UI5", "ABAP", "OData", "SAP EWM", "SAP PI/PO"],
+    ctaText: "Discuss Your SAP Roadmap",
+    heroImage: "/assets/hero_slider_sap.jpg",
+    metaTitle: "SAP Implementation & Integration Services | Techmars",
+    metaDescription:
+      "Techmars delivers SAP S/4HANA implementation, custom Fiori apps, BTP extensions, and bi-directional ERP integrations for manufacturing and enterprise teams.",
+  },
 };

@@ -98,6 +98,12 @@ export const SERVICE_LINKS: NavLink[] = [
     description: "Zero-trust defense, VAPT audits, and compliance.",
     icon: "shield-check",
   },
+  {
+    label: "SAP Solutions",
+    href: "/services/sap",
+    description: "S/4HANA implementation, integration, and custom Fiori apps.",
+    icon: "database",
+  },
 ];
 
 export const TECHNOLOGY_LINKS: NavLink[] = [
@@ -181,8 +187,12 @@ export type ContactChannel = { label: string; href: string };
 export type Office = {
   city: string;
   country: string;
+  /** Optional legal entity name for the office. */
+  entity?: string;
   /** Full street address. Omitted for offices where only the city is published. */
   address?: string;
+  /** Optional office-specific phone number. */
+  phone?: ContactChannel;
   /** Google Maps query string. Only the office shown on the contact map needs one. */
   mapQuery?: string;
   /** The office whose address and map represent the company by default. */
@@ -195,11 +205,13 @@ const HQ_ADDRESS = "Osman Plaza, 1st Floor, Masab Tank, Hyderabad 500028";
 export const CONTACT_PHONES: ContactChannel[] = [
   { label: "+91 9030622902", href: "tel:+919030622902" },
   { label: "+91 8977867800", href: "tel:+918977867800" },
+  { label: "+971 55 637 8646", href: "tel:+971556378646" },
 ];
 
 export const CONTACT_EMAILS: ContactChannel[] = [
   { label: "info@techmarsservices.com", href: "mailto:info@techmarsservices.com" },
   { label: "support@techmarsservices.com", href: "mailto:support@techmarsservices.com" },
+  { label: "mumbai@techmarsservices.com", href: "mailto:mumbai@techmarsservices.com" },
 ];
 
 export const OFFICES: Office[] = [
@@ -210,8 +222,19 @@ export const OFFICES: Office[] = [
     mapQuery: "Osman Plaza, Masab Tank, Hyderabad 500028",
     primary: true,
   },
-  { city: "Mumbai", country: "India" },
-  { city: "Ajman", country: "UAE", address: "Ajman Free Zone" },
+  {
+    city: "Mumbai",
+    country: "India",
+    address: "P/205, Gokul Garden, Thakur Complex, Kandivali (E), Mumbai 400101",
+    mapQuery: "Gokul Garden, Thakur Complex, Kandivali East, Mumbai 400101",
+  },
+  {
+    city: "Ajman",
+    country: "UAE",
+    entity: "Techmars Services LLC",
+    address: "Ajman Free Zone",
+    phone: { label: "+971 55 637 8646", href: "tel:+971556378646" },
+  },
   { city: "Delaware", country: "USA" },
 ];
 

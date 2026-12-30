@@ -72,7 +72,7 @@ export function Footer() {
             </Link>
 
             <span className="text-base font-bold text-white tracking-wide">
-              Techmars IT Solutions Pvt. Ltd.
+              Techmars Services Pvt. Ltd.
             </span>
 
             <p className="max-w-md text-xs sm:text-sm leading-relaxed text-slate-300 font-normal">
@@ -157,7 +157,7 @@ export function Footer() {
         {/* Subfooter with extra right-padding to guarantee Twitter/X is never obscured by floating action buttons */}
         <div className="mt-10 flex flex-col gap-4 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between sm:pr-24 lg:pr-28">
           <p className="text-xs text-slate-400 font-medium">
-            © 2026 Techmars IT Solutions Pvt. Ltd. All rights reserved.
+            © 2026 Techmars Services Pvt. Ltd. All rights reserved.
           </p>
 
           <div className="flex items-center gap-6">

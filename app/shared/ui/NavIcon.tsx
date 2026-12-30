@@ -5,6 +5,7 @@ import {
   Building2,
   Clapperboard,
   Compass,
+  Database,
   Factory,
   FileText,
   Globe,
@@ -65,6 +66,7 @@ const ICONS: Record<string, LucideIcon> = {
   "file-text": FileText,
   phone: Phone,
   building: Building2,
+  database: Database,
 };
 
 export function NavIcon({ name, className }: { name?: string; className?: string }) {

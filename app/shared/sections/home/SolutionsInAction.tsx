@@ -13,6 +13,8 @@ import {
   ChevronLeft,
   ChevronRight,
   ShieldCheck,
+  TrendingUp,
+  Database,
   Check
 } from "lucide-react";
 import { Container, Eyebrow, Section } from "@/app/shared/ui/Layout";
@@ -87,6 +89,45 @@ const SOLUTIONS_DATA: SolutionProduct[] = [
     image: "/assets/finance_real_banner.jpg",
     imageAlt: "Techmars Sales & Finance Corporate Financial Operations Suite",
   },
+  {
+    id: "cyber-security",
+    tabLabel: "Cyber Security",
+    icon: ShieldCheck,
+    title: "Cyber Security & Zero-Trust Defense",
+    subtitle: "Enterprise Application, Cloud & Compliance Hardening",
+    context: "Growing attack surfaces across cloud workloads, APIs, and distributed enterprise teams.",
+    solution: "Manual penetration testing (VAPT), 24/7 SIEM threat telemetry, and zero-trust IAM guardrails.",
+    result: "Achieved continuous threat visibility and audit-ready compliance for ISO 27001, SOC 2, and DPDP.",
+    href: "/services/cyber-security",
+    image: "/assets/service-hero-cyber-security.jpg",
+    imageAlt: "Techmars Enterprise Cyber Security & Zero-Trust Defense",
+  },
+  {
+    id: "digital-marketing",
+    tabLabel: "Digital Marketing",
+    icon: TrendingUp,
+    title: "Digital Marketing & Growth",
+    subtitle: "Data-Led B2B Pipeline, SEO & Performance Acquisition",
+    context: "High customer acquisition costs and disconnected attribution across organic and paid channels.",
+    solution: "Technical SEO, targeted B2B demand generation, CRO experiments, and server-side analytics.",
+    result: "Delivered measurable pipeline lift with transparent multi-touch ROAS and conversion tracking.",
+    href: "/services/digital-marketing",
+    image: "/assets/service-hero-digital-marketing.jpg",
+    imageAlt: "Techmars Digital Marketing & B2B Growth Analytics",
+  },
+  {
+    id: "sap",
+    tabLabel: "SAP Solutions",
+    icon: Database,
+    title: "SAP Enterprise Solutions",
+    subtitle: "SAP Implementation, Integration & Custom Extensions",
+    context: "Disconnected legacy workflows struggling to sync finance, warehouse, and supply chain data.",
+    solution: "End-to-end SAP S/4HANA consulting, bi-directional API bridges, and custom operational dashboards.",
+    result: "Unified real-time enterprise visibility across finance, inventory, and procurement without disruption.",
+    href: "/services/sap",
+    image: "/assets/hero_slider_sap.jpg",
+    imageAlt: "Techmars SAP ERP & Business Intelligence Integration",
+  },
 ];
 
 /**
@@ -123,7 +164,7 @@ export function SolutionsInAction() {
               Proven Capability in Mission-Critical Environments
             </h2>
             <p className="text-slate-300 text-lead font-normal leading-relaxed">
-              Four specialized platforms. One integrated ecosystem.
+              Specialized enterprise platforms &amp; services. One integrated ecosystem.
             </p>
           </Reveal>
 

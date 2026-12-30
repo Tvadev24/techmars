@@ -31,6 +31,10 @@ export const metadata: Metadata = {
   description:
     "Techmars builds custom ERP, CRM, and enterprise platforms for manufacturing and service businesses — integrated with your existing systems, not replacing them.",
   metadataBase: new URL("https://techmars.com"),
+  icons: {
+    icon: "/techmars-favicon.svg?v=2",
+    shortcut: "/techmars-favicon.svg?v=2",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

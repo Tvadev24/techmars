@@ -16,13 +16,13 @@ export const metadata: Metadata = {
 const CHANNELS = [
   ...CONTACT_EMAILS.map((channel, i) => ({
     Icon: Mail,
-    label: i === 0 ? "Email" : "Support",
+    label: i === 0 ? "Email" : i === 1 ? "Support" : "Mumbai Office",
     value: channel.label,
     href: channel.href,
   })),
   ...CONTACT_PHONES.map((channel, i) => ({
     Icon: Phone,
-    label: i === 0 ? "Phone" : "Alternate",
+    label: i === 0 ? "Phone" : i === 1 ? "Alternate" : "UAE",
     value: channel.label,
     href: channel.href,
   })),
@@ -31,7 +31,7 @@ const CHANNELS = [
 ];
 
 /** The office the embedded map points at. */
-const MAP_OFFICE = OFFICES.find((office) => office.primary) ?? OFFICES[0];
+const MAP_OFFICE = OFFICES.find((office) => office.city === "Mumbai") ?? OFFICES[0];
 
 const PROMISES = [
   "A reply from an engineer, not a sales inbox",
@@ -209,8 +209,19 @@ export default function ContactPage() {
                       <h3 className="text-base font-bold text-ink-900">
                         {office.city}, {office.country}
                       </h3>
+                      {office.entity ? (
+                        <p className="text-xs font-semibold text-ink-700">{office.entity}</p>
+                      ) : null}
                       {office.address ? (
                         <p className="text-sm leading-relaxed text-ink-600">{office.address}</p>
+                      ) : null}
+                      {office.phone ? (
+                        <a
+                          href={office.phone.href}
+                          className="link-underline w-fit text-sm font-semibold text-brand-500"
+                        >
+                          {office.phone.label}
+                        </a>
                       ) : null}
                       {office.primary ? (
                         <span className="mt-1 w-fit bg-brand-50 px-2 py-0.5 text-2xs font-bold uppercase tracking-wider text-brand-600">

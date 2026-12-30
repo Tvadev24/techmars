@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { ArrowLeft, ArrowRight, Smartphone, Globe, Sparkles, Palette, Layers, Cloud, TrendingUp, ShieldCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight, Smartphone, Globe, Sparkles, Palette, Layers, Cloud, TrendingUp, ShieldCheck, Database } from "lucide-react";
 import { cn } from "@/app/core/lib/cn";
 
 import { SERVICES_DATA } from "@/app/core/data/services";
@@ -30,6 +30,7 @@ const SERVICE_ACTION_ICONS: Record<string, React.ReactNode> = {
   devops: <Cloud className="size-4 text-brand-300" />,
   "digital-marketing": <TrendingUp className="size-4 text-brand-300" />,
   "cyber-security": <ShieldCheck className="size-4 text-brand-300" />,
+  sap: <Database className="size-4 text-brand-300" />,
 };
 
 export async function generateStaticParams() {
@@ -66,6 +67,7 @@ const GLOW_COLORS: Record<string, string> = {
   devops: "bg-[radial-gradient(circle,rgba(14,165,233,0.2)_0%,rgba(12,109,181,0.1)_50%,transparent_75%)]",
   "digital-marketing": "bg-[radial-gradient(circle,rgba(235,91,40,0.18)_0%,rgba(12,109,181,0.1)_50%,transparent_75%)]",
   "cyber-security": "bg-[radial-gradient(circle,rgba(12,109,181,0.24)_0%,rgba(7,20,43,0.12)_50%,transparent_75%)]",
+  sap: "bg-[radial-gradient(circle,rgba(12,109,181,0.22)_0%,rgba(14,165,233,0.12)_50%,transparent_75%)]",
 };
 
 const BADGE_TEXTS: Record<string, string> = {
@@ -77,6 +79,7 @@ const BADGE_TEXTS: Record<string, string> = {
   devops: "Automated CI/CD",
   "digital-marketing": "ROI-Led Growth",
   "cyber-security": "Zero-Trust Defense",
+  sap: "SAP S/4HANA & BTP",
 };
 
 function formatTwoColorTitle(text: string) {
