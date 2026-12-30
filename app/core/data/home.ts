@@ -6,7 +6,7 @@ export const HERO = {
   gradientFrom: 3,
   /** Small supporting line under the headline, above the lead. */
   kicker: "Enterprise technology for manufacturing & service teams.",
-  lead: "Techmars helps manufacturing and service businesses simplify complex operations through customized enterprise technology. From ERP and CRM to AI, cloud, and digital platforms, we build solutions that integrate seamlessly with your business, improve operational visibility, and support long-term growth.",
+  lead: "Techmars helps manufacturing and service businesses simplify complex operations through customized enterprise technology. From SAP, ERP, and CRM to AI, cloud, and digital platforms, we build solutions that integrate seamlessly with your business, improve operational visibility, and support long-term growth.",
   primaryCta: { label: "Book a Consultation", href: "/contact" },
   secondaryCta: { label: "Explore Our Solutions", href: "/services" },
 } as const;

@@ -8,6 +8,7 @@ const SLIDER_IMAGES = [
   "/assets/hero_slider_1.webp",
   "/assets/hero_slider_2.webp",
   "/assets/hero_slider_3.webp",
+  "/assets/hero_slider_sap.jpg",
 ];
 
 export function HeroVisual() {
