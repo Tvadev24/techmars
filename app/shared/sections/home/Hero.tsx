@@ -1,92 +1,112 @@
 "use client";
 
-import { motion } from "motion/react";
+import { useEffect, useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
 import { Calendar, Compass } from "lucide-react";
 import { EASE } from "@/app/core/motion/tokens";
-import { HERO } from "@/app/core/data/home";
-import { Aurora, Grain } from "@/app/shared/backdrop/Backdrops";
-import { Particles } from "@/app/shared/backdrop/Particles";
+import { HERO, HERO_SLIDES } from "@/app/core/data/home";
 import { Button } from "@/app/shared/ui/Button";
 import { Container } from "@/app/shared/ui/Layout";
-import { TextReveal } from "@/app/shared/motion/TextReveal";
 import { HeroVisual } from "./HeroVisual";
+
+function SplitHeadline({ text, gradientFrom }: { text: string; gradientFrom: number }) {
+  const words = text.split(" ");
+  const lead = words.slice(0, gradientFrom).join(" ");
+  const accent = words.slice(gradientFrom).join(" ");
+
+  return (
+    <h1 className="text-display-lg sm:text-display-xl text-slate-900 leading-[1.18] sm:leading-[1.12] pb-1 font-extrabold">
+      <span>{lead}</span>{" "}
+      {accent ? <span className="text-brand-500">{accent}</span> : null}
+    </h1>
+  );
+}
 
 /**
  * Homepage hero.
  *
- * Asymmetric two-column split — the type column is deliberately narrower than
- * the visual so the headline breaks into short, readable lines instead of
- * running the full width of the viewport.
+ * Asymmetric two-column split — synchronized slide state drives both the
+ * right-hand visual carousel and the left-hand copy with smooth transitions.
  */
 export function Hero() {
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
+
+  useEffect(() => {
+    if (paused) return;
+    const timer = setInterval(() => {
+      setCurrentIndex((prev) => (prev + 1) % HERO_SLIDES.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, [paused, currentIndex]);
+
+  const activeSlide = HERO_SLIDES[currentIndex] ?? HERO_SLIDES[0];
+
   return (
-    <section className="relative isolate overflow-hidden bg-slate-50/40 pt-24 pb-12 lg:pt-28 lg:pb-12">
-
-
+    <section
+      className="relative isolate overflow-hidden bg-slate-50/40 pt-24 pb-12 lg:pt-28 lg:pb-12"
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+    >
       <Container>
         <div className="grid items-center gap-16 sm:gap-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-20">
           {/* ── Type column ── */}
           <div className="flex flex-col items-start gap-4 sm:gap-7">
-            {/* Headline + kicker read as one block, so the column gap stays
-                between that block and the lead rather than inside it. */}
-            <div className="flex flex-col gap-3 sm:gap-4">
-              <TextReveal
-                as="h1"
-                text={HERO.headline}
-                gradientFrom={HERO.gradientFrom}
-                className="text-display-lg sm:text-display-xl text-slate-900 leading-[1.18] sm:leading-[1.12] pb-1"
-              />
-
-              <motion.p
-                initial={{ opacity: 0, y: 12 }}
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeSlide.id}
+                initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, ease: EASE.outExpo, delay: 0.38 }}
-                className="max-w-md text-sm sm:text-base font-medium text-slate-600"
+                exit={{ opacity: 0, y: -10 }}
+                transition={{ duration: 0.45, ease: EASE.outExpo }}
+                className="flex flex-col items-start gap-4 sm:gap-6"
               >
-                {HERO.kicker}
-              </motion.p>
-            </div>
+                <div className="flex flex-col gap-3 sm:gap-4">
+                  <SplitHeadline
+                    text={activeSlide.headline}
+                    gradientFrom={activeSlide.gradientFrom}
+                  />
 
-            <motion.p
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, ease: EASE.outExpo, delay: 0.45 }}
-              className="max-w-xl text-lead text-slate-600"
-            >
-              {HERO.lead}
-            </motion.p>
+                  <p className="max-w-md text-sm sm:text-base font-medium text-slate-600">
+                    {activeSlide.kicker}
+                  </p>
+                </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, ease: EASE.outExpo, delay: 0.58 }}
-              className="flex flex-wrap items-center gap-2.5 sm:gap-4"
-            >
-              <Button 
-                href={HERO.primaryCta.href} 
-                size="lg" 
+                <p className="max-w-xl text-lead text-slate-600">
+                  {activeSlide.lead}
+                </p>
+              </motion.div>
+            </AnimatePresence>
+
+            <div className="flex flex-wrap items-center gap-2.5 sm:gap-4">
+              <Button
+                href={HERO.primaryCta.href}
+                size="lg"
                 variant="primary"
                 icon={<Calendar className="size-4 text-brand-300" />}
                 magnetic
               >
                 {HERO.primaryCta.label}
               </Button>
-              <Button 
-                href={HERO.secondaryCta.href} 
+              <Button
+                href={activeSlide.secondaryCta.href}
                 size="lg"
                 variant="accent"
                 icon={<Compass className="size-4 text-white" />}
                 magnetic
               >
-                {HERO.secondaryCta.label}
+                {activeSlide.secondaryCta.label}
               </Button>
-            </motion.div>
-
+            </div>
           </div>
 
           {/* ── Visual column ── */}
           <div className="relative lg:pl-4">
-            <HeroVisual />
+            <HeroVisual
+              slides={HERO_SLIDES}
+              currentIndex={currentIndex}
+              onSelect={setCurrentIndex}
+            />
           </div>
         </div>
       </Container>

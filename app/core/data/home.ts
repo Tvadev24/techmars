@@ -1,14 +1,69 @@
 /** Copy and content for the homepage. Kept out of JSX so sections stay layout-only. */
 
+export type HeroSlide = {
+  id: string;
+  image: string;
+  alt: string;
+  headline: string;
+  /** Word index from which the headline switches to the brand color. */
+  gradientFrom: number;
+  kicker: string;
+  lead: string;
+  secondaryCta: { label: string; href: string };
+};
+
+export const HERO_SLIDES: HeroSlide[] = [
+  {
+    id: "sap",
+    image: "/assets/hero_slider_sap.jpg",
+    alt: "Techmars SAP ERP & Business Intelligence",
+    headline: "Simplify SAP, ERP & Enterprise Operations.",
+    gradientFrom: 3,
+    kicker: "SAP S/4HANA implementation, integration & custom extensions.",
+    lead: "Techmars helps manufacturing and service businesses modernize SAP landscapes without disrupting live operations. From S/4HANA migrations and Fiori apps to real-time API bridges with WMS, CRM, and finance systems, we turn SAP into a connected operational core.",
+    secondaryCta: { label: "Explore SAP Solutions", href: "/services/sap" },
+  },
+  {
+    id: "enterprise",
+    image: "/assets/hero_slider_1.webp",
+    alt: "Techmars Enterprise Software & Digital Platforms",
+    headline: "We Simplify How Your Business Runs.",
+    gradientFrom: 3,
+    kicker: "Enterprise technology for manufacturing & service teams.",
+    lead: "Techmars helps manufacturing and service businesses simplify complex operations through customized enterprise technology. From SAP, ERP, and CRM to AI, cloud, and digital platforms, we build solutions that integrate seamlessly with your business and support long-term growth.",
+    secondaryCta: { label: "Explore Our Solutions", href: "/services/web" },
+  },
+  {
+    id: "logistics",
+    image: "/assets/hero_slider_2.webp",
+    alt: "Techmars Freight, WMS & Supply Chain Automation",
+    headline: "Connected Supply Chain From Port to Warehouse.",
+    gradientFrom: 3,
+    kicker: "AI-native freight, WMS, and logistics execution platforms.",
+    lead: "Unify shipment tracking, multi-warehouse inventory, and carrier dispatch in one real-time ecosystem. Our platforms integrate directly with SAP and Tally so operations teams eliminate manual reconciliations and gain live milestone visibility.",
+    secondaryCta: { label: "Explore Freight & WMS", href: "/products/techmars-freight" },
+  },
+  {
+    id: "cloud-security",
+    image: "/assets/hero_slider_3.webp",
+    alt: "Techmars Cloud, AI & Zero-Trust Cyber Security",
+    headline: "Intelligent Automation Built for Enterprise Scale.",
+    gradientFrom: 3,
+    kicker: "AI pipelines, cloud engineering & zero-trust cyber security.",
+    lead: "From custom LLM workflows and predictive analytics to hardened AWS and GCP infrastructure and VAPT audits, we engineer secure, high-availability systems that protect mission-critical data and accelerate measurable business outcomes.",
+    secondaryCta: { label: "Explore Cyber Security", href: "/services/cyber-security" },
+  },
+];
+
 export const HERO = {
-  headline: "We Simplify How Your Business Runs.",
+  headline: HERO_SLIDES[0].headline,
   /** Word index from which the headline switches to the brand gradient. */
-  gradientFrom: 3,
+  gradientFrom: HERO_SLIDES[0].gradientFrom,
   /** Small supporting line under the headline, above the lead. */
-  kicker: "Enterprise technology for manufacturing & service teams.",
-  lead: "Techmars helps manufacturing and service businesses simplify complex operations through customized enterprise technology. From SAP, ERP, and CRM to AI, cloud, and digital platforms, we build solutions that integrate seamlessly with your business, improve operational visibility, and support long-term growth.",
+  kicker: HERO_SLIDES[0].kicker,
+  lead: HERO_SLIDES[0].lead,
   primaryCta: { label: "Book a Consultation", href: "/contact" },
-  secondaryCta: { label: "Explore Our Solutions", href: "/services" },
+  secondaryCta: HERO_SLIDES[0].secondaryCta,
 } as const;
 
 /** Trust metrics shown in the impact band above the FAQ. */

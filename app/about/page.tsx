@@ -9,13 +9,13 @@ import {
   Zap,
   Target,
   Users,
+  UserRound,
   Compass,
   Code2,
   FileCheck,
   Search,
   Activity,
   UserCheck,
-  Mail,
   Sparkles,
   Star,
   Award,
@@ -206,28 +206,22 @@ const WHY_PARTNERS_STAY = [
 
 const LEADERSHIP_TEAM = [
   {
-    name: "Jaydeep Gajera",
-    role: "Leadership & Strategic Growth",
+    name: "Dr. Syed Ayoob Ahmed",
+    role: "Managing Director & CEO",
     description:
-      "Focuses on enterprise client partnerships, digital strategy, and aligning software delivery with business goals.",
-    email: "jaydeep@techmars.com",
-    avatar: "/assets/consulting-team.png",
+      "Sets company direction and enterprise strategy, and leads client partnerships across the India, UAE, and US practices.",
   },
   {
-    name: "Yogesh Phanse",
-    role: "Leadership & Technology Operations",
+    name: "Mudasir Ahmed",
+    role: "Director & Chief Marketing Officer",
     description:
-      "Oversees software architecture, technical execution, and engineering delivery across complex multi-system environments.",
-    email: "yogesh.phanase@techmars.com",
-    avatar: "/assets/consulting-team.png",
+      "Leads brand, demand generation, and go-to-market strategy, connecting what we build to the businesses that need it.",
   },
   {
-    name: "Jaydeep Gajera",
-    role: "Leadership & Strategic Growth",
+    name: "Ayesha Siddiqua",
+    role: "Chief Operating Officer",
     description:
-      "Focuses on enterprise client partnerships, digital strategy, and aligning software delivery with business goals.",
-    email: "jaydeep@techmars.com",
-    avatar: "/assets/consulting-team.png",
+      "Runs delivery operations, resourcing, and process governance so engagements ship on time and to standard.",
   },
 ];
 
@@ -804,17 +798,15 @@ export default function AboutPage() {
                 <div>
                   {/* Top Row: Avatar with Organic Decorative Backdrop + Name & Role */}
                   <div className="flex items-center gap-4 sm:gap-5 pr-5">
-                    {/* Avatar with Decorative Backdrop Shape (same for every card) */}
-                    <div className="relative isolate shrink-0 flex items-center justify-center size-20 sm:size-22">
+                    {/* Icon tile with the same decorative backdrop shape on every card */}
+                    <div className="relative isolate shrink-0 flex items-center justify-center size-24 sm:size-28">
                       <div className="absolute -inset-2 -z-10 rounded-[1.25rem] bg-[#00d2c4]/25 rotate-[-8deg] scale-105 transition-transform duration-500 group-hover:rotate-[-14deg] group-hover:scale-110" />
 
-                      {/* Photo Image */}
-                      <div className="size-full overflow-hidden rounded-2xl border border-white/90 bg-slate-100">
-                        <img
-                          src={leader.avatar}
-                          alt={leader.name}
-                          className="size-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                        />
+                      <div
+                        aria-hidden
+                        className="size-full flex items-center justify-center rounded-2xl border border-white/90 bg-linear-to-br from-[#008c83] to-[#0a5c9e] text-white transition-transform duration-500 group-hover:scale-105"
+                      >
+                        <UserRound className="size-11 sm:size-13" strokeWidth={1.5} />
                       </div>
                     </div>
 
@@ -835,15 +827,8 @@ export default function AboutPage() {
                   </p>
                 </div>
 
-                {/* Footer Row: Email Link + Executive Pill Badge */}
-                <div className="pt-4 mt-6 border-t border-slate-300/70 flex items-center justify-between gap-2">
-                  <a
-                    href={`mailto:${leader.email}`}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-800 hover:text-teal-950 transition-colors truncate"
-                  >
-                    <Mail className="size-3.5 shrink-0 text-teal-600 stroke-[2]" />
-                    <span className="truncate">{leader.email}</span>
-                  </a>
+                {/* Footer Row: Executive Pill Badge */}
+                <div className="pt-4 mt-6 border-t border-slate-300/70 flex items-center gap-2">
                   <span className="shrink-0 rounded-full bg-teal-50/80 border border-teal-200/60 px-3 py-0.5 text-2xs font-bold text-teal-800">
                     Executive
                   </span>

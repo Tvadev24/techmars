@@ -1,25 +1,17 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { EASE } from "@/app/core/motion/tokens";
+import type { HeroSlide } from "@/app/core/data/home";
 
-const SLIDER_IMAGES = [
-  "/assets/hero_slider_1.webp",
-  "/assets/hero_slider_2.webp",
-  "/assets/hero_slider_3.webp",
-  "/assets/hero_slider_sap.jpg",
-];
+interface HeroVisualProps {
+  slides: HeroSlide[];
+  currentIndex: number;
+  onSelect: (index: number) => void;
+}
 
-export function HeroVisual() {
-  const [currentIndex, setCurrentIndex] = useState(0);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 1) % SLIDER_IMAGES.length);
-    }, 4500);
-    return () => clearInterval(timer);
-  }, []);
+export function HeroVisual({ slides, currentIndex, onSelect }: HeroVisualProps) {
+  const activeSlide = slides[currentIndex] ?? slides[0];
 
   return (
     <div className="relative mx-auto flex w-full max-w-[300px] items-center justify-center p-4 sm:max-w-[412px] lg:max-w-[552px]">
@@ -43,13 +35,13 @@ export function HeroVisual() {
       >
         <AnimatePresence mode="wait">
           <motion.img
-            key={currentIndex}
-            src={SLIDER_IMAGES[currentIndex]}
-            alt={`Techmars Consultancy Slide ${currentIndex + 1}`}
-            initial={{ opacity: 0, scale: 1.02 }}
+            key={activeSlide.id}
+            src={activeSlide.image}
+            alt={activeSlide.alt}
+            initial={{ opacity: 0, scale: 1.03 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.98 }}
-            transition={{ duration: 0.6, ease: EASE.outExpo }}
+            transition={{ duration: 0.55, ease: EASE.outExpo }}
             className="absolute inset-0 w-full h-full object-cover"
           />
         </AnimatePresence>
@@ -59,14 +51,15 @@ export function HeroVisual() {
 
         {/* Dot navigation indicators */}
         <div className="absolute bottom-5 left-1/2 -translate-x-1/2 flex gap-2 z-20 bg-slate-950/45 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/10">
-          {SLIDER_IMAGES.map((_, idx) => (
+          {slides.map((slide, idx) => (
             <button
-              key={idx}
-              onClick={() => setCurrentIndex(idx)}
+              key={slide.id}
+              type="button"
+              onClick={() => onSelect(idx)}
               className={`size-2 rounded-full transition-all duration-300 cursor-pointer ${
                 idx === currentIndex ? "bg-[#eb5b28] w-4.5" : "bg-white/60 hover:bg-white"
               }`}
-              aria-label={`Go to slide ${idx + 1}`}
+              aria-label={`Go to slide ${idx + 1}: ${slide.alt}`}
             />
           ))}
         </div>
